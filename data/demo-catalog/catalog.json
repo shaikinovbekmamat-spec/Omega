@@ -1,0 +1,2077 @@
+{
+  "purpose": "Presentation data; prices, stock and 12-month warranty are demonstration values. Product facts and photos sourced from linked public catalogues; confirm with supplier before selling.",
+  "createdAt": "2026-11-13T13:37:44.872Z",
+  "products": [
+    {
+      "name": "Холодильник LG GC-B509QK9M",
+      "slug": "holodilnik-lg-gc-b509qk9m",
+      "brand": "LG",
+      "brandSlug": "lg",
+      "category": "holodilniki",
+      "price": 86600,
+      "oldPrice": null,
+      "specs": {
+        "Размеры (Ш × Г × В)": "59,5 × 68,2 × 203 см",
+        "Вес": "75 кг",
+        "Цвет": "Чёрный",
+        "Класс энергопотребления": "A++",
+        "Размораживание": "No Frost",
+        "Мощность замораживания": "12 кг/сутки",
+        "Материал полок": "Закалённое стекло",
+        "Управление": "Сенсорное, LG ThinQ",
+        "Режимы": "Суперохлаждение, суперзамораживание, «Отпуск»"
+      },
+      "source": "https://technosila.kg/products/holodilnik-lg-gc-b509qk9m",
+      "imageSources": [
+        "https://django-backend-production-0fe5.up.railway.app/media/products/medium01_4hcgLg8.avif",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/medium02_gZ5gPBJ.avif",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/medium06_c7AYVSd.avif"
+      ],
+      "sku": "OMEGA-DEMO-001",
+      "model": "GC-B509QK9M",
+      "images": [
+        {
+          "id": "814d2084-4ed3-4e1e-8544-f12d668e3777",
+          "url": "/api/v1/store/media/814d2084-4ed3-4e1e-8544-f12d668e3777",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/medium01_4hcgLg8.avif"
+        },
+        {
+          "id": "520ea69b-7f68-46a6-8f73-25082a893742",
+          "url": "/api/v1/store/media/520ea69b-7f68-46a6-8f73-25082a893742",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/medium02_gZ5gPBJ.avif"
+        },
+        {
+          "id": "bb4962e7-286e-42ed-861a-5561060c11f8",
+          "url": "/api/v1/store/media/bb4962e7-286e-42ed-861a-5561060c11f8",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/medium06_c7AYVSd.avif"
+        }
+      ],
+      "description": "Холодильник LG GC-B509QK9M.\n\nРазмеры (Ш × Г × В): 59,5 × 68,2 × 203 см. Вес: 75 кг. Цвет: Чёрный. Класс энергопотребления: A++. Размораживание: No Frost. Мощность замораживания: 12 кг/сутки. Материал полок: Закалённое стекло.\n\nПри выборе места установки учитывайте размеры корпуса и пространство для открывания дверей. Подробные параметры камер, охлаждения и оснащения приведены в характеристиках."
+    },
+    {
+      "name": "Холодильник Toshiba GR-RB572WI-PMJ(51)",
+      "slug": "holodilnik-toshiba-gr-rb572wi-pmj51",
+      "brand": "Toshiba",
+      "brandSlug": "toshiba",
+      "category": "holodilniki",
+      "price": 57000,
+      "oldPrice": null,
+      "specs": {
+        "Тип установки": "Отдельностоящий",
+        "Количество камер": "2",
+        "Количество дверей": "2",
+        "Морозильная камера": "Снизу",
+        "Цвет": "Матовый белый",
+        "Полезный объём": "455 л",
+        "Объём холодильной камеры": "321 л",
+        "Объём морозильной камеры": "134 л",
+        "Компрессор": "Инверторный",
+        "Размораживание холодильной камеры": "No Frost",
+        "Размораживание морозильной камеры": "No Frost",
+        "Класс энергопотребления": "A++",
+        "Энергопотребление за год": "288 кВт·ч",
+        "Уровень шума": "35 дБ",
+        "Антибактериальный модуль": "PureBIO",
+        "Зона свежести": "Есть",
+        "Освещение": "LED",
+        "Дисплей": "Внутренний цифровой",
+        "Размеры (В×Ш×Г)": "201 × 59,5 × 67 см",
+        "Вес": "67 кг"
+      },
+      "source": "https://technosila.kg/products/holodilnik-toshiba-gr-rb572wi-pmj51",
+      "imageSources": [
+        "https://django-backend-production-0fe5.up.railway.app/media/products/1_RblKzfc.webp",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/2_cg5Pugm.webp",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/3_FSl70ri.webp"
+      ],
+      "sku": "OMEGA-DEMO-002",
+      "model": "GR-RB572WI-PMJ(51)",
+      "images": [
+        {
+          "id": "49b7b8d3-0f97-41b8-8778-bfbf0f30adb3",
+          "url": "/api/v1/store/media/49b7b8d3-0f97-41b8-8778-bfbf0f30adb3",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/1_RblKzfc.webp"
+        },
+        {
+          "id": "698fdbe5-5f3e-45cf-8cb3-c2e60f35169d",
+          "url": "/api/v1/store/media/698fdbe5-5f3e-45cf-8cb3-c2e60f35169d",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/2_cg5Pugm.webp"
+        },
+        {
+          "id": "aeb904a0-1926-4df4-88cb-e215b2d21fc9",
+          "url": "/api/v1/store/media/aeb904a0-1926-4df4-88cb-e215b2d21fc9",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/3_FSl70ri.webp"
+        }
+      ],
+      "description": "Холодильник Toshiba GR-RB572WI-PMJ(51).\n\nТип установки: Отдельностоящий. Количество камер: 2. Количество дверей: 2. Морозильная камера: Снизу. Цвет: Матовый белый. Полезный объём: 455 л. Объём холодильной камеры: 321 л.\n\nПри выборе места установки учитывайте размеры корпуса и пространство для открывания дверей. Подробные параметры камер, охлаждения и оснащения приведены в характеристиках."
+    },
+    {
+      "name": "Холодильник Hisense RB440N4GWD Белое стекло",
+      "slug": "holodilnik-hisense-rb440n4gwd",
+      "brand": "Hisense",
+      "brandSlug": "hisense",
+      "category": "holodilniki",
+      "price": 47000,
+      "oldPrice": null,
+      "specs": {
+        "Тип установки": "Отдельностоящий",
+        "Морозильная камера": "Снизу",
+        "Цвет дверей": "Белое стекло",
+        "Общий объём": "336 л",
+        "Холодильная камера": "238 л",
+        "Морозильная камера, объём": "98 л",
+        "Размораживание": "Total No Frost",
+        "Компрессор": "Инверторный",
+        "Циркуляция воздуха": "Multi Air Flow",
+        "Класс энергопотребления": "D (шкала ЕС)",
+        "Энергопотребление за год": "197 кВт·ч",
+        "Уровень шума": "35 дБ",
+        "Замораживание": "6 кг/сутки",
+        "Сохранение холода": "15 ч",
+        "Полки холодильника": "3 стеклянные",
+        "Ящики морозильника": "3",
+        "Полка для бутылок": "Есть",
+        "Регулировка влажности": "Есть",
+        "Подсветка": "LED",
+        "Перенавешиваемые двери": "Да",
+        "Размеры (Ш×В×Г)": "59,5 × 200,4 × 59 см",
+        "Вес": "64 кг"
+      },
+      "source": "https://technosila.kg/products/holodilnik-hisense-rb440n4gwd",
+      "imageSources": [
+        "https://django-backend-production-0fe5.up.railway.app/media/products/11_1PhooBx.jpg",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/2_g8LQoqo.jpg"
+      ],
+      "sku": "OMEGA-DEMO-003",
+      "model": "RB440N4GWD Белое стекло",
+      "images": [
+        {
+          "id": "851cd3df-3795-4632-8d38-85e774866c8e",
+          "url": "/api/v1/store/media/851cd3df-3795-4632-8d38-85e774866c8e",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/11_1PhooBx.jpg"
+        },
+        {
+          "id": "b691cbf5-c4cd-4d76-86f3-59b6fb21e75e",
+          "url": "/api/v1/store/media/b691cbf5-c4cd-4d76-86f3-59b6fb21e75e",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/2_g8LQoqo.jpg"
+        }
+      ],
+      "description": "Холодильник Hisense RB440N4GWD Белое стекло.\n\nТип установки: Отдельностоящий. Морозильная камера: Снизу. Цвет дверей: Белое стекло. Общий объём: 336 л. Холодильная камера: 238 л. Морозильная камера, объём: 98 л. Размораживание: Total No Frost.\n\nПри выборе места установки учитывайте размеры корпуса и пространство для открывания дверей. Подробные параметры камер, охлаждения и оснащения приведены в характеристиках."
+    },
+    {
+      "name": "Холодильник Indesit ES 15",
+      "slug": "holodilnik-indesit-es-15",
+      "brand": "Indesit",
+      "brandSlug": "indesit",
+      "category": "holodilniki",
+      "price": 25800,
+      "oldPrice": null,
+      "specs": {
+        "Тип продукта": "Холодильник с нижней морозильной камерой",
+        "Тип установки": "Отдельностоящий",
+        "Модель": "ES 15",
+        "Производство": "Россия",
+        "Общий объем брутто, л": "263",
+        "Полезный объем холодильной камеры, л": "189",
+        "Полезный объем морозильной камеры, л": "54",
+        "Глубина, см": "61.5",
+        "Ширина, см": "60",
+        "Высота, см": "150",
+        "Вес нетто, кг": "56.2",
+        "Система охлаждения": "Статическая",
+        "Технология охлаждения": "Direct Cool",
+        "Перенавешиваемые двери": "Да",
+        "Технология Volt Control": "Да",
+        "Цвет": "Белый",
+        "Регулируемые дверные полки": "3",
+        "Класс энергопотребления": "B",
+        "Климатический класс": "N",
+        "Энергопотребление, кВтч/год": "402",
+        "Уровень шума, дБ": "39",
+        "Время сохранения температуры без электричества, ч": "15",
+        "Мощность замораживания, кг/24 ч": "2",
+        "Тип освещения": "Лампа накаливания",
+        "Стандартные регулируемые полки из закаленного стекла": "2",
+        "Общее количество стандартных полок из закаленного стекла": "3"
+      },
+      "source": "https://technosila.kg/products/holodilnik-indesit-es-15",
+      "imageSources": [
+        "https://django-backend-production-0fe5.up.railway.app/media/products/1_5s0FACA.webp",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/2_ahizT2Y.webp",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/3_kN33SRn.webp"
+      ],
+      "sku": "OMEGA-DEMO-004",
+      "model": "ES 15",
+      "images": [
+        {
+          "id": "0f559829-1934-4d4a-8de2-cb6c39dd530c",
+          "url": "/api/v1/store/media/0f559829-1934-4d4a-8de2-cb6c39dd530c",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/1_5s0FACA.webp"
+        },
+        {
+          "id": "d69ff30b-af8b-4611-89b0-5d5cf1ae4645",
+          "url": "/api/v1/store/media/d69ff30b-af8b-4611-89b0-5d5cf1ae4645",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/2_ahizT2Y.webp"
+        },
+        {
+          "id": "20d2718e-9525-4629-822a-f9e267066c52",
+          "url": "/api/v1/store/media/20d2718e-9525-4629-822a-f9e267066c52",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/3_kN33SRn.webp"
+        }
+      ],
+      "description": "Холодильник Indesit ES 15.\n\nТип продукта: Холодильник с нижней морозильной камерой. Тип установки: Отдельностоящий. Общий объем брутто, л: 263. Полезный объем холодильной камеры, л: 189. Полезный объем морозильной камеры, л: 54. Глубина, см: 61.5. Ширина, см: 60.\n\nПри выборе места установки учитывайте размеры корпуса и пространство для открывания дверей. Подробные параметры камер, охлаждения и оснащения приведены в характеристиках."
+    },
+    {
+      "name": "Холодильник Бирюса M551",
+      "slug": "holodilnik-biryusa-m551",
+      "brand": "Бирюса",
+      "brandSlug": "biryusa",
+      "category": "holodilniki",
+      "price": 25500,
+      "oldPrice": null,
+      "specs": {
+        "Общий объем, л": "240",
+        "Объем холодильной камеры, л": "180",
+        "Объем морозильной камеры, л": "60",
+        "Количество камер": "2",
+        "Расположение морозильной камеры": "Нижнее",
+        "Количество компрессоров": "1",
+        "Климатический класс": "N",
+        "Возможность перевешивания двери": "Да",
+        "Класс энергоэффективности": "A",
+        "Цвет": "Металлик",
+        "Максимальный уровень шума, дБ": "42",
+        "Количество полок в холодильном отделении": "3",
+        "Температура в отделении для хранения свежих пищевых продуктов": "От 0 до 8 °C",
+        "Материал полок": "стекло/пластик",
+        "Оттаивание холодильной камеры": "капельная система",
+        "Количество ящиков в холодильном отделении": "2",
+        "Количество ящиков в морозильном отделении": "2",
+        "Размораживание морозильной камеры": "ручное",
+        "Минимальная температура в морозильной камере, °C": "-18",
+        "Управление": "Механическое",
+        "Освещение": "LED",
+        "Комплектация": "Контейнер для 20 яиц",
+        "Высота, см": "145",
+        "Ширина, см": "58",
+        "Глубина, см": "62",
+        "Вес, кг": "48.5"
+      },
+      "source": "https://technosila.kg/products/holodilnik-biryusa-m551",
+      "imageSources": [
+        "https://django-backend-production-0fe5.up.railway.app/media/products/1_vfs4xtR.jpg",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/2_G6mGpCt.jpg",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/3_kMgCJCf.jpg"
+      ],
+      "sku": "OMEGA-DEMO-005",
+      "model": "M551",
+      "images": [
+        {
+          "id": "be3fd48c-c774-476e-8980-53135c1f32fb",
+          "url": "/api/v1/store/media/be3fd48c-c774-476e-8980-53135c1f32fb",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/1_vfs4xtR.jpg"
+        },
+        {
+          "id": "11718252-3407-4f28-8027-9f82544e7606",
+          "url": "/api/v1/store/media/11718252-3407-4f28-8027-9f82544e7606",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/2_G6mGpCt.jpg"
+        },
+        {
+          "id": "bdd224d3-af9c-4315-8aa4-1072c995fe22",
+          "url": "/api/v1/store/media/bdd224d3-af9c-4315-8aa4-1072c995fe22",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/3_kMgCJCf.jpg"
+        }
+      ],
+      "description": "Холодильник Бирюса M551.\n\nОбщий объем, л: 240. Объем холодильной камеры, л: 180. Объем морозильной камеры, л: 60. Количество камер: 2. Расположение морозильной камеры: Нижнее. Количество компрессоров: 1. Климатический класс: N.\n\nПри выборе места установки учитывайте размеры корпуса и пространство для открывания дверей. Подробные параметры камер, охлаждения и оснащения приведены в характеристиках."
+    },
+    {
+      "name": "Холодильник LG GC-V459QG6W",
+      "slug": "holodilnik-lg-gc-v459qg6w",
+      "brand": "LG",
+      "brandSlug": "lg",
+      "category": "holodilniki",
+      "price": 101900,
+      "oldPrice": null,
+      "specs": {
+        "Общий объём": "349 л",
+        "Объём холодильной камеры": "239 л",
+        "Размеры (Ш × Г × В)": "59,5 × 67,6 × 186 см",
+        "Цвет": "Бежевый",
+        "Компрессор": "Smart Inverter",
+        "Охлаждение": "DoorCooling+, LinearCooling",
+        "Дверь": "InstaView, перенавешиваемая",
+        "Класс энергопотребления": "A++"
+      },
+      "source": "https://technosila.kg/products/holodilnik-lg-gc-v459qg6w",
+      "imageSources": [
+        "https://django-backend-production-0fe5.up.railway.app/media/products/img_0_25_1701_0_1_Z9Ojdd.webp",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/img_0_25_1701_0_1_ZraL1h.webp",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/img_0_25_1701_0_1_fAsCKC.webp"
+      ],
+      "sku": "OMEGA-DEMO-006",
+      "model": "GC-V459QG6W",
+      "images": [
+        {
+          "id": "ee7c4afe-7d86-40f6-8038-9c093f7d1b2c",
+          "url": "/api/v1/store/media/ee7c4afe-7d86-40f6-8038-9c093f7d1b2c",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/img_0_25_1701_0_1_Z9Ojdd.webp"
+        },
+        {
+          "id": "37dc2c5d-0325-4d7e-8c23-adcb72444c38",
+          "url": "/api/v1/store/media/37dc2c5d-0325-4d7e-8c23-adcb72444c38",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/img_0_25_1701_0_1_ZraL1h.webp"
+        },
+        {
+          "id": "7e3b8a52-23f3-4d8f-8199-bf438848829f",
+          "url": "/api/v1/store/media/7e3b8a52-23f3-4d8f-8199-bf438848829f",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/img_0_25_1701_0_1_fAsCKC.webp"
+        }
+      ],
+      "description": "Холодильник LG GC-V459QG6W.\n\nОбщий объём: 349 л. Объём холодильной камеры: 239 л. Размеры (Ш × Г × В): 59,5 × 67,6 × 186 см. Цвет: Бежевый. Компрессор: Smart Inverter. Охлаждение: DoorCooling+, LinearCooling. Дверь: InstaView, перенавешиваемая.\n\nПри выборе места установки учитывайте размеры корпуса и пространство для открывания дверей. Подробные параметры камер, охлаждения и оснащения приведены в характеристиках."
+    },
+    {
+      "name": "Холодильник Toshiba GR-RB572WI-PMJ(06)",
+      "slug": "holodilnik-toshiba-gr-rb572wi-pmj06",
+      "brand": "Toshiba",
+      "brandSlug": "toshiba",
+      "category": "holodilniki",
+      "price": 58000,
+      "oldPrice": null,
+      "specs": {
+        "Тип установки": "Отдельностоящий",
+        "Количество камер": "2",
+        "Количество дверей": "2",
+        "Морозильная камера": "Снизу",
+        "Цвет": "Мокрый асфальт",
+        "Полезный объём": "455 л",
+        "Объём холодильной камеры": "321 л",
+        "Объём морозильной камеры": "134 л",
+        "Компрессор": "Инверторный",
+        "Размораживание холодильной камеры": "No Frost",
+        "Размораживание морозильной камеры": "No Frost",
+        "Класс энергопотребления": "A++",
+        "Энергопотребление за год": "288 кВт·ч",
+        "Уровень шума": "35 дБ",
+        "Антибактериальный модуль": "PureBIO",
+        "Зона свежести": "Есть",
+        "Освещение": "LED",
+        "Дисплей": "Внутренний цифровой",
+        "Размеры (В×Ш×Г)": "201 × 59,5 × 67 см",
+        "Вес": "67 кг"
+      },
+      "source": "https://technosila.kg/products/holodilnik-toshiba-gr-rb572wi-pmj06",
+      "imageSources": [
+        "https://django-backend-production-0fe5.up.railway.app/media/products/2_VsYUslh.webp",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/3_mNFMIjh.webp",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/4_EI83oGQ.webp"
+      ],
+      "sku": "OMEGA-DEMO-007",
+      "model": "GR-RB572WI-PMJ(06)",
+      "images": [
+        {
+          "id": "39e4f05a-42ab-4aca-83b3-4481dfbd05ff",
+          "url": "/api/v1/store/media/39e4f05a-42ab-4aca-83b3-4481dfbd05ff",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/2_VsYUslh.webp"
+        },
+        {
+          "id": "04dffac7-2d95-4a45-8e1c-50b257e64b65",
+          "url": "/api/v1/store/media/04dffac7-2d95-4a45-8e1c-50b257e64b65",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/3_mNFMIjh.webp"
+        },
+        {
+          "id": "901d9be0-bb96-4a54-89b8-7df4ff0d4234",
+          "url": "/api/v1/store/media/901d9be0-bb96-4a54-89b8-7df4ff0d4234",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/4_EI83oGQ.webp"
+        }
+      ],
+      "description": "Холодильник Toshiba GR-RB572WI-PMJ(06).\n\nТип установки: Отдельностоящий. Количество камер: 2. Количество дверей: 2. Морозильная камера: Снизу. Цвет: Мокрый асфальт. Полезный объём: 455 л. Объём холодильной камеры: 321 л.\n\nПри выборе места установки учитывайте размеры корпуса и пространство для открывания дверей. Подробные параметры камер, охлаждения и оснащения приведены в характеристиках."
+    },
+    {
+      "name": "Холодильник Hisense RB440N4GBD",
+      "slug": "holodilnik-hisense-rb440n4gbd",
+      "brand": "Hisense",
+      "brandSlug": "hisense",
+      "category": "holodilniki",
+      "price": 47400,
+      "oldPrice": null,
+      "specs": {
+        "Тип установки": "Отдельностоящий",
+        "Морозильная камера": "Снизу",
+        "Цвет дверей": "Чёрное стекло",
+        "Общий объём": "336 л",
+        "Холодильная камера": "238 л",
+        "Морозильная камера, объём": "98 л",
+        "Размораживание": "Total No Frost",
+        "Компрессор": "Инверторный",
+        "Циркуляция воздуха": "Multi Air Flow",
+        "Класс энергопотребления": "D (шкала ЕС)",
+        "Энергопотребление за год": "197 кВт·ч",
+        "Уровень шума": "36 дБ",
+        "Замораживание": "6 кг/сутки",
+        "Сохранение холода": "15 ч",
+        "Полки холодильника": "3 стеклянные",
+        "Ящики морозильника": "3",
+        "Полка для бутылок": "Есть",
+        "Регулировка влажности": "Есть",
+        "Подсветка": "LED",
+        "Перенавешиваемые двери": "Да",
+        "Размеры (Ш×В×Г)": "59,5 × 200,4 × 59 см",
+        "Вес": "66,5 кг"
+      },
+      "source": "https://technosila.kg/products/holodilnik-hisense-rb440n4gbd",
+      "imageSources": [
+        "https://django-backend-production-0fe5.up.railway.app/media/products/1_pB8SOUq.webp",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/2_x2Fw5Xo.webp",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/3_9OeWzp2.webp"
+      ],
+      "sku": "OMEGA-DEMO-008",
+      "model": "RB440N4GBD",
+      "images": [
+        {
+          "id": "457d093d-ec52-489f-8f09-57593da47b9c",
+          "url": "/api/v1/store/media/457d093d-ec52-489f-8f09-57593da47b9c",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/1_pB8SOUq.webp"
+        },
+        {
+          "id": "b2892b74-bd46-4d8c-8d84-9fcba6f60b2d",
+          "url": "/api/v1/store/media/b2892b74-bd46-4d8c-8d84-9fcba6f60b2d",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/2_x2Fw5Xo.webp"
+        },
+        {
+          "id": "f072f9e9-1f35-4374-815e-04b95458cc7a",
+          "url": "/api/v1/store/media/f072f9e9-1f35-4374-815e-04b95458cc7a",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/3_9OeWzp2.webp"
+        }
+      ],
+      "description": "Холодильник Hisense RB440N4GBD.\n\nТип установки: Отдельностоящий. Морозильная камера: Снизу. Цвет дверей: Чёрное стекло. Общий объём: 336 л. Холодильная камера: 238 л. Морозильная камера, объём: 98 л. Размораживание: Total No Frost.\n\nПри выборе места установки учитывайте размеры корпуса и пространство для открывания дверей. Подробные параметры камер, охлаждения и оснащения приведены в характеристиках."
+    },
+    {
+      "name": "Холодильник Indesit DS 4160 W",
+      "slug": "holodilnik-indesit-ds-4160-w",
+      "brand": "Indesit",
+      "brandSlug": "indesit",
+      "category": "holodilniki",
+      "price": 27500,
+      "oldPrice": null,
+      "specs": {
+        "Тип продукта": "Холодильник с нижней морозильной камерой",
+        "Тип установки": "Отдельностоящий",
+        "Модель": "DS 4160 W",
+        "Производство": "Россия",
+        "Общий объем брутто, л": "291",
+        "Полезный объем холодильной камеры, л": "182",
+        "Полезный объем морозильной камеры, л": "87",
+        "Глубина, см": "62",
+        "Ширина, см": "60",
+        "Высота, см": "167",
+        "Вес нетто, кг": "58.2",
+        "Система охлаждения": "Статическая",
+        "Технология охлаждения": "Direct Cool",
+        "Перенавешиваемые двери": "Да",
+        "Технология Volt Control": "Да",
+        "Цвет": "Белый",
+        "Регулируемые дверные полки": "3",
+        "Класс энергопотребления": "A",
+        "Климатический класс": "N-ST",
+        "Энергопотребление, кВтч/год": "324",
+        "Уровень шума, дБ": "39",
+        "Время сохранения температуры без электричества, ч": "15",
+        "Мощность замораживания, кг/24 ч": "4",
+        "Тип освещения": "Лампа накаливания",
+        "Стандартные регулируемые полки из закаленного стекла": "2",
+        "Общее количество стандартных полок из закаленного стекла": "3"
+      },
+      "source": "https://technosila.kg/products/holodilnik-indesit-ds-4160-w",
+      "imageSources": [
+        "https://django-backend-production-0fe5.up.railway.app/media/products/1_NloUV92.webp",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/2_MDVUfEH.webp",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/3_eKE10AV.webp"
+      ],
+      "sku": "OMEGA-DEMO-009",
+      "model": "DS 4160 W",
+      "images": [
+        {
+          "id": "97b3f881-7f14-4b17-8a90-12c95ba16f85",
+          "url": "/api/v1/store/media/97b3f881-7f14-4b17-8a90-12c95ba16f85",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/1_NloUV92.webp"
+        },
+        {
+          "id": "d65fdda7-4feb-4177-891b-8227ee05f528",
+          "url": "/api/v1/store/media/d65fdda7-4feb-4177-891b-8227ee05f528",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/2_MDVUfEH.webp"
+        },
+        {
+          "id": "13205dee-a1e1-4781-857c-e8b95ac740ec",
+          "url": "/api/v1/store/media/13205dee-a1e1-4781-857c-e8b95ac740ec",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/3_eKE10AV.webp"
+        }
+      ],
+      "description": "Холодильник Indesit DS 4160 W.\n\nТип продукта: Холодильник с нижней морозильной камерой. Тип установки: Отдельностоящий. Общий объем брутто, л: 291. Полезный объем холодильной камеры, л: 182. Полезный объем морозильной камеры, л: 87. Глубина, см: 62. Ширина, см: 60.\n\nПри выборе места установки учитывайте размеры корпуса и пространство для открывания дверей. Подробные параметры камер, охлаждения и оснащения приведены в характеристиках."
+    },
+    {
+      "name": "Холодильник Бирюса 6141",
+      "slug": "holodilnik-biryusa-6141",
+      "brand": "Бирюса",
+      "brandSlug": "biryusa",
+      "category": "holodilniki",
+      "price": 26500,
+      "oldPrice": null,
+      "specs": {
+        "Общий объем, л": "268",
+        "Объем холодильной камеры, л": "183",
+        "Объем морозильной камеры, л": "85",
+        "Количество камер": "2",
+        "Расположение морозильной камеры": "Нижнее",
+        "Количество компрессоров": "1",
+        "Климатический класс": "N",
+        "Возможность перевешивания двери": "Да",
+        "Класс энергоэффективности": "A",
+        "Цвет": "Белый",
+        "Максимальный уровень шума, дБ": "41",
+        "Количество полок в холодильном отделении": "3",
+        "Температура в отделении для хранения свежих пищевых продуктов": "От 0 до 8 °C",
+        "Материал полок": "стекло/пластик",
+        "Оттаивание холодильной камеры": "автоматическое",
+        "Количество ящиков в холодильном отделении": "1",
+        "Количество ящиков в морозильном отделении": "2",
+        "Размораживание морозильной камеры": "ручное",
+        "Автономное сохранение холода, ч": "12",
+        "Мощность замораживания, кг/сутки": "5",
+        "Минимальная температура в морозильной камере, °C": "-18",
+        "Индикация": "Да",
+        "Управление": "Механическое",
+        "Освещение": "LED",
+        "Комплектация": "Масленка",
+        "Высота, см": "150",
+        "Ширина, см": "60",
+        "Глубина, см": "62.5",
+        "Вес, кг": "55"
+      },
+      "source": "https://technosila.kg/products/holodilnik-biryusa-6141",
+      "imageSources": [
+        "https://django-backend-production-0fe5.up.railway.app/media/products/1_VC6WhgC.jpg",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/2_5yMGZYS.jpg",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/3_jNxzpdg.jpg"
+      ],
+      "sku": "OMEGA-DEMO-010",
+      "model": "6141",
+      "images": [
+        {
+          "id": "aad22aac-eb88-4f82-89c0-9b0bd14aca4d",
+          "url": "/api/v1/store/media/aad22aac-eb88-4f82-89c0-9b0bd14aca4d",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/1_VC6WhgC.jpg"
+        },
+        {
+          "id": "7332678d-a246-4c58-8069-d5de4119d129",
+          "url": "/api/v1/store/media/7332678d-a246-4c58-8069-d5de4119d129",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/2_5yMGZYS.jpg"
+        },
+        {
+          "id": "eaea6a7c-80c4-433a-8f7b-8b0970faef32",
+          "url": "/api/v1/store/media/eaea6a7c-80c4-433a-8f7b-8b0970faef32",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/3_jNxzpdg.jpg"
+        }
+      ],
+      "description": "Холодильник Бирюса 6141.\n\nОбщий объем, л: 268. Объем холодильной камеры, л: 183. Объем морозильной камеры, л: 85. Количество камер: 2. Расположение морозильной камеры: Нижнее. Количество компрессоров: 1. Климатический класс: N.\n\nПри выборе места установки учитывайте размеры корпуса и пространство для открывания дверей. Подробные параметры камер, охлаждения и оснащения приведены в характеристиках."
+    },
+    {
+      "name": "Телевизор Samsung UE50CU7100UXCE — 50″ Crystal UHD 4K Smart TV",
+      "slug": "televizor-samsung-ue50cu7100uxce-50-crystal-uhd-4k-smart-tv",
+      "brand": "Samsung",
+      "brandSlug": "samsung",
+      "category": "televizory",
+      "price": 41000,
+      "oldPrice": null,
+      "specs": {
+        "Диагональ экрана": "50 дюймов",
+        "Технология экрана": "LED, Crystal UHD",
+        "Разрешение": "3840 × 2160 (4K Ultra HD)",
+        "Smart TV": "Tizen",
+        "Поддержка HDR": "Есть",
+        "HDMI": "3 порта",
+        "USB": "1 порт",
+        "Беспроводное подключение": "Wi-Fi",
+        "Крепление VESA": "200 × 200 мм"
+      },
+      "source": "https://technosila.kg/products/televizor-samsung-ue50cu7100uxce-50-crystal-uhd-4k-smart-tv",
+      "imageSources": [
+        "https://django-backend-production-0fe5.up.railway.app/media/products/kz-ru-crystal-uhd-cu7000-ue50cu7100uxce-536781553.jpeg",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/img_0_95_2902_0_1_APwAFM.webp"
+      ],
+      "sku": "OMEGA-DEMO-011",
+      "model": "UE50CU7100UXCE",
+      "images": [
+        {
+          "id": "6183add4-6e81-4df8-8136-b2bc2116fbc9",
+          "url": "/api/v1/store/media/6183add4-6e81-4df8-8136-b2bc2116fbc9",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/kz-ru-crystal-uhd-cu7000-ue50cu7100uxce-536781553.jpeg"
+        },
+        {
+          "id": "f5b17091-57c8-42ba-89ad-785a5bf71bab",
+          "url": "/api/v1/store/media/f5b17091-57c8-42ba-89ad-785a5bf71bab",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/img_0_95_2902_0_1_APwAFM.webp"
+        }
+      ],
+      "description": "Телевизор Samsung UE50CU7100UXCE — 50″ Crystal UHD 4K Smart TV.\n\nДиагональ экрана: 50 дюймов. Технология экрана: LED, Crystal UHD. Разрешение: 3840 × 2160 (4K Ultra HD). Smart TV: Tizen. Поддержка HDR: Есть. HDMI: 3 порта. USB: 1 порт.\n\nПеред установкой проверьте размеры экрана, тип крепления и доступные подключения. Характеристики помогут подобрать телевизор под вашу комнату и источники видео."
+    },
+    {
+      "name": "Телевизор LG 43QNED70B6C — 43″ QNED Mini LED 4K Smart TV",
+      "slug": "televizor-lg-43qned70b6c-43-qned-mini-led-4k-smart-tv",
+      "brand": "LG",
+      "brandSlug": "lg",
+      "category": "televizory",
+      "price": 41300,
+      "oldPrice": null,
+      "specs": {
+        "Диагональ экрана": "43 дюймов",
+        "Технология экрана": "QNED Mini LED",
+        "Разрешение": "3840 × 2160 (4K Ultra HD)",
+        "Частота обновления": "60 Гц",
+        "Процессор": "Alpha 7 AI 4K Gen9",
+        "Поддержка HDR": "HDR10, HLG",
+        "Smart TV": "webOS 26",
+        "Год модели": "2026"
+      },
+      "source": "https://technosila.kg/products/televizor-lg-43qned70b6c-43-qned-mini-led-4k-smart-tv",
+      "imageSources": [
+        "https://django-backend-production-0fe5.up.railway.app/media/products/medium01_Nb0NiMf.avif",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/medium02_Rh7KoPM.avif"
+      ],
+      "sku": "OMEGA-DEMO-012",
+      "model": "43QNED70B6C",
+      "images": [
+        {
+          "id": "913f5337-385b-401a-8df0-42705a3fed7c",
+          "url": "/api/v1/store/media/913f5337-385b-401a-8df0-42705a3fed7c",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/medium01_Nb0NiMf.avif"
+        },
+        {
+          "id": "cfdc6d66-167f-46c5-8983-f592be4d1185",
+          "url": "/api/v1/store/media/cfdc6d66-167f-46c5-8983-f592be4d1185",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/medium02_Rh7KoPM.avif"
+        }
+      ],
+      "description": "Телевизор LG 43QNED70B6C — 43″ QNED Mini LED 4K Smart TV.\n\nДиагональ экрана: 43 дюймов. Технология экрана: QNED Mini LED. Разрешение: 3840 × 2160 (4K Ultra HD). Частота обновления: 60 Гц. Процессор: Alpha 7 AI 4K Gen9. Поддержка HDR: HDR10, HLG. Smart TV: webOS 26.\n\nПеред установкой проверьте размеры экрана, тип крепления и доступные подключения. Характеристики помогут подобрать телевизор под вашу комнату и источники видео."
+    },
+    {
+      "name": "QLED телевизор TCL 43P7L, 43″, 4K",
+      "slug": "televizor-tcl-43p7l",
+      "brand": "TCL",
+      "brandSlug": "tcl",
+      "category": "televizory",
+      "price": 31400,
+      "oldPrice": 34870,
+      "specs": {
+        "Диагональ": "43 дюйма",
+        "Технология экрана": "QLED",
+        "Разрешение": "3840 × 2160 (4K UHD)",
+        "Частота обновления": "60 Гц",
+        "Форматы HDR": "Dolby Vision, HDR10+",
+        "Smart TV": "Google TV",
+        "Процессор изображения": "AiPQ",
+        "Звук": "Поддержка Dolby Atmos"
+      },
+      "source": "https://technosila.kg/products/televizor-tcl-43p7l",
+      "imageSources": [
+        "https://django-backend-production-0fe5.up.railway.app/media/products/1_I2kcCsY.webp",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/2_xAD1Jie.webp",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/3_lBzPm25.webp"
+      ],
+      "sku": "OMEGA-DEMO-013",
+      "model": "43P7L",
+      "images": [
+        {
+          "id": "a1486e7b-9b4e-4eac-8fb6-a7977e5967d1",
+          "url": "/api/v1/store/media/a1486e7b-9b4e-4eac-8fb6-a7977e5967d1",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/1_I2kcCsY.webp"
+        },
+        {
+          "id": "604677da-310a-4ead-81b5-7fb4a26c7b50",
+          "url": "/api/v1/store/media/604677da-310a-4ead-81b5-7fb4a26c7b50",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/2_xAD1Jie.webp"
+        },
+        {
+          "id": "7c0d8a9f-fe42-4f9d-897c-323ddba5ed82",
+          "url": "/api/v1/store/media/7c0d8a9f-fe42-4f9d-897c-323ddba5ed82",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/3_lBzPm25.webp"
+        }
+      ],
+      "description": "QLED телевизор TCL 43P7L, 43″, 4K.\n\nДиагональ: 43 дюйма. Технология экрана: QLED. Разрешение: 3840 × 2160 (4K UHD). Частота обновления: 60 Гц. Форматы HDR: Dolby Vision, HDR10+. Smart TV: Google TV. Процессор изображения: AiPQ.\n\nПеред установкой проверьте размеры экрана, тип крепления и доступные подключения. Характеристики помогут подобрать телевизор под вашу комнату и источники видео."
+    },
+    {
+      "name": "QLED телевизор Hisense 32A5Q, 32″, Full HD",
+      "slug": "qled-televizor-hisense-32a5q-32-full-hd",
+      "brand": "Hisense",
+      "brandSlug": "hisense",
+      "category": "televizory",
+      "price": 20800,
+      "oldPrice": null,
+      "specs": {
+        "Бренд": "Hisense",
+        "Модель": "32A5Q",
+        "Диагональ": "32 дюймов",
+        "Разрешение": "Full HD (1920 × 1080)",
+        "Технология экрана": "QLED",
+        "Подсветка": "Direct LED (DLED)",
+        "Частота обновления": "60 Гц",
+        "Соотношение сторон": "16:9",
+        "Угол обзора": "178°",
+        "Smart TV": "Есть",
+        "Операционная система": "VIDAA U9",
+        "Мощность звука": "16 Вт",
+        "Объёмный звук": "Dolby Atmos",
+        "HDMI": "2 порта",
+        "USB": "1 порт",
+        "Ethernet LAN": "Есть",
+        "Возврат звука": "eARC",
+        "Размеры без подставки Ш×В×Г": "726 × 430 × 84 мм",
+        "Размеры с подставкой Ш×В×Г": "726 × 457 × 180 мм",
+        "Потребляемая мощность": "55 Вт",
+        "Потребление в ожидании": "0,5 Вт",
+        "Яркость": "220 кд/м²",
+        "Контрастность": "1200:1",
+        "Крепление VESA": "100 × 200 мм",
+        "Масса без подставки": "3,7 кг",
+        "HDR": "HDR10, HLG",
+        "Подставка": "Два положения; наклон 8°",
+        "Тюнер": "DVB-T2, DVB-C, DVB-S2",
+        "HDMI — версия": "HDMI 1.4"
+      },
+      "source": "https://technosila.kg/products/qled-televizor-hisense-32a5q-32-full-hd",
+      "imageSources": [
+        "https://django-backend-production-0fe5.up.railway.app/media/products/11.jpg",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/2_jSk2UR2.png",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/3_ScXK8vs.png"
+      ],
+      "sku": "OMEGA-DEMO-014",
+      "model": "32A5Q",
+      "images": [
+        {
+          "id": "8d5d96f9-e0eb-4559-8d0a-173dc4cd204b",
+          "url": "/api/v1/store/media/8d5d96f9-e0eb-4559-8d0a-173dc4cd204b",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/11.jpg"
+        },
+        {
+          "id": "2ddece4f-7845-4664-8204-c42d819df6fa",
+          "url": "/api/v1/store/media/2ddece4f-7845-4664-8204-c42d819df6fa",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/2_jSk2UR2.png"
+        },
+        {
+          "id": "433c8a59-8fc9-442e-8a4c-3b4dba012f27",
+          "url": "/api/v1/store/media/433c8a59-8fc9-442e-8a4c-3b4dba012f27",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/3_ScXK8vs.png"
+        }
+      ],
+      "description": "QLED телевизор Hisense 32A5Q, 32″, Full HD.\n\nБренд: Hisense. Диагональ: 32 дюймов. Разрешение: Full HD (1920 × 1080). Технология экрана: QLED. Подсветка: Direct LED (DLED). Частота обновления: 60 Гц. Соотношение сторон: 16:9.\n\nПеред установкой проверьте размеры экрана, тип крепления и доступные подключения. Характеристики помогут подобрать телевизор под вашу комнату и источники видео."
+    },
+    {
+      "name": "Телевизор Samsung QE55Q80DAUXCE — 55″ QLED 4K Smart TV",
+      "slug": "televizor-samsung-qe55q80dauxce-55-qled-4k-smart-tv",
+      "brand": "Samsung",
+      "brandSlug": "samsung",
+      "category": "televizory",
+      "price": 86700,
+      "oldPrice": null,
+      "specs": {
+        "Диагональ экрана": "55 дюймов",
+        "Технология экрана": "QLED",
+        "Разрешение": "3840 × 2160 (4K Ultra HD)",
+        "Частота обновления": "100 Гц",
+        "Процессор": "NQ4 AI Gen2",
+        "Поддержка HDR": "Quantum HDR+, HDR10+ Adaptive / Gaming",
+        "Smart TV": "Tizen",
+        "Подсветка": "Direct Full Array",
+        "Масштабирование изображения": "4K AI Upscaling"
+      },
+      "source": "https://technosila.kg/products/televizor-samsung-qe55q80dauxce-55-qled-4k-smart-tv",
+      "imageSources": [
+        "https://django-backend-production-0fe5.up.railway.app/media/products/kz-ru-qled-q80d-qe55q80dauxce-541311175.jpeg",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/kz-ru-qled-q80d-qe55q80dauxce-541311166.jpeg"
+      ],
+      "sku": "OMEGA-DEMO-015",
+      "model": "QE55Q80DAUXCE",
+      "images": [
+        {
+          "id": "cd94304a-38c3-43e3-868f-1077e2ee337e",
+          "url": "/api/v1/store/media/cd94304a-38c3-43e3-868f-1077e2ee337e",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/kz-ru-qled-q80d-qe55q80dauxce-541311175.jpeg"
+        },
+        {
+          "id": "04aae5f3-8128-40a5-8711-f492264543a4",
+          "url": "/api/v1/store/media/04aae5f3-8128-40a5-8711-f492264543a4",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/kz-ru-qled-q80d-qe55q80dauxce-541311166.jpeg"
+        }
+      ],
+      "description": "Телевизор Samsung QE55Q80DAUXCE — 55″ QLED 4K Smart TV.\n\nДиагональ экрана: 55 дюймов. Технология экрана: QLED. Разрешение: 3840 × 2160 (4K Ultra HD). Частота обновления: 100 Гц. Процессор: NQ4 AI Gen2. Поддержка HDR: Quantum HDR+, HDR10+ Adaptive / Gaming. Smart TV: Tizen.\n\nПеред установкой проверьте размеры экрана, тип крепления и доступные подключения. Характеристики помогут подобрать телевизор под вашу комнату и источники видео."
+    },
+    {
+      "name": "Телевизор LG 43QNED80B6B — 43″ QNED Mini LED 4K Smart TV",
+      "slug": "televizor-lg-43qned80b6b-43-qned-mini-led-4k-smart-tv",
+      "brand": "LG",
+      "brandSlug": "lg",
+      "category": "televizory",
+      "price": 44300,
+      "oldPrice": null,
+      "specs": {
+        "Диагональ экрана": "43 дюймов",
+        "Технология экрана": "QNED Mini LED",
+        "Разрешение": "3840 × 2160 (4K Ultra HD)",
+        "Частота обновления": "60 Гц",
+        "Процессор": "Alpha 7 AI 4K Gen9",
+        "Поддержка HDR": "HDR10, HLG",
+        "Smart TV": "webOS 26",
+        "Год модели": "2026"
+      },
+      "source": "https://technosila.kg/products/televizor-lg-43qned80b6b-43-qned-mini-led-4k-smart-tv",
+      "imageSources": [
+        "https://django-backend-production-0fe5.up.railway.app/media/products/medium01_1_TeD9TvV.avif",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/medium02_8qSPtWK.avif"
+      ],
+      "sku": "OMEGA-DEMO-016",
+      "model": "43QNED80B6B",
+      "images": [
+        {
+          "id": "a7388aad-7d75-46b9-866a-70ae88ea7cd4",
+          "url": "/api/v1/store/media/a7388aad-7d75-46b9-866a-70ae88ea7cd4",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/medium01_1_TeD9TvV.avif"
+        },
+        {
+          "id": "b2538aeb-7a01-4415-8fa6-89450ab9a94b",
+          "url": "/api/v1/store/media/b2538aeb-7a01-4415-8fa6-89450ab9a94b",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/medium02_8qSPtWK.avif"
+        }
+      ],
+      "description": "Телевизор LG 43QNED80B6B — 43″ QNED Mini LED 4K Smart TV.\n\nДиагональ экрана: 43 дюймов. Технология экрана: QNED Mini LED. Разрешение: 3840 × 2160 (4K Ultra HD). Частота обновления: 60 Гц. Процессор: Alpha 7 AI 4K Gen9. Поддержка HDR: HDR10, HLG. Smart TV: webOS 26.\n\nПеред установкой проверьте размеры экрана, тип крепления и доступные подключения. Характеристики помогут подобрать телевизор под вашу комнату и источники видео."
+    },
+    {
+      "name": "QD-Mini LED телевизор TCL 55A400M, 55″, 4K, 144 Гц",
+      "slug": "qd-mini-led-televizor-tcl-55a400m-55-4k-144-gts",
+      "brand": "TCL",
+      "brandSlug": "tcl",
+      "category": "televizory",
+      "price": 54000,
+      "oldPrice": null,
+      "specs": {
+        "Бренд": "TCL",
+        "Модель": "55A400M",
+        "Диагональ": "55 дюймов",
+        "Разрешение": "4K Ultra HD",
+        "Частота обновления в 4K": "144 Гц",
+        "Технология экрана": "QD-Mini LED, QLED",
+        "Подсветка": "Mini LED",
+        "Локальное затемнение": "Precise Dimming",
+        "Панель": "HVA",
+        "Процессор": "TSR AiPQ",
+        "Smart TV": "Google TV",
+        "Цветовой охват": "До 93% DCI-P3, по данным TCL",
+        "Синхронизация изображения": "AMD FreeSync Premium Pro",
+        "Версия HDMI": "HDMI 2.1",
+        "Игровой режим": "Game Master",
+        "Игровая панель": "Game Bar",
+        "Широкоформатный игровой режим": "Superwide Gameview: 21:9 и 32:9",
+        "Оптика подсветки": "Condensed Micro Lens, Micro-OD",
+        "Переменная частота обновления": "VRR",
+        "Игровой ускоритель": "До 288 Гц при 1080p, с совместимым источником",
+        "Низкая задержка": "ALLM",
+        "Помощь в прицеливании": "Aiming Aid",
+        "Обработка изображения": "AI ClarityMaster, ContrastMaster, ColorMaster, MotionMaster",
+        "Звук": "Настройка ONKYO",
+        "Режим искусства": "Art Gallery",
+        "Дизайн": "Плоский корпус Ultra-slim unibody",
+        "Толщина корпуса": "39,9 мм",
+        "Система охлаждения": "Star Ring",
+        "Детский профиль": "Есть"
+      },
+      "source": "https://technosila.kg/products/qd-mini-led-televizor-tcl-55a400m-55-4k-144-gts",
+      "imageSources": [
+        "https://django-backend-production-0fe5.up.railway.app/media/products/1_lhMuQcL.webp",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/55_tKsWKPm.webp",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/3_GDqzMcN.webp"
+      ],
+      "sku": "OMEGA-DEMO-017",
+      "model": "55A400M",
+      "images": [
+        {
+          "id": "fc70c36c-395b-4bdf-8757-de8e9805c565",
+          "url": "/api/v1/store/media/fc70c36c-395b-4bdf-8757-de8e9805c565",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/1_lhMuQcL.webp"
+        },
+        {
+          "id": "fab2dafe-926d-4161-8ca2-a4df29b83446",
+          "url": "/api/v1/store/media/fab2dafe-926d-4161-8ca2-a4df29b83446",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/55_tKsWKPm.webp"
+        },
+        {
+          "id": "7d1292ab-6920-43a2-8567-3e7848d69be2",
+          "url": "/api/v1/store/media/7d1292ab-6920-43a2-8567-3e7848d69be2",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/3_GDqzMcN.webp"
+        }
+      ],
+      "description": "QD-Mini LED телевизор TCL 55A400M, 55″, 4K, 144 Гц.\n\nБренд: TCL. Диагональ: 55 дюймов. Разрешение: 4K Ultra HD. Частота обновления в 4K: 144 Гц. Технология экрана: QD-Mini LED, QLED. Подсветка: Mini LED. Локальное затемнение: Precise Dimming.\n\nПеред установкой проверьте размеры экрана, тип крепления и доступные подключения. Характеристики помогут подобрать телевизор под вашу комнату и источники видео."
+    },
+    {
+      "name": "QLED телевизор Hisense 43E7S, 43″, 4K",
+      "slug": "qled-televizor-hisense-43e7s-43-4k",
+      "brand": "Hisense",
+      "brandSlug": "hisense",
+      "category": "televizory",
+      "price": 26000,
+      "oldPrice": null,
+      "specs": {
+        "Бренд": "Hisense",
+        "Модель": "43E7S",
+        "Диагональ": "43 дюймов",
+        "Разрешение": "4K Ultra HD",
+        "Технология экрана": "QLED",
+        "Подсветка": "Direct LED (DLED)",
+        "Частота обновления": "60 Гц",
+        "Соотношение сторон": "16:9",
+        "Угол обзора": "178°",
+        "Smart TV": "Есть",
+        "Операционная система": "HomeOS U9.5",
+        "Мощность звука": "20 Вт",
+        "Объёмный звук": "Dolby Atmos",
+        "HDMI": "3 порта",
+        "USB": "2 порта",
+        "Ethernet LAN": "Есть",
+        "Возврат звука": "eARC",
+        "Размеры без подставки Ш×В×Г": "963 × 562 × 79 мм",
+        "Размеры с подставкой Ш×В×Г": "963 × 612 × 238 мм",
+        "Потребляемая мощность": "100 Вт",
+        "Потребление в ожидании": "0,5 Вт",
+        "Крепление VESA": "200 × 300 мм",
+        "Масса без подставки": "5,9 кг",
+        "HDR": "Dolby Vision, Dolby Vision IQ, HDR10, HDR10+, HDR10+ Adaptive, HLG",
+        "Wi-Fi": "Встроенный",
+        "Bluetooth": "Есть",
+        "Тюнер": "DVB-T/T2, DVB-C, DVB-S/S2",
+        "Игровой режим": "Game Mode Plus",
+        "Переменная частота обновления": "VRR 48–60 Гц",
+        "Автоматическая низкая задержка": "ALLM",
+        "HDMI — версия": "HDMI 2.1",
+        "Голосовое управление": "Есть",
+        "Масштабирование изображения": "AI 4K Upscaler",
+        "Обработка движения": "AI Smooth Motion",
+        "Режим кино": "Filmmaker Mode"
+      },
+      "source": "https://technosila.kg/products/qled-televizor-hisense-43e7s-43-4k",
+      "imageSources": [
+        "https://django-backend-production-0fe5.up.railway.app/media/products/1_MFw3hRD.webp",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/2_1DHzc05.webp",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/3_vUXt00c.webp"
+      ],
+      "sku": "OMEGA-DEMO-018",
+      "model": "43E7S",
+      "images": [
+        {
+          "id": "dd672b67-e516-42aa-8675-476917f0bbf2",
+          "url": "/api/v1/store/media/dd672b67-e516-42aa-8675-476917f0bbf2",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/1_MFw3hRD.webp"
+        },
+        {
+          "id": "4dacdc15-9297-4f8d-82af-a51346aea46f",
+          "url": "/api/v1/store/media/4dacdc15-9297-4f8d-82af-a51346aea46f",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/2_1DHzc05.webp"
+        },
+        {
+          "id": "4eecb54e-3944-44bd-8fe7-647c772a4a71",
+          "url": "/api/v1/store/media/4eecb54e-3944-44bd-8fe7-647c772a4a71",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/3_vUXt00c.webp"
+        }
+      ],
+      "description": "QLED телевизор Hisense 43E7S, 43″, 4K.\n\nБренд: Hisense. Диагональ: 43 дюймов. Разрешение: 4K Ultra HD. Технология экрана: QLED. Подсветка: Direct LED (DLED). Частота обновления: 60 Гц. Соотношение сторон: 16:9.\n\nПеред установкой проверьте размеры экрана, тип крепления и доступные подключения. Характеристики помогут подобрать телевизор под вашу комнату и источники видео."
+    },
+    {
+      "name": "Телевизор Samsung QE50LS03DAUXCE — 50″ The Frame QLED 4K",
+      "slug": "televizor-samsung-qe50ls03dauxce-50-the-frame-qled-4k",
+      "brand": "Samsung",
+      "brandSlug": "samsung",
+      "category": "televizory",
+      "price": 87000,
+      "oldPrice": 95000,
+      "specs": {
+        "Диагональ экрана": "50 дюймов",
+        "Технология экрана": "QLED, Dual LED",
+        "Разрешение": "3840 × 2160 (4K Ultra HD)",
+        "Частота обновления": "50 Гц",
+        "Процессор": "Quantum 4K",
+        "Поддержка HDR": "Quantum HDR, HDR10+ Adaptive",
+        "Smart TV": "Tizen",
+        "Покрытие экрана": "Матовое",
+        "Мощность звука": "20 Вт, 2 канала"
+      },
+      "source": "https://technosila.kg/products/televizor-samsung-qe50ls03dauxce-50-the-frame-qled-4k",
+      "imageSources": [
+        "https://django-backend-production-0fe5.up.railway.app/media/products/kz-ru-the-frame-ls03d-qe50ls03dauxce-541257447.jpeg",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/kz-ru-the-frame-ls03d-qe50ls03dauxce-541257424.jpeg"
+      ],
+      "sku": "OMEGA-DEMO-019",
+      "model": "QE50LS03DAUXCE",
+      "images": [
+        {
+          "id": "05a8b4ee-695e-40f2-8fd9-b8ebeec26a01",
+          "url": "/api/v1/store/media/05a8b4ee-695e-40f2-8fd9-b8ebeec26a01",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/kz-ru-the-frame-ls03d-qe50ls03dauxce-541257447.jpeg"
+        },
+        {
+          "id": "6d7aa055-d669-4a60-82de-7786146cab8f",
+          "url": "/api/v1/store/media/6d7aa055-d669-4a60-82de-7786146cab8f",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/kz-ru-the-frame-ls03d-qe50ls03dauxce-541257424.jpeg"
+        }
+      ],
+      "description": "Телевизор Samsung QE50LS03DAUXCE — 50″ The Frame QLED 4K.\n\nДиагональ экрана: 50 дюймов. Технология экрана: QLED, Dual LED. Разрешение: 3840 × 2160 (4K Ultra HD). Частота обновления: 50 Гц. Процессор: Quantum 4K. Поддержка HDR: Quantum HDR, HDR10+ Adaptive. Smart TV: Tizen.\n\nПеред установкой проверьте размеры экрана, тип крепления и доступные подключения. Характеристики помогут подобрать телевизор под вашу комнату и источники видео."
+    },
+    {
+      "name": "Телевизор LG 50QNED70B6C — 50″ QNED Mini LED 4K Smart TV",
+      "slug": "televizor-lg-50qned70b6c-50-qned-mini-led-4k-smart-tv",
+      "brand": "LG",
+      "brandSlug": "lg",
+      "category": "televizory",
+      "price": 46200,
+      "oldPrice": null,
+      "specs": {
+        "Диагональ экрана": "50 дюймов",
+        "Технология экрана": "QNED Mini LED",
+        "Разрешение": "3840 × 2160 (4K Ultra HD)",
+        "Частота обновления": "60 Гц",
+        "Процессор": "Alpha 7 AI 4K Gen9",
+        "Поддержка HDR": "HDR10, HLG",
+        "Smart TV": "webOS 26",
+        "Год модели": "2026"
+      },
+      "source": "https://technosila.kg/products/televizor-lg-50qned70b6c-50-qned-mini-led-4k-smart-tv",
+      "imageSources": [
+        "https://django-backend-production-0fe5.up.railway.app/media/products/medium01_iZyrxKO.jpg",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/medium02_qhowIBm.jpg"
+      ],
+      "sku": "OMEGA-DEMO-020",
+      "model": "50QNED70B6C",
+      "images": [
+        {
+          "id": "358ceaba-2081-4c75-86bb-69ee74825bc0",
+          "url": "/api/v1/store/media/358ceaba-2081-4c75-86bb-69ee74825bc0",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/medium01_iZyrxKO.jpg"
+        },
+        {
+          "id": "f1a2d565-73a4-4a10-8342-fc1e335d1547",
+          "url": "/api/v1/store/media/f1a2d565-73a4-4a10-8342-fc1e335d1547",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/medium02_qhowIBm.jpg"
+        }
+      ],
+      "description": "Телевизор LG 50QNED70B6C — 50″ QNED Mini LED 4K Smart TV.\n\nДиагональ экрана: 50 дюймов. Технология экрана: QNED Mini LED. Разрешение: 3840 × 2160 (4K Ultra HD). Частота обновления: 60 Гц. Процессор: Alpha 7 AI 4K Gen9. Поддержка HDR: HDR10, HLG. Smart TV: webOS 26.\n\nПеред установкой проверьте размеры экрана, тип крепления и доступные подключения. Характеристики помогут подобрать телевизор под вашу комнату и источники видео."
+    },
+    {
+      "name": "Стиральная машина LG F2V3PS6W 8кг",
+      "slug": "stiralnaya-mashina-lg-f2v3ps6w",
+      "brand": "LG",
+      "brandSlug": "lg",
+      "category": "stiralnye-mashiny",
+      "price": 36000,
+      "oldPrice": 40600,
+      "specs": {
+        "Модель": "F2V3PS6W",
+        "Тип": "Отдельностоящая, фронтальная загрузка, узкая, без сушки",
+        "Страна производства": "Китай",
+        "Цвет": "Белый, люк чёрный",
+        "Максимальная загрузка": "8 кг",
+        "Скорость отжима": "до 1200 об/мин",
+        "Класс энергопотребления": "А",
+        "Класс стирки": "А",
+        "Класс отжима": "B",
+        "Тип двигателя": "Инверторный, прямой привод Inverter Direct Drive",
+        "Количество программ": "14",
+        "Программы": "Хлопок, Синтетика, Шерсть, Спортивная одежда, Гипоаллергенная (с обработкой паром), Тихая стирка, Быстрая 14 мин, Очистка барабана",
+        "AI DD™ — определяет вес и тип ткани": "Да",
+        "6 движений заботы (6 Motion DD)": "Да",
+        "Обработка паром Steam™": "Да",
+        "Smart Diagnosis — мобильная диагностика": "Да",
+        "Дозагрузка белья": "Да",
+        "Отложенный старт": "Да",
+        "Защита от детей": "Да",
+        "Диаметр люка": "35 см",
+        "Уровень шума": "54 дБ (стирка) / 71 дБ (отжим)",
+        "Размеры (ШхВхГ)": "60 x 85 x 47,5 см",
+        "Вес": "56 кг"
+      },
+      "source": "https://technosila.kg/products/stiralnaya-mashina-lg-f2v3ps6w",
+      "imageSources": [
+        "https://django-backend-production-0fe5.up.railway.app/media/products/thum-1600x1062_fZVOHbt.avif",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/thum-1600x1062_1_sglNPYb.avif",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/thum-1600x1062_2_4H9Oqut.avif"
+      ],
+      "sku": "OMEGA-DEMO-021",
+      "model": "F2V3PS6W",
+      "images": [
+        {
+          "id": "616e69c5-7f4a-4a51-837e-668c20dd1f64",
+          "url": "/api/v1/store/media/616e69c5-7f4a-4a51-837e-668c20dd1f64",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/thum-1600x1062_fZVOHbt.avif"
+        },
+        {
+          "id": "9ad30edc-608e-41e5-8d4d-d1e00c2b5a9c",
+          "url": "/api/v1/store/media/9ad30edc-608e-41e5-8d4d-d1e00c2b5a9c",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/thum-1600x1062_1_sglNPYb.avif"
+        },
+        {
+          "id": "608cee78-7a73-4a56-8ef9-029d173a22c5",
+          "url": "/api/v1/store/media/608cee78-7a73-4a56-8ef9-029d173a22c5",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/thum-1600x1062_2_4H9Oqut.avif"
+        }
+      ],
+      "description": "Стиральная машина LG F2V3PS6W 8кг.\n\nТип: Отдельностоящая, фронтальная загрузка, узкая, без сушки. Цвет: Белый, люк чёрный. Максимальная загрузка: 8 кг. Скорость отжима: до 1200 об/мин. Класс энергопотребления: А. Класс стирки: А. Класс отжима: B.\n\nПодбирайте загрузку и программу в соответствии с типом ткани и указаниями на ярлыках одежды. Перед установкой проверьте габариты и место подключения воды и слива."
+    },
+    {
+      "name": "Стиральная машина Toshiba TW-T37BZP115MWM(WT), 10,5 кг",
+      "slug": "stiralnaya-mashina-toshiba-tw-t37bzp115mwmwt-105-kg",
+      "brand": "Toshiba",
+      "brandSlug": "toshiba",
+      "category": "stiralnye-mashiny",
+      "price": 52000,
+      "oldPrice": 57900,
+      "specs": {
+        "Тип": "Стиральная машина",
+        "Бренд": "Toshiba",
+        "Полная модель": "TW-T37BZP115MWM(WT)",
+        "Серия": "T37, JAPANDi",
+        "Тип загрузки": "Фронтальная",
+        "Максимальная загрузка": "10,5 кг",
+        "Максимальная скорость отжима": "1400 об/мин",
+        "Регулировка отжима": "0 / 400 / 600 / 800 / 1000 / 1200 / 1400 об/мин",
+        "Двигатель": "Origin Inverter, BLDC",
+        "Количество программ": "10",
+        "Программы": "Хлопок, быстрая 12/45 минут, белые вещи, удаление пятен, ColorAlive, постельное бельё, гигиена, шерсть, отжим, загружаемые программы",
+        "Технология стирки": "The GreatWaves 2.0",
+        "Обработка паром": "GreatSteam",
+        "Автоматическое дозирование": "SenseDose",
+        "Технология микропузырьков": "Ultra Fine Bubble Pro / OriginColor",
+        "Функция Aroma+": "Да",
+        "Управление": "Сенсорная панель и приложение TSmartLife",
+        "Температура стирки": "20 / 30 / 40 / 60 / 90 °C",
+        "Объём барабана": "62 л",
+        "Диаметр барабана": "535 мм",
+        "Диаметр загрузочного отверстия": "365 мм",
+        "Цвет": "Белый Fuji White",
+        "Потребляемая мощность": "1950 Вт",
+        "Напряжение": "220–240 В",
+        "Частота": "50 Гц",
+        "Максимальный ток": "10 А",
+        "Рабочее давление воды": "0,05–1 МПа",
+        "Длина заливного шланга": "1 м",
+        "Длина сливного шланга": "1,6 м",
+        "Размеры (Ш × Г × В)": "595 × 582 × 850 мм",
+        "Глубина корпуса без выступающих частей": "535 мм",
+        "Вес нетто": "68 кг"
+      },
+      "source": "https://technosila.kg/products/stiralnaya-mashina-toshiba-tw-t37bzp115mwmwt-105-kg",
+      "imageSources": [
+        "https://django-backend-production-0fe5.up.railway.app/media/products/1_J2NdqPH.png",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/2_OsLBpe9.png",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/4_bvOtITw.png"
+      ],
+      "sku": "OMEGA-DEMO-022",
+      "model": "TW-T37BZP115MWM(WT)",
+      "images": [
+        {
+          "id": "98572385-fbf5-47af-8050-8390e58d0a19",
+          "url": "/api/v1/store/media/98572385-fbf5-47af-8050-8390e58d0a19",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/1_J2NdqPH.png"
+        },
+        {
+          "id": "6d240856-bb91-4d94-83ea-d59ac8bfd0b1",
+          "url": "/api/v1/store/media/6d240856-bb91-4d94-83ea-d59ac8bfd0b1",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/2_OsLBpe9.png"
+        },
+        {
+          "id": "3f05363c-52e3-42cd-88df-6fbf7e4ff51a",
+          "url": "/api/v1/store/media/3f05363c-52e3-42cd-88df-6fbf7e4ff51a",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/4_bvOtITw.png"
+        }
+      ],
+      "description": "Стиральная машина Toshiba TW-T37BZP115MWM(WT), 10,5 кг.\n\nТип: Стиральная машина. Бренд: Toshiba. Полная модель: TW-T37BZP115MWM(WT). Серия: T37, JAPANDi. Тип загрузки: Фронтальная. Максимальная загрузка: 10,5 кг. Максимальная скорость отжима: 1400 об/мин.\n\nПодбирайте загрузку и программу в соответствии с типом ткани и указаниями на ярлыках одежды. Перед установкой проверьте габариты и место подключения воды и слива."
+    },
+    {
+      "name": "Стиральная машина Samsung WW60AG4S00CELD",
+      "slug": "stiralnaya-mashina-samsung-ww60ag4s00celd",
+      "brand": "Samsung",
+      "brandSlug": "samsung",
+      "category": "stiralnye-mashiny",
+      "price": 29600,
+      "oldPrice": null,
+      "specs": {
+        "Модель": "WW60AG4S00CELD",
+        "Тип": "Фронтальная, отдельностоящая, узкая",
+        "Цвет": "Белый, дверца чёрная",
+        "Максимальная загрузка": "6 кг",
+        "Скорость отжима": "1000 об/мин",
+        "Класс энергопотребления": "A+++",
+        "Энергопотребление за цикл": "0,9 кВт·ч",
+        "Расход воды за цикл": "36 л",
+        "Двигатель": "Инверторный Digital Inverter",
+        "Функция пара": "Да",
+        "Программы": "Хлопок, Эко-хлопок, Синтетика, Смешанная загрузка, Шерсть/деликатные, Постельные принадлежности, Цветные ткани, Интенсивная, Быстрая 15 мин, Гигиена паром, Полоскание + отжим, Слив/отжим, Очистка барабана",
+        "Дополнительные функции": "Предварительная стирка, Замачивание, Дополнительное полоскание, Отсрочка окончания",
+        "StayClean — самоочищающийся лоток для моющих средств": "Да",
+        "Smart Check — диагностика через смартфон": "Да",
+        "Volt Control — защита от перепадов напряжения": "Да",
+        "Блокировка от детей": "Да",
+        "Дисплей": "LED",
+        "Уровень шума (стирка / отжим)": "56 / 75 дБ",
+        "Вес": "51 кг",
+        "Размеры (ШхВхГ)": "60 x 85 x 45 см"
+      },
+      "source": "https://technosila.kg/products/stiralnaya-mashina-samsung-ww60ag4s00celd",
+      "imageSources": [
+        "https://django-backend-production-0fe5.up.railway.app/media/products/img_0_8_1354_0_6_wBPLas.webp",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/img_0_8_1354_0_6_uWr8hK.webp",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/img_0_8_1354_0_6_E6ioY8.webp"
+      ],
+      "sku": "OMEGA-DEMO-023",
+      "model": "WW60AG4S00CELD",
+      "images": [
+        {
+          "id": "c144756b-d07c-4eb1-8e01-d3e19e015941",
+          "url": "/api/v1/store/media/c144756b-d07c-4eb1-8e01-d3e19e015941",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/img_0_8_1354_0_6_wBPLas.webp"
+        },
+        {
+          "id": "211ed7ae-3685-48a7-8f75-b33d299e6aa7",
+          "url": "/api/v1/store/media/211ed7ae-3685-48a7-8f75-b33d299e6aa7",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/img_0_8_1354_0_6_uWr8hK.webp"
+        },
+        {
+          "id": "f34951d2-7a27-4592-8680-054063dc7063",
+          "url": "/api/v1/store/media/f34951d2-7a27-4592-8680-054063dc7063",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/img_0_8_1354_0_6_E6ioY8.webp"
+        }
+      ],
+      "description": "Стиральная машина Samsung WW60AG4S00CELD.\n\nТип: Фронтальная, отдельностоящая, узкая. Цвет: Белый, дверца чёрная. Максимальная загрузка: 6 кг. Скорость отжима: 1000 об/мин. Класс энергопотребления: A+++. Энергопотребление за цикл: 0,9 кВт·ч. Расход воды за цикл: 36 л.\n\nПодбирайте загрузку и программу в соответствии с типом ткани и указаниями на ярлыках одежды. Перед установкой проверьте габариты и место подключения воды и слива."
+    },
+    {
+      "name": "Стиральная машина Bosch WGB2441XME",
+      "slug": "stiralnaya-mashina-bosch-wgb2441xme",
+      "brand": "Bosch",
+      "brandSlug": "bosch",
+      "category": "stiralnye-mashiny",
+      "price": 109200,
+      "oldPrice": 136400,
+      "specs": {
+        "Тип": "Фронтальная, отдельностоящая",
+        "Максимальная загрузка": "9 кг",
+        "Максимальная скорость отжима": "1400 об/мин",
+        "Габариты (Ш×Г×В)": "59,8 × 59 × 84,5 см",
+        "Класс энергоэффективности": "A",
+        "Двигатель": "EcoSilence Drive, инверторный",
+        "Система управления водой": "ActiveWater Plus",
+        "Барабан": "VarioDrum, объём 65 л, внутренняя подсветка",
+        "Умные функции": "Home Connect: удалённый контроль и управление",
+        "Быстрые функции": "SpeedPerfect, Super Quick 15/30",
+        "Программы и уход": "Хлопок, деликатные ткани, смешанное бельё, шерсть; паровая обработка и очистка барабана"
+      },
+      "source": "https://technosila.kg/products/stiralnaya-mashina-bosch-wgb2441xme",
+      "imageSources": [
+        "https://django-backend-production-0fe5.up.railway.app/media/products/1_RuHvyMv.webp",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/2_1mO3uWf.webp",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/3_334XV6l.webp"
+      ],
+      "sku": "OMEGA-DEMO-024",
+      "model": "WGB2441XME",
+      "images": [
+        {
+          "id": "7ad40905-c396-45b5-85b0-e01a167ae570",
+          "url": "/api/v1/store/media/7ad40905-c396-45b5-85b0-e01a167ae570",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/1_RuHvyMv.webp"
+        },
+        {
+          "id": "ae297e82-ad37-48b9-865f-5926ae8c00e7",
+          "url": "/api/v1/store/media/ae297e82-ad37-48b9-865f-5926ae8c00e7",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/2_1mO3uWf.webp"
+        },
+        {
+          "id": "67beaed0-d70e-4a9f-8d44-a3650c6e04c2",
+          "url": "/api/v1/store/media/67beaed0-d70e-4a9f-8d44-a3650c6e04c2",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/3_334XV6l.webp"
+        }
+      ],
+      "description": "Стиральная машина Bosch WGB2441XME.\n\nТип: Фронтальная, отдельностоящая. Максимальная загрузка: 9 кг. Максимальная скорость отжима: 1400 об/мин. Габариты (Ш×Г×В): 59,8 × 59 × 84,5 см. Класс энергоэффективности: A. Двигатель: EcoSilence Drive, инверторный. Система управления водой: ActiveWater Plus.\n\nПодбирайте загрузку и программу в соответствии с типом ткани и указаниями на ярлыках одежды. Перед установкой проверьте габариты и место подключения воды и слива."
+    },
+    {
+      "name": "Стиральная машина Midea MFN60-S1003 Slim 6кг",
+      "slug": "stiralnaya-mashina-midea-mfn60-s1003-slim",
+      "brand": "Midea",
+      "brandSlug": "midea",
+      "category": "stiralnye-mashiny",
+      "price": 22500,
+      "oldPrice": 25400,
+      "specs": {
+        "Модель": "MFN60-S1003 Slim (Nebula series)",
+        "Тип": "Стиральная машина с фронтальной загрузкой",
+        "Цвет": "Белый",
+        "Производство": "Китай",
+        "Максимальная загрузка": "6 кг",
+        "Скорость отжима": "до 1000 об/мин",
+        "Класс энергопотребления": "A+++",
+        "Тип мотора": "Стандартный",
+        "Количество программ": "15",
+        "Обработка паром": "Нет",
+        "Быстрая стирка": "15 и 45 минут",
+        "Размеры (Ш×Г×В)": "595 × 400 × 850 мм",
+        "Автовзвешивание": "Да",
+        "Очистка барабана": "Да",
+        "Автобалансировка": "Да",
+        "Вес": "50 кг",
+        "Максимальная температура": "90 °C"
+      },
+      "source": "https://technosila.kg/products/stiralnaya-mashina-midea-mfn60-s1003-slim",
+      "imageSources": [
+        "https://django-backend-production-0fe5.up.railway.app/media/products/1mfn60-s1003-700x950.png",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/2mfn60-s1003_3-700x394.png",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/3mfn60-s1003_2-700x869.png"
+      ],
+      "sku": "OMEGA-DEMO-025",
+      "model": "MFN60-S1003 Slim (Nebula series)",
+      "images": [
+        {
+          "id": "191d4a38-c818-4f0e-82d7-e1ee289feed4",
+          "url": "/api/v1/store/media/191d4a38-c818-4f0e-82d7-e1ee289feed4",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/1mfn60-s1003-700x950.png"
+        },
+        {
+          "id": "e45bc355-d262-46a4-813e-3e49d4d9757b",
+          "url": "/api/v1/store/media/e45bc355-d262-46a4-813e-3e49d4d9757b",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/2mfn60-s1003_3-700x394.png"
+        },
+        {
+          "id": "054a3d62-1416-45e1-8dcb-602a6254f0d7",
+          "url": "/api/v1/store/media/054a3d62-1416-45e1-8dcb-602a6254f0d7",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/3mfn60-s1003_2-700x869.png"
+        }
+      ],
+      "description": "Стиральная машина Midea MFN60-S1003 Slim 6кг.\n\nТип: Стиральная машина с фронтальной загрузкой. Цвет: Белый. Максимальная загрузка: 6 кг. Скорость отжима: до 1000 об/мин. Класс энергопотребления: A+++. Тип мотора: Стандартный. Количество программ: 15.\n\nПодбирайте загрузку и программу в соответствии с типом ткани и указаниями на ярлыках одежды. Перед установкой проверьте габариты и место подключения воды и слива."
+    },
+    {
+      "name": "Стиральная машина Hansa WHE6100WL 6кг",
+      "slug": "stiralnaya-mashina-hansa-whe6100wl",
+      "brand": "Hansa",
+      "brandSlug": "hansa",
+      "category": "stiralnye-mashiny",
+      "price": 23000,
+      "oldPrice": 28700,
+      "specs": {
+        "Модель": "WHE6100WL",
+        "Тип": "Фронтальная, отдельностоящая, сверхузкая",
+        "Цвет": "Белый",
+        "Максимальная загрузка": "6 кг",
+        "Скорость отжима": "1000 об/мин",
+        "Класс энергопотребления": "A++",
+        "Класс стирки / отжима": "A / C",
+        "Энергопотребление за цикл": "0,648 кВт·ч",
+        "Расход воды за цикл": "52,5 л",
+        "Двигатель": "Стандартный",
+        "Программы": "Хлопок, Синтетика, Шерсть, Шёлковые ткани, Деликатная, Ручная стирка, Джинсы, Тёмные ткани, Спортивная одежда, Детская одежда, Анти-аллергия, Быстрая",
+        "Дополнительные режимы": "Полоскание, Дополнительное полоскание, Отжим",
+        "Отсрочка запуска": "Да",
+        "Защита от протечек": "Да",
+        "Контроль пенообразования": "Да",
+        "Блокировка от детей": "Да",
+        "Дисплей": "Да",
+        "Уровень шума (стирка / отжим)": "54 / 80 дБ",
+        "Производство": "Китай",
+        "Вес": "52 кг",
+        "Размеры (ШхВхГ)": "59,5 x 85 x 40 см"
+      },
+      "source": "https://technosila.kg/products/stiralnaya-mashina-hansa-whe6100wl",
+      "imageSources": [
+        "https://django-backend-production-0fe5.up.railway.app/media/products/img_0_8_1447_0_6_GpkcWf.webp",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/img_0_8_1447_0_6_TxdVNt.webp",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/img_0_8_1447_0_6_hZT9MR.webp"
+      ],
+      "sku": "OMEGA-DEMO-026",
+      "model": "WHE6100WL",
+      "images": [
+        {
+          "id": "153a8440-6e3d-4a4f-837b-f5e625d5bf15",
+          "url": "/api/v1/store/media/153a8440-6e3d-4a4f-837b-f5e625d5bf15",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/img_0_8_1447_0_6_GpkcWf.webp"
+        },
+        {
+          "id": "0c7c3379-754e-4466-833c-c8bf1c935968",
+          "url": "/api/v1/store/media/0c7c3379-754e-4466-833c-c8bf1c935968",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/img_0_8_1447_0_6_TxdVNt.webp"
+        },
+        {
+          "id": "0074bacf-5be6-4799-857a-5c0ac9cdf618",
+          "url": "/api/v1/store/media/0074bacf-5be6-4799-857a-5c0ac9cdf618",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/img_0_8_1447_0_6_hZT9MR.webp"
+        }
+      ],
+      "description": "Стиральная машина Hansa WHE6100WL 6кг.\n\nТип: Фронтальная, отдельностоящая, сверхузкая. Цвет: Белый. Максимальная загрузка: 6 кг. Скорость отжима: 1000 об/мин. Класс энергопотребления: A++. Класс стирки / отжима: A / C. Энергопотребление за цикл: 0,648 кВт·ч.\n\nПодбирайте загрузку и программу в соответствии с типом ткани и указаниями на ярлыках одежды. Перед установкой проверьте габариты и место подключения воды и слива."
+    },
+    {
+      "name": "Стиральная машина Gorenje WNHPI84AS/AR — 8 кг",
+      "slug": "stiralnaya-mashina-gorenje-wnhpi84asar-8-kg",
+      "brand": "Gorenje",
+      "brandSlug": "gorenje",
+      "category": "stiralnye-mashiny",
+      "price": 29300,
+      "oldPrice": 36600,
+      "specs": {
+        "Модель": "WNHPI84AS/AR",
+        "Тип": "Стиральная машина с фронтальной загрузкой",
+        "Цвет": "Графитовый",
+        "Производство": "Китай",
+        "Максимальная загрузка": "8 кг",
+        "Скорость отжима": "1400 об/мин",
+        "Класс энергопотребления": "А",
+        "Тип мотора": "Инверторный Inverter PowerDrive",
+        "Количество программ": "14",
+        "Программы": "Хлопок  Синтетика  Шерсть  Быстрая стирка  Спорт  Микс  Экстрагигиена  Эко 40–60 °C  Черное белье  Быстрая 15'  Интенсивная 59'  Пуховые вещи  Отжим  Полоскание  Самоочистка SterilTub",
+        "Обработка паром": "Да, SteamTech",
+        "Самоочистка барабана": "Да",
+        "Уровень шума при стирке / отжиме": "56 дБ 72 дБ",
+        "Размеры (В×Ш×Г)": "850 × 595 × 540 мм",
+        "Тип барабана": "RainDrop",
+        "Быстрая стирка": "15 минут"
+      },
+      "source": "https://technosila.kg/products/stiralnaya-mashina-gorenje-wnhpi84asar-8-kg",
+      "imageSources": [
+        "https://django-backend-production-0fe5.up.railway.app/media/products/1_VZ5eOI7.png",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/2_zSJmLMR.png",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/3_yFkpIpy.png"
+      ],
+      "sku": "OMEGA-DEMO-027",
+      "model": "WNHPI84AS/AR",
+      "images": [
+        {
+          "id": "581e1deb-616e-4d22-8e22-d2becfb7fd32",
+          "url": "/api/v1/store/media/581e1deb-616e-4d22-8e22-d2becfb7fd32",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/1_VZ5eOI7.png"
+        },
+        {
+          "id": "7b4ae5ed-7826-472c-8640-60b28435ccd1",
+          "url": "/api/v1/store/media/7b4ae5ed-7826-472c-8640-60b28435ccd1",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/2_zSJmLMR.png"
+        },
+        {
+          "id": "1b6a0945-14ea-42de-8d3a-9684274fa3ea",
+          "url": "/api/v1/store/media/1b6a0945-14ea-42de-8d3a-9684274fa3ea",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/3_yFkpIpy.png"
+        }
+      ],
+      "description": "Стиральная машина Gorenje WNHPI84AS/AR — 8 кг.\n\nТип: Стиральная машина с фронтальной загрузкой. Цвет: Графитовый. Максимальная загрузка: 8 кг. Скорость отжима: 1400 об/мин. Класс энергопотребления: А. Тип мотора: Инверторный Inverter PowerDrive. Количество программ: 14.\n\nПодбирайте загрузку и программу в соответствии с типом ткани и указаниями на ярлыках одежды. Перед установкой проверьте габариты и место подключения воды и слива."
+    },
+    {
+      "name": "Стиральная машина Бирюса WM-ME610/08 — 6 кг",
+      "slug": "stiralnaya-mashina-biryusa-wm-me61008-6-kg",
+      "brand": "Бирюса",
+      "brandSlug": "biryusa",
+      "category": "stiralnye-mashiny",
+      "price": 22000,
+      "oldPrice": null,
+      "specs": {
+        "Тип": "Стиральная машина с фронтальной загрузкой",
+        "Фирма": "Бирюса",
+        "Цвет": "Белый",
+        "Максимальная загрузка": "6 кг",
+        "Программы": "23",
+        "Тип мотора": "Коллекторный",
+        "Быстрая стирка": "15 / 30 / 45 мин",
+        "Самоочистка барабана": "Да",
+        "Класс энергоэффективности": "А+",
+        "Уровень шума при стирке / отжиме": "64 дБ / 79 дБ",
+        "Сборка": "Китай",
+        "Габариты (Ш х В х Г)": "595 × 850 × 400 мм"
+      },
+      "source": "https://technosila.kg/products/stiralnaya-mashina-biryusa-wm-me61008-6-kg",
+      "imageSources": [
+        "https://django-backend-production-0fe5.up.railway.app/media/products/1-biryusa-wm-me610-08-217.jpeg",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/2-261e548-eca1-451a-8a0f-935fab89ba8c.webp",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/3-2b2857b5-0238-43cb-bd96-1446441c80ca.webp"
+      ],
+      "sku": "OMEGA-DEMO-028",
+      "model": "WM-ME610/08",
+      "images": [
+        {
+          "id": "1a96537d-41ff-444f-83fb-e79e4db9a1f4",
+          "url": "/api/v1/store/media/1a96537d-41ff-444f-83fb-e79e4db9a1f4",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/1-biryusa-wm-me610-08-217.jpeg"
+        },
+        {
+          "id": "99829f90-6de1-4b47-8829-d7ee43053272",
+          "url": "/api/v1/store/media/99829f90-6de1-4b47-8829-d7ee43053272",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/2-261e548-eca1-451a-8a0f-935fab89ba8c.webp"
+        },
+        {
+          "id": "43cca2df-3e3e-47a5-8cf2-090cbc40e481",
+          "url": "/api/v1/store/media/43cca2df-3e3e-47a5-8cf2-090cbc40e481",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/3-2b2857b5-0238-43cb-bd96-1446441c80ca.webp"
+        }
+      ],
+      "description": "Стиральная машина Бирюса WM-ME610/08 — 6 кг.\n\nТип: Стиральная машина с фронтальной загрузкой. Цвет: Белый. Максимальная загрузка: 6 кг. Программы: 23. Тип мотора: Коллекторный. Быстрая стирка: 15 / 30 / 45 мин. Самоочистка барабана: Да.\n\nПодбирайте загрузку и программу в соответствии с типом ткани и указаниями на ярлыках одежды. Перед установкой проверьте габариты и место подключения воды и слива."
+    },
+    {
+      "name": "Стиральная машина LG F2V3FS4W 9кг",
+      "slug": "stiralnaya-mashina-lg-f2v3fs4w",
+      "brand": "LG",
+      "brandSlug": "lg",
+      "category": "stiralnye-mashiny",
+      "price": 39000,
+      "oldPrice": 44200,
+      "specs": {
+        "Модель": "F2V3FS4W",
+        "Тип": "Отдельностоящая, фронтальная загрузка, узкая, без сушки",
+        "Цвет": "Белый, дверца из чёрного тонированного закалённого стекла",
+        "Максимальная загрузка": "9 кг",
+        "Скорость отжима": "до 1400 об/мин (1400/1200/1000/800/400/без отжима)",
+        "Класс энергопотребления": "А",
+        "Тип двигателя": "Инверторный, прямой привод Inverter Direct Drive (гарантия на мотор 10 лет)",
+        "Программы": "Хлопок, Смешанная, Эко 40-60, Гипоаллергенная, Деликатная, Шерсть, Пуховые вещи, Одежда для малышей, Спортивная одежда, Бесшумная, Быстро 14, Полоскание + отжим, Очистка барабана",
+        "Температура стирки": "Холодная / 20 / 30 / 40 / 60 / 95 °C",
+        "AI DD™ — определяет вес и мягкость ткани": "Да",
+        "6 движений заботы (6 Motion DD)": "Да",
+        "Обработка паром Steam™": "Да",
+        "Дозагрузка белья": "Да",
+        "Предварительная стирка": "Да",
+        "Полоскание+": "Да",
+        "Отложенный старт": "3–19 ч",
+        "Блокировка от детей": "Да",
+        "Система обнаружения пены": "Да",
+        "Wi-Fi": "Нет",
+        "Размеры (ШхВхГ)": "60 x 85 x 47,5 см (с дверцей 53,5 см)",
+        "Вес": "56 кг"
+      },
+      "source": "https://technosila.kg/products/stiralnaya-mashina-lg-f2v3fs4w",
+      "imageSources": [
+        "https://django-backend-production-0fe5.up.railway.app/media/products/thum-1600x1062_jyXpamv.avif",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/thum-1600x1062_1_AxrQpEH.avif",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/thum-1600x1062_4_vZIYBB4.avif"
+      ],
+      "sku": "OMEGA-DEMO-029",
+      "model": "F2V3FS4W",
+      "images": [
+        {
+          "id": "dda19056-9871-4aab-86e2-75b18abcf020",
+          "url": "/api/v1/store/media/dda19056-9871-4aab-86e2-75b18abcf020",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/thum-1600x1062_jyXpamv.avif"
+        },
+        {
+          "id": "49a4bfb7-4893-44c3-8e3e-a1306e58b1d6",
+          "url": "/api/v1/store/media/49a4bfb7-4893-44c3-8e3e-a1306e58b1d6",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/thum-1600x1062_1_AxrQpEH.avif"
+        },
+        {
+          "id": "748427ca-e7ba-406f-895c-9e07036655f9",
+          "url": "/api/v1/store/media/748427ca-e7ba-406f-895c-9e07036655f9",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/thum-1600x1062_4_vZIYBB4.avif"
+        }
+      ],
+      "description": "Стиральная машина LG F2V3FS4W 9кг.\n\nТип: Отдельностоящая, фронтальная загрузка, узкая, без сушки. Цвет: Белый, дверца из чёрного тонированного закалённого стекла. Максимальная загрузка: 9 кг. Скорость отжима: до 1400 об/мин (1400/1200/1000/800/400/без отжима). Класс энергопотребления: А. Тип двигателя: Инверторный, прямой привод Inverter Direct Drive (гарантия на мотор 10 лет). Программы: Хлопок, Смешанная, Эко 40-60, Гипоаллергенная, Деликатная, Шерсть, Пуховые вещи, Одежда для малышей, Спортивная одежда, Бесшумная, Быстро 14, Полоскание + отжим, Очистка барабана.\n\nПодбирайте загрузку и программу в соответствии с типом ткани и указаниями на ярлыках одежды. Перед установкой проверьте габариты и место подключения воды и слива."
+    },
+    {
+      "name": "Стиральная машина Samsung WW65AG4S21CELD",
+      "slug": "stiralnaya-mashina-samsung-ww65ag4s21celd",
+      "brand": "Samsung",
+      "brandSlug": "samsung",
+      "category": "stiralnye-mashiny",
+      "price": 31000,
+      "oldPrice": null,
+      "specs": {
+        "Модель": "WW65AG4S21CELD",
+        "Тип": "Фронтальная, отдельностоящая, узкая",
+        "Цвет": "Белый, дверца чёрная",
+        "Максимальная загрузка": "6,5 кг",
+        "Скорость отжима": "1200 об/мин",
+        "Класс энергопотребления": "A+++",
+        "Энергопотребление за цикл": "0,84 кВт·ч",
+        "Расход воды за цикл": "39 л",
+        "Двигатель": "Инверторный Digital Inverter",
+        "Ecobubble — стирка активной пеной": "Да",
+        "Bubble Soak — замачивание в пене": "Да",
+        "Функция пара": "Да",
+        "Программы": "Хлопок, Эко-хлопок, Синтетика, Смешанная загрузка, Шерсть/деликатные, Постельные принадлежности, Интенсивная, Super Eco Wash, Быстрая 15 мин, Гигиена паром, Полоскание + отжим, Слив/отжим, Очистка барабана",
+        "Дополнительные функции": "Предварительная стирка, Дополнительное полоскание, Отсрочка окончания",
+        "StayClean — самоочищающийся лоток для моющих средств": "Да",
+        "Smart Check — диагностика через смартфон": "Да",
+        "Volt Control — защита от перепадов напряжения": "Да",
+        "Блокировка от детей": "Да",
+        "Дисплей": "LED",
+        "Уровень шума (стирка / отжим)": "56 / 75 дБ",
+        "Вес": "51 кг",
+        "Размеры (ШхВхГ)": "60 x 85 x 45 см"
+      },
+      "source": "https://technosila.kg/products/stiralnaya-mashina-samsung-ww65ag4s21celd",
+      "imageSources": [
+        "https://django-backend-production-0fe5.up.railway.app/media/products/10418.png_w630_h480_resize.png",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/10419.png_w630_h480_resize.png",
+        "https://django-backend-production-0fe5.up.railway.app/media/products/10420.png_w630_h480_resize.png"
+      ],
+      "sku": "OMEGA-DEMO-030",
+      "model": "WW65AG4S21CELD",
+      "images": [
+        {
+          "id": "a42ece83-68ea-4649-8eff-71ccda248227",
+          "url": "/api/v1/store/media/a42ece83-68ea-4649-8eff-71ccda248227",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/10418.png_w630_h480_resize.png"
+        },
+        {
+          "id": "e5329ed8-1a59-467d-8095-fc2adce1d3e6",
+          "url": "/api/v1/store/media/e5329ed8-1a59-467d-8095-fc2adce1d3e6",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/10419.png_w630_h480_resize.png"
+        },
+        {
+          "id": "006f4f0e-1283-4a30-86e3-5605973298a4",
+          "url": "/api/v1/store/media/006f4f0e-1283-4a30-86e3-5605973298a4",
+          "source": "https://django-backend-production-0fe5.up.railway.app/media/products/10420.png_w630_h480_resize.png"
+        }
+      ],
+      "description": "Стиральная машина Samsung WW65AG4S21CELD.\n\nТип: Фронтальная, отдельностоящая, узкая. Цвет: Белый, дверца чёрная. Максимальная загрузка: 6,5 кг. Скорость отжима: 1200 об/мин. Класс энергопотребления: A+++. Энергопотребление за цикл: 0,84 кВт·ч. Расход воды за цикл: 39 л.\n\nПодбирайте загрузку и программу в соответствии с типом ткани и указаниями на ярлыках одежды. Перед установкой проверьте габариты и место подключения воды и слива."
+    },
+    {
+      "name": "Кондиционер CHANGHONG CHG-7QB",
+      "slug": "kondicioner-changhong-chg-7qb",
+      "brand": "CHANGHONG",
+      "brandSlug": "changhong",
+      "category": "kondicionery",
+      "price": 20260,
+      "oldPrice": null,
+      "specs": {
+        "Тип": "Настенная сплит-система",
+        "Цвет": "Белый",
+        "Компрессор": "Обычный, неинверторный",
+        "Режимы": "Охлаждение, обогрев, осушение, вентиляция",
+        "Уровень шума": "30 дБ",
+        "Хладагент": "R410A",
+        "Размеры внутреннего блока": "720 × 201 × 270 мм",
+        "Вес внутреннего блока": "7 кг",
+        "Таймер": "Есть",
+        "Пульт ДУ": "Есть"
+      },
+      "source": "https://kupi.kg/catalog/klimaticheskaya_tehnika/kondicioneri/i_14654_kondicioner_changhong_chg_7qb",
+      "imageSources": [
+        "https://kupi.kg/cache/files/38461.jpg_w800_h800_resize.jpg?t=1789438030"
+      ],
+      "sku": "OMEGA-DEMO-031",
+      "model": "CHG-7QB",
+      "images": [
+        {
+          "id": "66f5adbf-0bc4-40e3-87f5-4c45fc32a60f",
+          "url": "/api/v1/store/media/66f5adbf-0bc4-40e3-87f5-4c45fc32a60f",
+          "source": "https://kupi.kg/cache/files/38461.jpg_w800_h800_resize.jpg?t=1789438030"
+        }
+      ],
+      "description": "Кондиционер CHANGHONG CHG-7QB.\n\nТип: Настенная сплит-система. Цвет: Белый. Компрессор: Обычный, неинверторный. Режимы: Охлаждение, обогрев, осушение, вентиляция. Уровень шума: 30 дБ. Хладагент: R410A. Размеры внутреннего блока: 720 × 201 × 270 мм.\n\nПеред покупкой согласуйте подбор мощности и место монтажа со специалистом. Условия установки и стоимость монтажных работ уточняются отдельно."
+    },
+    {
+      "name": "Кондиционер TCL TAC-SV09HS",
+      "slug": "kondicioner-tcl-tac-sv09hs",
+      "brand": "TCL",
+      "brandSlug": "tcl",
+      "category": "kondicionery",
+      "price": 20520,
+      "oldPrice": null,
+      "specs": {
+        "Тип": "Настенная сплит-система",
+        "Компрессор": "Обычный, On/Off",
+        "Мощность охлаждения": "2640 Вт",
+        "Мощность обогрева": "2640 Вт",
+        "Потребление при охлаждении": "800 Вт",
+        "Потребление при обогреве": "715 Вт",
+        "Шум внутреннего блока": "24 дБ",
+        "Шум наружного блока": "53 дБ",
+        "Вес внутреннего блока": "8,5 кг",
+        "Вес наружного блока": "25 кг",
+        "Размеры внутреннего блока": "778 × 274 × 194 мм"
+      },
+      "source": "https://kupi.kg/catalog/klimaticheskaya_tehnika/kondicioneri/i_17112_kondicioner_tcl_tac_sv09hs",
+      "imageSources": [
+        "https://kupi.kg/cache/files/52169.jpg_w800_h800_resize.jpg?t=1789408071",
+        "https://kupi.kg/cache/files/52170.jpg_w800_h800_resize.jpg?t=1789408071",
+        "https://kupi.kg/cache/files/52171.jpg_w800_h800_resize.jpg?t=1789408071"
+      ],
+      "sku": "OMEGA-DEMO-032",
+      "model": "TAC-SV09HS",
+      "images": [
+        {
+          "id": "77b31262-c889-4249-80d0-fcef49536d4d",
+          "url": "/api/v1/store/media/77b31262-c889-4249-80d0-fcef49536d4d",
+          "source": "https://kupi.kg/cache/files/52169.jpg_w800_h800_resize.jpg?t=1789408071"
+        },
+        {
+          "id": "187acb3f-651e-48ed-8a63-b21a5e158bc7",
+          "url": "/api/v1/store/media/187acb3f-651e-48ed-8a63-b21a5e158bc7",
+          "source": "https://kupi.kg/cache/files/52170.jpg_w800_h800_resize.jpg?t=1789408071"
+        },
+        {
+          "id": "ea61fbff-25c3-4539-8f75-5543dc08b3f8",
+          "url": "/api/v1/store/media/ea61fbff-25c3-4539-8f75-5543dc08b3f8",
+          "source": "https://kupi.kg/cache/files/52171.jpg_w800_h800_resize.jpg?t=1789408071"
+        }
+      ],
+      "description": "Кондиционер TCL TAC-SV09HS.\n\nТип: Настенная сплит-система. Компрессор: Обычный, On/Off. Мощность охлаждения: 2640 Вт. Мощность обогрева: 2640 Вт. Потребление при охлаждении: 800 Вт. Потребление при обогреве: 715 Вт. Шум внутреннего блока: 24 дБ.\n\nПеред покупкой согласуйте подбор мощности и место монтажа со специалистом. Условия установки и стоимость монтажных работ уточняются отдельно."
+    },
+    {
+      "name": "Кондиционер TCL TAC-SV12HS",
+      "slug": "kondicioner-tcl-tac-sv12hs",
+      "brand": "TCL",
+      "brandSlug": "tcl",
+      "category": "kondicionery",
+      "price": 21840,
+      "oldPrice": null,
+      "specs": {
+        "Тип": "Настенная сплит-система",
+        "Цвет": "Белый",
+        "Компрессор": "Обычный, On/Off",
+        "Мощность охлаждения": "3520 Вт",
+        "Мощность обогрева": "3520 Вт",
+        "Потребление при охлаждении": "1050 Вт",
+        "Потребление при обогреве": "950 Вт",
+        "Шум внутреннего блока": "26 дБ",
+        "Шум наружного блока": "55 дБ",
+        "Вес внутреннего блока": "10 кг",
+        "Вес наружного блока": "28 кг"
+      },
+      "source": "https://kupi.kg/catalog/klimaticheskaya_tehnika/kondicioneri/i_17113_kondicioner_tcl_tac_sv12hs",
+      "imageSources": [
+        "https://kupi.kg/cache/files/52172.jpg_w800_h800_resize.jpg?t=1789430539",
+        "https://kupi.kg/cache/files/52173.jpg_w800_h800_resize.jpg?t=1789430539",
+        "https://kupi.kg/cache/files/52174.jpg_w800_h800_resize.jpg?t=1789430539"
+      ],
+      "sku": "OMEGA-DEMO-033",
+      "model": "TAC-SV12HS",
+      "images": [
+        {
+          "id": "dc97f6e5-9970-45e0-8373-0898c35d499c",
+          "url": "/api/v1/store/media/dc97f6e5-9970-45e0-8373-0898c35d499c",
+          "source": "https://kupi.kg/cache/files/52172.jpg_w800_h800_resize.jpg?t=1789430539"
+        },
+        {
+          "id": "5310d7a6-0783-41a8-8104-e3a91af094d9",
+          "url": "/api/v1/store/media/5310d7a6-0783-41a8-8104-e3a91af094d9",
+          "source": "https://kupi.kg/cache/files/52173.jpg_w800_h800_resize.jpg?t=1789430539"
+        },
+        {
+          "id": "ea02220b-b348-4a8d-8e0e-9227e02e5a00",
+          "url": "/api/v1/store/media/ea02220b-b348-4a8d-8e0e-9227e02e5a00",
+          "source": "https://kupi.kg/cache/files/52174.jpg_w800_h800_resize.jpg?t=1789430539"
+        }
+      ],
+      "description": "Кондиционер TCL TAC-SV12HS.\n\nТип: Настенная сплит-система. Цвет: Белый. Компрессор: Обычный, On/Off. Мощность охлаждения: 3520 Вт. Мощность обогрева: 3520 Вт. Потребление при охлаждении: 1050 Вт. Потребление при обогреве: 950 Вт.\n\nПеред покупкой согласуйте подбор мощности и место монтажа со специалистом. Условия установки и стоимость монтажных работ уточняются отдельно."
+    },
+    {
+      "name": "Кондиционер ALMACOM ACH-07QS",
+      "slug": "kondicioner-almacom-ach-07qs-",
+      "brand": "ALMACOM",
+      "brandSlug": "almacom",
+      "category": "kondicionery",
+      "price": 22040,
+      "oldPrice": null,
+      "specs": {
+        "Тип": "Настенная сплит-система",
+        "Площадь помещения": "20 м²",
+        "Класс энергопотребления": "A",
+        "Режимы": "Охлаждение, обогрев, вентиляция, осушение",
+        "Мощность охлаждения": "2050 Вт",
+        "Мощность обогрева": "2260 Вт",
+        "Воздушный поток": "7,17 м³/мин",
+        "Хладагент": "R410A",
+        "Шум внутреннего блока": "29–37 дБ",
+        "Размеры внутреннего блока": "69 × 28,3 × 19,9 см",
+        "Вес внутреннего блока": "6,5 кг",
+        "Таймер": "Есть"
+      },
+      "source": "https://kupi.kg/catalog/klimaticheskaya_tehnika/kondicioneri/i_12052_kondicioner_almacom_ach_07qs_",
+      "imageSources": [
+        "https://kupi.kg/cache/files/29195.jpg_w800_h800_resize.jpg?t=1789442671"
+      ],
+      "sku": "OMEGA-DEMO-034",
+      "model": "ACH-07QS",
+      "images": [
+        {
+          "id": "815e2515-c4e1-4b4d-8ba6-305f18c6491c",
+          "url": "/api/v1/store/media/815e2515-c4e1-4b4d-8ba6-305f18c6491c",
+          "source": "https://kupi.kg/cache/files/29195.jpg_w800_h800_resize.jpg?t=1789442671"
+        }
+      ],
+      "description": "Кондиционер ALMACOM ACH-07QS.\n\nТип: Настенная сплит-система. Площадь помещения: 20 м². Класс энергопотребления: A. Режимы: Охлаждение, обогрев, вентиляция, осушение. Мощность охлаждения: 2050 Вт. Мощность обогрева: 2260 Вт. Воздушный поток: 7,17 м³/мин.\n\nПеред покупкой согласуйте подбор мощности и место монтажа со специалистом. Условия установки и стоимость монтажных работ уточняются отдельно."
+    },
+    {
+      "name": "Кондиционер AUX ASW-H09A4/FH + WI FI",
+      "slug": "kondicioner-aux-asw-h09a4fh--wi-fi",
+      "brand": "AUX",
+      "brandSlug": "aux",
+      "category": "kondicionery",
+      "price": 22060,
+      "oldPrice": null,
+      "specs": {
+        "Тип": "Настенная сплит-система",
+        "Режимы": "Охлаждение, обогрев, вентиляция, осушение",
+        "Мощность охлаждения": "2500 Вт",
+        "Мощность обогрева": "2660 Вт",
+        "Воздушный поток": "480 м³/ч",
+        "Хладагент": "R410A",
+        "Шум внутреннего блока": "27–37 дБ",
+        "Wi-Fi": "Есть",
+        "Таймер": "Есть",
+        "Размеры внутреннего блока": "69 × 28,3 × 19,9 см",
+        "Вес внутреннего блока": "6,5 кг"
+      },
+      "source": "https://kupi.kg/catalog/klimaticheskaya_tehnika/kondicioneri/i_8973_kondicioner_aux_asw_h09a4fh__wi_fi",
+      "imageSources": [
+        "https://kupi.kg/cache/files/23432.jpg_w800_h800_resize.jpg?t=1789423402",
+        "https://kupi.kg/cache/files/23431.jpg_w800_h800_resize.jpg?t=1789423402",
+        "https://kupi.kg/cache/files/23433.jpg_w800_h800_resize.jpg?t=1789423402"
+      ],
+      "sku": "OMEGA-DEMO-035",
+      "model": "ASW-H09A4/FH + WI FI",
+      "images": [
+        {
+          "id": "23330378-f2a4-4ac2-81a2-b46ed979bdbc",
+          "url": "/api/v1/store/media/23330378-f2a4-4ac2-81a2-b46ed979bdbc",
+          "source": "https://kupi.kg/cache/files/23432.jpg_w800_h800_resize.jpg?t=1789423402"
+        },
+        {
+          "id": "5cc9a351-686a-46e8-8e6e-fe4a7d72cec5",
+          "url": "/api/v1/store/media/5cc9a351-686a-46e8-8e6e-fe4a7d72cec5",
+          "source": "https://kupi.kg/cache/files/23431.jpg_w800_h800_resize.jpg?t=1789423402"
+        },
+        {
+          "id": "ed512391-e16a-46c3-89b9-5781171f9fb4",
+          "url": "/api/v1/store/media/ed512391-e16a-46c3-89b9-5781171f9fb4",
+          "source": "https://kupi.kg/cache/files/23433.jpg_w800_h800_resize.jpg?t=1789423402"
+        }
+      ],
+      "description": "Кондиционер AUX ASW-H09A4/FH + WI FI.\n\nТип: Настенная сплит-система. Режимы: Охлаждение, обогрев, вентиляция, осушение. Мощность охлаждения: 2500 Вт. Мощность обогрева: 2660 Вт. Воздушный поток: 480 м³/ч. Хладагент: R410A. Шум внутреннего блока: 27–37 дБ.\n\nПеред покупкой согласуйте подбор мощности и место монтажа со специалистом. Условия установки и стоимость монтажных работ уточняются отдельно."
+    },
+    {
+      "name": "Кондиционер MIDEA EO-09HRN8-I (EO ON/OFF)",
+      "slug": "kondicioner-midea-eo-09hrn8-i-eo-onoff",
+      "brand": "MIDEA",
+      "brandSlug": "midea",
+      "category": "kondicionery",
+      "price": 23400,
+      "oldPrice": null,
+      "specs": {
+        "Тип": "Настенная сплит-система",
+        "Компрессор": "Обычный, On/Off",
+        "Площадь помещения": "До 25 м²",
+        "Мощность охлаждения": "Около 2,6 кВт",
+        "Мощность обогрева": "Около 2,9 кВт",
+        "Производительность": "9000 BTU/ч",
+        "Воздушный поток": "До 550 м³/ч",
+        "Хладагент": "R32",
+        "Класс энергопотребления": "A",
+        "Шум внутреннего блока": "21–41 дБ",
+        "Электропитание": "220–240 В, 50 Гц",
+        "Функции": "Ночной режим, таймер, самоочистка, iFeel"
+      },
+      "source": "https://kupi.kg/catalog/klimaticheskaya_tehnika/kondicioneri/i_17233_kondicioner_midea_eo_09hrn8_i_eo_onoff",
+      "imageSources": [
+        "https://kupi.kg/cache/files/52802.jpg_w800_h800_resize.jpg?t=1789435282",
+        "https://kupi.kg/cache/files/52777.jpg_w800_h800_resize.jpg?t=1789435283",
+        "https://kupi.kg/cache/files/52776.jpg_w800_h800_resize.jpg?t=1789435283"
+      ],
+      "sku": "OMEGA-DEMO-036",
+      "model": "EO-09HRN8-I (EO ON/OFF)",
+      "images": [
+        {
+          "id": "2d55c1bc-a6a6-4c93-8be5-4055c4711f98",
+          "url": "/api/v1/store/media/2d55c1bc-a6a6-4c93-8be5-4055c4711f98",
+          "source": "https://kupi.kg/cache/files/52802.jpg_w800_h800_resize.jpg?t=1789435282"
+        },
+        {
+          "id": "de5f0bd2-1c06-4207-8432-6cd8c240a7c0",
+          "url": "/api/v1/store/media/de5f0bd2-1c06-4207-8432-6cd8c240a7c0",
+          "source": "https://kupi.kg/cache/files/52777.jpg_w800_h800_resize.jpg?t=1789435283"
+        },
+        {
+          "id": "47ac4d15-8259-4409-8ab0-912d86b47e8f",
+          "url": "/api/v1/store/media/47ac4d15-8259-4409-8ab0-912d86b47e8f",
+          "source": "https://kupi.kg/cache/files/52776.jpg_w800_h800_resize.jpg?t=1789435283"
+        }
+      ],
+      "description": "Кондиционер MIDEA EO-09HRN8-I (EO ON/OFF).\n\nТип: Настенная сплит-система. Компрессор: Обычный, On/Off. Площадь помещения: До 25 м². Мощность охлаждения: Около 2,6 кВт. Мощность обогрева: Около 2,9 кВт. Производительность: 9000 BTU/ч. Воздушный поток: До 550 м³/ч.\n\nПеред покупкой согласуйте подбор мощности и место монтажа со специалистом. Условия установки и стоимость монтажных работ уточняются отдельно."
+    },
+    {
+      "name": "Кондиционер INDESIT IRVPA 090 INVERTER",
+      "slug": "kondicioner-indesit-irvpa-090-inverter",
+      "brand": "INDESIT",
+      "brandSlug": "indesit",
+      "category": "kondicionery",
+      "price": 23700,
+      "oldPrice": null,
+      "specs": {
+        "Тип": "Настенная сплит-система",
+        "Компрессор": "Инверторный",
+        "Площадь помещения": "27 м²",
+        "Цвет": "Белый",
+        "Хладагент": "R32",
+        "Режимы": "Охлаждение, обогрев, осушение, вентиляция",
+        "Класс энергопотребления": "A",
+        "Размеры внутреннего блока": "70 × 28 × 20 см",
+        "Дисплей": "Есть",
+        "Функции": "Таймер, турборежим, ночной режим, самодиагностика"
+      },
+      "source": "https://kupi.kg/catalog/klimaticheskaya_tehnika/kondicioneri/i_16520_kondicioner_indesit_irvpa_090_inverter",
+      "imageSources": [
+        "https://kupi.kg/cache/files/48919.jpg_w800_h800_resize.jpg?t=1789419946"
+      ],
+      "sku": "OMEGA-DEMO-037",
+      "model": "IRVPA 090 INVERTER",
+      "images": [
+        {
+          "id": "1bd38a09-8f87-4cef-86b0-a03f8865ed43",
+          "url": "/api/v1/store/media/1bd38a09-8f87-4cef-86b0-a03f8865ed43",
+          "source": "https://kupi.kg/cache/files/48919.jpg_w800_h800_resize.jpg?t=1789419946"
+        }
+      ],
+      "description": "Кондиционер INDESIT IRVPA 090 INVERTER.\n\nТип: Настенная сплит-система. Компрессор: Инверторный. Площадь помещения: 27 м². Цвет: Белый. Хладагент: R32. Режимы: Охлаждение, обогрев, осушение, вентиляция. Класс энергопотребления: A.\n\nПеред покупкой согласуйте подбор мощности и место монтажа со специалистом. Условия установки и стоимость монтажных работ уточняются отдельно."
+    },
+    {
+      "name": "Кондиционер MIDEA EF-07HFRN8-I (EF INVERTER)",
+      "slug": "kondicioner-midea-ef-07hfrn8-i-ef-inverter",
+      "brand": "MIDEA",
+      "brandSlug": "midea",
+      "category": "kondicionery",
+      "price": 25200,
+      "oldPrice": null,
+      "specs": {
+        "Тип": "Настенная сплит-система",
+        "Компрессор": "Full DC Inverter",
+        "Площадь помещения": "До 20 м²",
+        "Мощность охлаждения": "Около 2,2 кВт",
+        "Мощность обогрева": "Около 2,3–2,4 кВт",
+        "Производительность": "7000 BTU/ч",
+        "Воздушный поток": "До 450 м³/ч",
+        "Хладагент": "R32",
+        "Шум внутреннего блока": "19–39 дБ",
+        "Wi-Fi": "Есть",
+        "Функции": "Ночной режим, таймер, iFeel, автоперезапуск"
+      },
+      "source": "https://kupi.kg/catalog/klimaticheskaya_tehnika/kondicioneri/i_17239_kondicioner_midea_ef_07hfrn8_i_ef_inverter",
+      "imageSources": [
+        "https://kupi.kg/cache/files/52806.jpg_w800_h800_resize.jpg?t=1789486903",
+        "https://kupi.kg/cache/files/52790.jpg_w800_h800_resize.jpg?t=1789486903",
+        "https://kupi.kg/cache/files/52791.jpg_w800_h800_resize.jpg?t=1789486903"
+      ],
+      "sku": "OMEGA-DEMO-038",
+      "model": "EF-07HFRN8-I (EF INVERTER)",
+      "images": [
+        {
+          "id": "29c6737d-b6d7-415b-8e9d-29ea64504cd0",
+          "url": "/api/v1/store/media/29c6737d-b6d7-415b-8e9d-29ea64504cd0",
+          "source": "https://kupi.kg/cache/files/52806.jpg_w800_h800_resize.jpg?t=1789486903"
+        },
+        {
+          "id": "32d4c3b3-9eaa-4e10-8e1c-ccb61f06e83e",
+          "url": "/api/v1/store/media/32d4c3b3-9eaa-4e10-8e1c-ccb61f06e83e",
+          "source": "https://kupi.kg/cache/files/52790.jpg_w800_h800_resize.jpg?t=1789486903"
+        },
+        {
+          "id": "357c2d42-ea3b-4b4b-848f-9903b6e2fff9",
+          "url": "/api/v1/store/media/357c2d42-ea3b-4b4b-848f-9903b6e2fff9",
+          "source": "https://kupi.kg/cache/files/52791.jpg_w800_h800_resize.jpg?t=1789486903"
+        }
+      ],
+      "description": "Кондиционер MIDEA EF-07HFRN8-I (EF INVERTER).\n\nТип: Настенная сплит-система. Компрессор: Full DC Inverter. Площадь помещения: До 20 м². Мощность охлаждения: Около 2,2 кВт. Мощность обогрева: Около 2,3–2,4 кВт. Производительность: 7000 BTU/ч. Воздушный поток: До 450 м³/ч.\n\nПеред покупкой согласуйте подбор мощности и место монтажа со специалистом. Условия установки и стоимость монтажных работ уточняются отдельно."
+    },
+    {
+      "name": "Кондиционер HISENSE AS-09UW4RYRCF05 INVERTER",
+      "slug": "kondicioner-hisense-as-09uw4ryrcf05-inverter",
+      "brand": "HISENSE",
+      "brandSlug": "hisense",
+      "category": "kondicionery",
+      "price": 25900,
+      "oldPrice": null,
+      "specs": {
+        "Тип": "Настенная сплит-система",
+        "Цвет": "Белый",
+        "Площадь помещения": "25 м²",
+        "Производительность": "9000 BTU/ч",
+        "Мощность охлаждения": "2,7 кВт",
+        "Мощность обогрева": "2,7 кВт",
+        "Хладагент": "R32",
+        "Воздушный поток": "500 м³/ч",
+        "Электропитание": "220–240 В, 50 Гц",
+        "Размеры внутреннего блока": "795 × 197 × 255 мм",
+        "Вес внутреннего блока": "7,8 кг",
+        "Вес наружного блока": "20,5 кг"
+      },
+      "source": "https://kupi.kg/catalog/klimaticheskaya_tehnika/kondicioneri/i_16584_kondicioner_hisense_as_09uw4ryrcf05_inverter",
+      "imageSources": [
+        "https://kupi.kg/cache/files/49252.jpg_w800_h800_resize.jpg?t=1789442682",
+        "https://kupi.kg/cache/files/49253.jpg_w800_h800_resize.jpg?t=1789442682",
+        "https://kupi.kg/cache/files/49254.jpg_w800_h800_resize.jpg?t=1789442682"
+      ],
+      "sku": "OMEGA-DEMO-039",
+      "model": "AS-09UW4RYRCF05 INVERTER",
+      "images": [
+        {
+          "id": "00ed1407-856f-4ca4-85e3-6f118b71d9ee",
+          "url": "/api/v1/store/media/00ed1407-856f-4ca4-85e3-6f118b71d9ee",
+          "source": "https://kupi.kg/cache/files/49252.jpg_w800_h800_resize.jpg?t=1789442682"
+        },
+        {
+          "id": "87b75e0f-7811-4d89-8f6f-1fd91f5fae7c",
+          "url": "/api/v1/store/media/87b75e0f-7811-4d89-8f6f-1fd91f5fae7c",
+          "source": "https://kupi.kg/cache/files/49253.jpg_w800_h800_resize.jpg?t=1789442682"
+        },
+        {
+          "id": "4e798e03-6790-4313-8426-fc655c8d51e7",
+          "url": "/api/v1/store/media/4e798e03-6790-4313-8426-fc655c8d51e7",
+          "source": "https://kupi.kg/cache/files/49254.jpg_w800_h800_resize.jpg?t=1789442682"
+        }
+      ],
+      "description": "Кондиционер HISENSE AS-09UW4RYRCF05 INVERTER.\n\nТип: Настенная сплит-система. Цвет: Белый. Площадь помещения: 25 м². Производительность: 9000 BTU/ч. Мощность охлаждения: 2,7 кВт. Мощность обогрева: 2,7 кВт. Хладагент: R32.\n\nПеред покупкой согласуйте подбор мощности и место монтажа со специалистом. Условия установки и стоимость монтажных работ уточняются отдельно."
+    },
+    {
+      "name": "Кондиционер GREE AIRY 12 INVERTER",
+      "slug": "kondicioner-gree-airy-12-inverter",
+      "brand": "GREE",
+      "brandSlug": "gree",
+      "category": "kondicionery",
+      "price": 45460,
+      "oldPrice": null,
+      "specs": {
+        "Тип": "Настенная сплит-система",
+        "Компрессор": "Инверторный",
+        "Площадь помещения": "35 м²",
+        "Производительность": "12000 BTU/ч",
+        "Мощность охлаждения": "3,5 кВт",
+        "Мощность обогрева": "3,8 кВт",
+        "Класс энергопотребления": "A",
+        "Хладагент": "R32",
+        "Шум внутреннего блока": "29 дБ",
+        "Воздушный поток": "550 м³/ч",
+        "Wi-Fi": "Есть",
+        "Размеры внутреннего блока": "907 × 292 × 200 мм",
+        "Вес внутреннего блока": "10,5 кг",
+        "Режимы": "Охлаждение, обогрев, осушение, вентиляция"
+      },
+      "source": "https://kupi.kg/catalog/klimaticheskaya_tehnika/kondicioneri/i_16526_kondicioner_gree_airy_12_inverter",
+      "imageSources": [
+        "https://kupi.kg/cache/files/48934.jpg_w800_h800_resize.jpg?t=1789442748",
+        "https://kupi.kg/cache/files/48935.jpg_w800_h800_resize.jpg?t=1789442748",
+        "https://kupi.kg/cache/files/48936.jpg_w800_h800_resize.jpg?t=1789442748"
+      ],
+      "sku": "OMEGA-DEMO-040",
+      "model": "AIRY 12 INVERTER",
+      "images": [
+        {
+          "id": "8b7511ae-60a9-4ef5-839e-b74918c73c91",
+          "url": "/api/v1/store/media/8b7511ae-60a9-4ef5-839e-b74918c73c91",
+          "source": "https://kupi.kg/cache/files/48934.jpg_w800_h800_resize.jpg?t=1789442748"
+        },
+        {
+          "id": "314ba085-2a10-4676-81d5-c845e1a2daa2",
+          "url": "/api/v1/store/media/314ba085-2a10-4676-81d5-c845e1a2daa2",
+          "source": "https://kupi.kg/cache/files/48935.jpg_w800_h800_resize.jpg?t=1789442748"
+        },
+        {
+          "id": "38e8c1b7-a5ec-48a1-8870-110e338127dd",
+          "url": "/api/v1/store/media/38e8c1b7-a5ec-48a1-8870-110e338127dd",
+          "source": "https://kupi.kg/cache/files/48936.jpg_w800_h800_resize.jpg?t=1789442748"
+        }
+      ],
+      "description": "Кондиционер GREE AIRY 12 INVERTER.\n\nТип: Настенная сплит-система. Компрессор: Инверторный. Площадь помещения: 35 м². Производительность: 12000 BTU/ч. Мощность охлаждения: 3,5 кВт. Мощность обогрева: 3,8 кВт. Класс энергопотребления: A.\n\nПеред покупкой согласуйте подбор мощности и место монтажа со специалистом. Условия установки и стоимость монтажных работ уточняются отдельно."
+    }
+  ]
+}

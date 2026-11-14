@@ -1,0 +1,17 @@
+FROM eclipse-temurin:21-jdk-jammy AS build
+WORKDIR /app
+COPY gradlew build.gradle settings.gradle ./
+COPY gradle ./gradle
+RUN sed -i 's/\r$//' gradlew && chmod +x gradlew
+COPY src ./src
+RUN --mount=type=cache,target=/root/.gradle ./gradlew --no-daemon bootJar
+
+FROM eclipse-temurin:21-jre-jammy
+RUN apt-get update && apt-get install -y --no-install-recommends curl \
+    && rm -rf /var/lib/apt/lists/* \
+    && useradd --system --uid 10001 --create-home omega
+WORKDIR /app
+COPY --from=build --chown=omega:omega /app/build/libs/*.jar app.jar
+USER omega
+EXPOSE 8081
+ENTRYPOINT ["java", "-jar", "/app/app.jar"]

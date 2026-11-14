@@ -1,0 +1,2435 @@
+[
+  {
+    "id": 1582,
+    "name": "Холодильник LG GC-B509QK9M",
+    "slug": "holodilnik-lg-gc-b509qk9m",
+    "category": {
+      "id": 1,
+      "name": "Холодильники",
+      "slug": "holodilniki",
+      "image": null,
+      "order": 1,
+      "is_active": true
+    },
+    "brand": {
+      "id": 2,
+      "name": "LG",
+      "slug": "lg",
+      "logo": null,
+      "country": "Южная Корея",
+      "is_active": true
+    },
+    "price": "86600.00",
+    "old_price": null,
+    "discount_percent": 0,
+    "monthly_payment": 7217,
+    "description": "Чёрный холодильник с нижней морозильной камерой и системой No Frost в обоих отделениях. Складная полка освобождает место для высокой посуды. Функциями холодильника можно управлять со смартфона через приложение LG ThinQ.",
+    "specifications": {
+      "Размеры (Ш × Г × В)": "59,5 × 68,2 × 203 см",
+      "Вес": "75 кг",
+      "Цвет": "Чёрный",
+      "Класс энергопотребления": "A++",
+      "Размораживание": "No Frost",
+      "Мощность замораживания": "12 кг/сутки",
+      "Материал полок": "Закалённое стекло",
+      "Управление": "Сенсорное, LG ThinQ",
+      "Режимы": "Суперохлаждение, суперзамораживание, «Отпуск»"
+    },
+    "stock": 10,
+    "in_stock": true,
+    "is_active": true,
+    "is_featured": false,
+    "is_new": false,
+    "rating": "0.00",
+    "created_at": "2026-11-07T12:55:56.556039+06:00",
+    "images": [
+      {
+        "id": 6374,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/medium01_4hcgLg8.avif",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 6375,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/medium02_gZ5gPBJ.avif",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 6376,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/medium06_c7AYVSd.avif",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 6377,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/medium13_wzGJghP.avif",
+        "is_main": false,
+        "order": 0
+      }
+    ],
+    "source": "https://technosila.kg/products/holodilnik-lg-gc-b509qk9m",
+    "localCategory": "holodilniki"
+  },
+  {
+    "id": 1389,
+    "name": "Холодильник Toshiba GR-RB572WI-PMJ(51)",
+    "slug": "holodilnik-toshiba-gr-rb572wi-pmj51",
+    "category": {
+      "id": 1,
+      "name": "Холодильники",
+      "slug": "holodilniki",
+      "image": null,
+      "order": 1,
+      "is_active": true
+    },
+    "brand": {
+      "id": 34,
+      "name": "Toshiba",
+      "slug": "toshiba",
+      "logo": null,
+      "country": "",
+      "is_active": true
+    },
+    "price": "57000.00",
+    "old_price": null,
+    "discount_percent": 0,
+    "monthly_payment": 4750,
+    "description": "Toshiba GR-RB572WI-PMJ(51) — двухкамерный холодильник с нижней морозильной камерой. Полезный объём составляет 455 л: 321 л в холодильном отделении и 134 л в морозильном. Инверторный компрессор и система No Frost обеспечивают удобное повседневное хранение продуктов. Модуль PureBIO помогает поддерживать свежесть внутри камеры. Цвет — матовый белый.",
+    "specifications": {
+      "Тип установки": "Отдельностоящий",
+      "Количество камер": "2",
+      "Количество дверей": "2",
+      "Морозильная камера": "Снизу",
+      "Цвет": "Матовый белый",
+      "Полезный объём": "455 л",
+      "Объём холодильной камеры": "321 л",
+      "Объём морозильной камеры": "134 л",
+      "Компрессор": "Инверторный",
+      "Размораживание холодильной камеры": "No Frost",
+      "Размораживание морозильной камеры": "No Frost",
+      "Класс энергопотребления": "A++",
+      "Энергопотребление за год": "288 кВт·ч",
+      "Уровень шума": "35 дБ",
+      "Антибактериальный модуль": "PureBIO",
+      "Зона свежести": "Есть",
+      "Освещение": "LED",
+      "Дисплей": "Внутренний цифровой",
+      "Размеры (В×Ш×Г)": "201 × 59,5 × 67 см",
+      "Вес": "67 кг"
+    },
+    "stock": 10,
+    "in_stock": true,
+    "is_active": true,
+    "is_featured": false,
+    "is_new": false,
+    "rating": "0.00",
+    "created_at": "2026-10-31T14:35:24.571235+06:00",
+    "images": [
+      {
+        "id": 5683,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/1_RblKzfc.webp",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 5684,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/2_cg5Pugm.webp",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 5685,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/3_FSl70ri.webp",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 5686,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/4_bMK2RXq.webp",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 5687,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/5_S4Z7pMA.webp",
+        "is_main": false,
+        "order": 0
+      }
+    ],
+    "source": "https://technosila.kg/products/holodilnik-toshiba-gr-rb572wi-pmj51",
+    "localCategory": "holodilniki"
+  },
+  {
+    "id": 1381,
+    "name": "Холодильник Hisense RB440N4GWD Белое стекло",
+    "slug": "holodilnik-hisense-rb440n4gwd",
+    "category": {
+      "id": 1,
+      "name": "Холодильники",
+      "slug": "holodilniki",
+      "image": null,
+      "order": 1,
+      "is_active": true
+    },
+    "brand": {
+      "id": 11,
+      "name": "Hisense",
+      "slug": "hisense",
+      "logo": null,
+      "country": "КНР",
+      "is_active": true
+    },
+    "price": "47000.00",
+    "old_price": null,
+    "discount_percent": 0,
+    "monthly_payment": 3917,
+    "description": "Hisense RB440N4GWD — холодильник с нижней морозильной камерой и стеклянными дверцами. Общий объём составляет 336 л, из них 98 л отведено для заморозки. Total No Frost избавляет от ручного размораживания, а Multi Air Flow распределяет холодный воздух. Инверторный компрессор, цифровая индикация температуры и контейнер с регулировкой влажности помогают организовать хранение продуктов.",
+    "specifications": {
+      "Тип установки": "Отдельностоящий",
+      "Морозильная камера": "Снизу",
+      "Цвет дверей": "Белое стекло",
+      "Общий объём": "336 л",
+      "Холодильная камера": "238 л",
+      "Морозильная камера, объём": "98 л",
+      "Размораживание": "Total No Frost",
+      "Компрессор": "Инверторный",
+      "Циркуляция воздуха": "Multi Air Flow",
+      "Класс энергопотребления": "D (шкала ЕС)",
+      "Энергопотребление за год": "197 кВт·ч",
+      "Уровень шума": "35 дБ",
+      "Замораживание": "6 кг/сутки",
+      "Сохранение холода": "15 ч",
+      "Полки холодильника": "3 стеклянные",
+      "Ящики морозильника": "3",
+      "Полка для бутылок": "Есть",
+      "Регулировка влажности": "Есть",
+      "Подсветка": "LED",
+      "Перенавешиваемые двери": "Да",
+      "Размеры (Ш×В×Г)": "59,5 × 200,4 × 59 см",
+      "Вес": "64 кг"
+    },
+    "stock": 10,
+    "in_stock": true,
+    "is_active": true,
+    "is_featured": false,
+    "is_new": false,
+    "rating": "0.00",
+    "created_at": "2026-10-31T13:05:24.957173+06:00",
+    "images": [
+      {
+        "id": 5669,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/11_1PhooBx.jpg",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 5670,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/2_g8LQoqo.jpg",
+        "is_main": false,
+        "order": 0
+      }
+    ],
+    "source": "https://technosila.kg/products/holodilnik-hisense-rb440n4gwd",
+    "localCategory": "holodilniki"
+  },
+  {
+    "id": 1351,
+    "name": "Холодильник Indesit ES 15",
+    "slug": "holodilnik-indesit-es-15",
+    "category": {
+      "id": 1,
+      "name": "Холодильники",
+      "slug": "holodilniki",
+      "image": null,
+      "order": 1,
+      "is_active": true
+    },
+    "brand": {
+      "id": 6,
+      "name": "Indesit",
+      "slug": "indesit",
+      "logo": null,
+      "country": "Италия",
+      "is_active": true
+    },
+    "price": "25800.00",
+    "old_price": null,
+    "discount_percent": 0,
+    "monthly_payment": 2150,
+    "description": "Indesit ES 15 — отдельностоящий холодильник с нижней морозильной камерой. Полезный объём холодильного отделения составляет 189 л, морозильного — 54 л. Цвет корпуса: белый. Модель оснащена статической системой охлаждения Direct Cool. Полки из закалённого стекла удобны для размещения продуктов, а перенавешиваемые двери позволяют выбрать подходящее направление открывания. Размеры (В×Ш×Г): 150×60×61.5 см.",
+    "specifications": {
+      "Тип продукта": "Холодильник с нижней морозильной камерой",
+      "Тип установки": "Отдельностоящий",
+      "Модель": "ES 15",
+      "Производство": "Россия",
+      "Общий объем брутто, л": "263",
+      "Полезный объем холодильной камеры, л": "189",
+      "Полезный объем морозильной камеры, л": "54",
+      "Глубина, см": "61.5",
+      "Ширина, см": "60",
+      "Высота, см": "150",
+      "Вес нетто, кг": "56.2",
+      "Система охлаждения": "Статическая",
+      "Технология охлаждения": "Direct Cool",
+      "Перенавешиваемые двери": "Да",
+      "Технология Volt Control": "Да",
+      "Цвет": "Белый",
+      "Регулируемые дверные полки": "3",
+      "Класс энергопотребления": "B",
+      "Климатический класс": "N",
+      "Энергопотребление, кВтч/год": "402",
+      "Уровень шума, дБ": "39",
+      "Время сохранения температуры без электричества, ч": "15",
+      "Мощность замораживания, кг/24 ч": "2",
+      "Тип освещения": "Лампа накаливания",
+      "Стандартные регулируемые полки из закаленного стекла": "2",
+      "Общее количество стандартных полок из закаленного стекла": "3"
+    },
+    "stock": 10,
+    "in_stock": true,
+    "is_active": true,
+    "is_featured": false,
+    "is_new": false,
+    "rating": "0.00",
+    "created_at": "2026-10-30T12:08:01.456673+06:00",
+    "images": [
+      {
+        "id": 5508,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/1_5s0FACA.webp",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 5509,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/2_ahizT2Y.webp",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 5510,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/3_kN33SRn.webp",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 5511,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/4_Ip5I6c1.png",
+        "is_main": false,
+        "order": 0
+      }
+    ],
+    "source": "https://technosila.kg/products/holodilnik-indesit-es-15",
+    "localCategory": "holodilniki"
+  },
+  {
+    "id": 1332,
+    "name": "Холодильник Бирюса M551",
+    "slug": "holodilnik-biryusa-m551",
+    "category": {
+      "id": 1,
+      "name": "Холодильники",
+      "slug": "holodilniki",
+      "image": null,
+      "order": 1,
+      "is_active": true
+    },
+    "brand": {
+      "id": 20,
+      "name": "Бирюса",
+      "slug": "biryusa",
+      "logo": null,
+      "country": "Россия",
+      "is_active": true
+    },
+    "price": "25500.00",
+    "old_price": null,
+    "discount_percent": 0,
+    "monthly_payment": 2125,
+    "description": "Холодильник Бирюса M551 в цвете «металлик» с общим объёмом 240 л. Холодильное отделение вмещает 180 л, морозильное — 60 л. Механическое управление позволяет регулировать охлаждение. Холодильная камера оттаивает автоматически, морозильная размораживается вручную. LED-освещение облегчает поиск продуктов, а возможность перевешивания дверей помогает выбрать удобную сторону открывания.",
+    "specifications": {
+      "Общий объем, л": "240",
+      "Объем холодильной камеры, л": "180",
+      "Объем морозильной камеры, л": "60",
+      "Количество камер": "2",
+      "Расположение морозильной камеры": "Нижнее",
+      "Количество компрессоров": "1",
+      "Климатический класс": "N",
+      "Возможность перевешивания двери": "Да",
+      "Класс энергоэффективности": "A",
+      "Цвет": "Металлик",
+      "Максимальный уровень шума, дБ": "42",
+      "Количество полок в холодильном отделении": "3",
+      "Температура в отделении для хранения свежих пищевых продуктов": "От 0 до 8 °C",
+      "Материал полок": "стекло/пластик",
+      "Оттаивание холодильной камеры": "капельная система",
+      "Количество ящиков в холодильном отделении": "2",
+      "Количество ящиков в морозильном отделении": "2",
+      "Размораживание морозильной камеры": "ручное",
+      "Минимальная температура в морозильной камере, °C": "-18",
+      "Управление": "Механическое",
+      "Освещение": "LED",
+      "Комплектация": "Контейнер для 20 яиц",
+      "Высота, см": "145",
+      "Ширина, см": "58",
+      "Глубина, см": "62",
+      "Вес, кг": "48.5"
+    },
+    "stock": 10,
+    "in_stock": true,
+    "is_active": true,
+    "is_featured": false,
+    "is_new": false,
+    "rating": "0.00",
+    "created_at": "2026-10-24T14:18:24.580655+06:00",
+    "images": [
+      {
+        "id": 5425,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/1_vfs4xtR.jpg",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 5426,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/2_G6mGpCt.jpg",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 5427,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/3_kMgCJCf.jpg",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 5428,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/4_dFIBRbB.jpg",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 5429,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/5_6p49AId.jpg",
+        "is_main": false,
+        "order": 0
+      }
+    ],
+    "source": "https://technosila.kg/products/holodilnik-biryusa-m551",
+    "localCategory": "holodilniki"
+  },
+  {
+    "id": 1581,
+    "name": "Холодильник LG GC-V459QG6W",
+    "slug": "holodilnik-lg-gc-v459qg6w",
+    "category": {
+      "id": 1,
+      "name": "Холодильники",
+      "slug": "holodilniki",
+      "image": null,
+      "order": 1,
+      "is_active": true
+    },
+    "brand": {
+      "id": 2,
+      "name": "LG",
+      "slug": "lg",
+      "logo": null,
+      "country": "Южная Корея",
+      "is_active": true
+    },
+    "price": "101900.00",
+    "old_price": null,
+    "discount_percent": 0,
+    "monthly_payment": 8492,
+    "description": "Двухкамерный холодильник объёмом 349 л с нижней морозильной камерой. Система DoorCooling+ помогает охлаждать продукты у двери. Через приложение LG ThinQ можно следить за работой холодильника со смартфона.",
+    "specifications": {
+      "Общий объём": "349 л",
+      "Объём холодильной камеры": "239 л",
+      "Размеры (Ш × Г × В)": "59,5 × 67,6 × 186 см",
+      "Цвет": "Бежевый",
+      "Компрессор": "Smart Inverter",
+      "Охлаждение": "DoorCooling+, LinearCooling",
+      "Дверь": "InstaView, перенавешиваемая",
+      "Класс энергопотребления": "A++"
+    },
+    "stock": 10,
+    "in_stock": true,
+    "is_active": true,
+    "is_featured": false,
+    "is_new": false,
+    "rating": "0.00",
+    "created_at": "2026-11-07T12:55:22.877951+06:00",
+    "images": [
+      {
+        "id": 6371,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/img_0_25_1701_0_1_Z9Ojdd.webp",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 6372,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/img_0_25_1701_0_1_ZraL1h.webp",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 6373,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/img_0_25_1701_0_1_fAsCKC.webp",
+        "is_main": false,
+        "order": 0
+      }
+    ],
+    "source": "https://technosila.kg/products/holodilnik-lg-gc-v459qg6w",
+    "localCategory": "holodilniki"
+  },
+  {
+    "id": 1388,
+    "name": "Холодильник Toshiba GR-RB572WI-PMJ(06)",
+    "slug": "holodilnik-toshiba-gr-rb572wi-pmj06",
+    "category": {
+      "id": 1,
+      "name": "Холодильники",
+      "slug": "holodilniki",
+      "image": null,
+      "order": 1,
+      "is_active": true
+    },
+    "brand": {
+      "id": 34,
+      "name": "Toshiba",
+      "slug": "toshiba",
+      "logo": null,
+      "country": "",
+      "is_active": true
+    },
+    "price": "58000.00",
+    "old_price": null,
+    "discount_percent": 0,
+    "monthly_payment": 4833,
+    "description": "Toshiba GR-RB572WI-PMJ(06) — двухкамерный холодильник с нижней морозильной камерой. Полезный объём составляет 455 л: 321 л в холодильном отделении и 134 л в морозильном. Инверторный компрессор и система No Frost обеспечивают удобное повседневное хранение продуктов. Модуль PureBIO помогает поддерживать свежесть внутри камеры. Цвет — мокрый асфальт.",
+    "specifications": {
+      "Тип установки": "Отдельностоящий",
+      "Количество камер": "2",
+      "Количество дверей": "2",
+      "Морозильная камера": "Снизу",
+      "Цвет": "Мокрый асфальт",
+      "Полезный объём": "455 л",
+      "Объём холодильной камеры": "321 л",
+      "Объём морозильной камеры": "134 л",
+      "Компрессор": "Инверторный",
+      "Размораживание холодильной камеры": "No Frost",
+      "Размораживание морозильной камеры": "No Frost",
+      "Класс энергопотребления": "A++",
+      "Энергопотребление за год": "288 кВт·ч",
+      "Уровень шума": "35 дБ",
+      "Антибактериальный модуль": "PureBIO",
+      "Зона свежести": "Есть",
+      "Освещение": "LED",
+      "Дисплей": "Внутренний цифровой",
+      "Размеры (В×Ш×Г)": "201 × 59,5 × 67 см",
+      "Вес": "67 кг"
+    },
+    "stock": 10,
+    "in_stock": true,
+    "is_active": true,
+    "is_featured": false,
+    "is_new": false,
+    "rating": "0.00",
+    "created_at": "2026-10-31T14:35:07.771710+06:00",
+    "images": [
+      {
+        "id": 5688,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/2_VsYUslh.webp",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 5689,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/3_mNFMIjh.webp",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 5690,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/4_EI83oGQ.webp",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 5691,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/5_ulM3gql.webp",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 5692,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/6_NrcQzIV.webp",
+        "is_main": false,
+        "order": 0
+      }
+    ],
+    "source": "https://technosila.kg/products/holodilnik-toshiba-gr-rb572wi-pmj06",
+    "localCategory": "holodilniki"
+  },
+  {
+    "id": 1382,
+    "name": "Холодильник Hisense RB440N4GBD",
+    "slug": "holodilnik-hisense-rb440n4gbd",
+    "category": {
+      "id": 1,
+      "name": "Холодильники",
+      "slug": "holodilniki",
+      "image": null,
+      "order": 1,
+      "is_active": true
+    },
+    "brand": {
+      "id": 11,
+      "name": "Hisense",
+      "slug": "hisense",
+      "logo": null,
+      "country": "КНР",
+      "is_active": true
+    },
+    "price": "47400.00",
+    "old_price": null,
+    "discount_percent": 0,
+    "monthly_payment": 3950,
+    "description": "Hisense RB440N4GBD — холодильник с нижней морозильной камерой и стеклянными дверцами. Общий объём составляет 336 л, из них 98 л отведено для заморозки. Total No Frost избавляет от ручного размораживания, а Multi Air Flow распределяет холодный воздух. Инверторный компрессор, цифровая индикация температуры и контейнер с регулировкой влажности помогают организовать хранение продуктов.",
+    "specifications": {
+      "Тип установки": "Отдельностоящий",
+      "Морозильная камера": "Снизу",
+      "Цвет дверей": "Чёрное стекло",
+      "Общий объём": "336 л",
+      "Холодильная камера": "238 л",
+      "Морозильная камера, объём": "98 л",
+      "Размораживание": "Total No Frost",
+      "Компрессор": "Инверторный",
+      "Циркуляция воздуха": "Multi Air Flow",
+      "Класс энергопотребления": "D (шкала ЕС)",
+      "Энергопотребление за год": "197 кВт·ч",
+      "Уровень шума": "36 дБ",
+      "Замораживание": "6 кг/сутки",
+      "Сохранение холода": "15 ч",
+      "Полки холодильника": "3 стеклянные",
+      "Ящики морозильника": "3",
+      "Полка для бутылок": "Есть",
+      "Регулировка влажности": "Есть",
+      "Подсветка": "LED",
+      "Перенавешиваемые двери": "Да",
+      "Размеры (Ш×В×Г)": "59,5 × 200,4 × 59 см",
+      "Вес": "66,5 кг"
+    },
+    "stock": 10,
+    "in_stock": true,
+    "is_active": true,
+    "is_featured": false,
+    "is_new": false,
+    "rating": "0.00",
+    "created_at": "2026-10-31T13:05:49.919370+06:00",
+    "images": [
+      {
+        "id": 5671,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/1_pB8SOUq.webp",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 5672,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/2_x2Fw5Xo.webp",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 5673,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/3_9OeWzp2.webp",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 5674,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/4_OlHxvgk.webp",
+        "is_main": false,
+        "order": 0
+      }
+    ],
+    "source": "https://technosila.kg/products/holodilnik-hisense-rb440n4gbd",
+    "localCategory": "holodilniki"
+  },
+  {
+    "id": 1356,
+    "name": "Холодильник Indesit DS 4160 W",
+    "slug": "holodilnik-indesit-ds-4160-w",
+    "category": {
+      "id": 1,
+      "name": "Холодильники",
+      "slug": "holodilniki",
+      "image": null,
+      "order": 1,
+      "is_active": true
+    },
+    "brand": {
+      "id": 6,
+      "name": "Indesit",
+      "slug": "indesit",
+      "logo": null,
+      "country": "Италия",
+      "is_active": true
+    },
+    "price": "27500.00",
+    "old_price": null,
+    "discount_percent": 0,
+    "monthly_payment": 2292,
+    "description": "Indesit DS 4160 W — отдельностоящий холодильник с нижней морозильной камерой. Полезный объём холодильного отделения составляет 182 л, морозильного — 87 л. Цвет корпуса: белый. Модель оснащена статической системой охлаждения Direct Cool. Полки из закалённого стекла удобны для размещения продуктов, а перенавешиваемые двери позволяют выбрать подходящее направление открывания. Размеры (В×Ш×Г): 167×60×62 см.",
+    "specifications": {
+      "Тип продукта": "Холодильник с нижней морозильной камерой",
+      "Тип установки": "Отдельностоящий",
+      "Модель": "DS 4160 W",
+      "Производство": "Россия",
+      "Общий объем брутто, л": "291",
+      "Полезный объем холодильной камеры, л": "182",
+      "Полезный объем морозильной камеры, л": "87",
+      "Глубина, см": "62",
+      "Ширина, см": "60",
+      "Высота, см": "167",
+      "Вес нетто, кг": "58.2",
+      "Система охлаждения": "Статическая",
+      "Технология охлаждения": "Direct Cool",
+      "Перенавешиваемые двери": "Да",
+      "Технология Volt Control": "Да",
+      "Цвет": "Белый",
+      "Регулируемые дверные полки": "3",
+      "Класс энергопотребления": "A",
+      "Климатический класс": "N-ST",
+      "Энергопотребление, кВтч/год": "324",
+      "Уровень шума, дБ": "39",
+      "Время сохранения температуры без электричества, ч": "15",
+      "Мощность замораживания, кг/24 ч": "4",
+      "Тип освещения": "Лампа накаливания",
+      "Стандартные регулируемые полки из закаленного стекла": "2",
+      "Общее количество стандартных полок из закаленного стекла": "3"
+    },
+    "stock": 10,
+    "in_stock": true,
+    "is_active": true,
+    "is_featured": false,
+    "is_new": false,
+    "rating": "0.00",
+    "created_at": "2026-10-30T12:11:10.590433+06:00",
+    "images": [
+      {
+        "id": 5524,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/1_NloUV92.webp",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 5525,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/2_MDVUfEH.webp",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 5526,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/3_eKE10AV.webp",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 5527,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/4_8xyYkOy.webp",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 5528,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/5_CERythm.webp",
+        "is_main": false,
+        "order": 0
+      }
+    ],
+    "source": "https://technosila.kg/products/holodilnik-indesit-ds-4160-w",
+    "localCategory": "holodilniki"
+  },
+  {
+    "id": 1327,
+    "name": "Холодильник Бирюса 6141",
+    "slug": "holodilnik-biryusa-6141",
+    "category": {
+      "id": 1,
+      "name": "Холодильники",
+      "slug": "holodilniki",
+      "image": null,
+      "order": 1,
+      "is_active": true
+    },
+    "brand": {
+      "id": 20,
+      "name": "Бирюса",
+      "slug": "biryusa",
+      "logo": null,
+      "country": "Россия",
+      "is_active": true
+    },
+    "price": "26500.00",
+    "old_price": null,
+    "discount_percent": 0,
+    "monthly_payment": 2208,
+    "description": "Холодильник Бирюса 6141 в цвете «белый» с общим объёмом 268 л. Холодильное отделение вмещает 183 л, морозильное — 85 л. Механическое управление позволяет регулировать охлаждение. Холодильная камера оттаивает автоматически, морозильная размораживается вручную. LED-освещение облегчает поиск продуктов, а возможность перевешивания дверей помогает выбрать удобную сторону открывания.",
+    "specifications": {
+      "Общий объем, л": "268",
+      "Объем холодильной камеры, л": "183",
+      "Объем морозильной камеры, л": "85",
+      "Количество камер": "2",
+      "Расположение морозильной камеры": "Нижнее",
+      "Количество компрессоров": "1",
+      "Климатический класс": "N",
+      "Возможность перевешивания двери": "Да",
+      "Класс энергоэффективности": "A",
+      "Цвет": "Белый",
+      "Максимальный уровень шума, дБ": "41",
+      "Количество полок в холодильном отделении": "3",
+      "Температура в отделении для хранения свежих пищевых продуктов": "От 0 до 8 °C",
+      "Материал полок": "стекло/пластик",
+      "Оттаивание холодильной камеры": "автоматическое",
+      "Количество ящиков в холодильном отделении": "1",
+      "Количество ящиков в морозильном отделении": "2",
+      "Размораживание морозильной камеры": "ручное",
+      "Автономное сохранение холода, ч": "12",
+      "Мощность замораживания, кг/сутки": "5",
+      "Минимальная температура в морозильной камере, °C": "-18",
+      "Индикация": "Да",
+      "Управление": "Механическое",
+      "Освещение": "LED",
+      "Комплектация": "Масленка",
+      "Высота, см": "150",
+      "Ширина, см": "60",
+      "Глубина, см": "62.5",
+      "Вес, кг": "55"
+    },
+    "stock": 10,
+    "in_stock": true,
+    "is_active": true,
+    "is_featured": false,
+    "is_new": false,
+    "rating": "0.00",
+    "created_at": "2026-10-24T14:15:08.975312+06:00",
+    "images": [
+      {
+        "id": 5405,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/1_VC6WhgC.jpg",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 5406,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/2_5yMGZYS.jpg",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 5407,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/3_jNxzpdg.jpg",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 5408,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/4_JS3k8W5.jpg",
+        "is_main": false,
+        "order": 0
+      }
+    ],
+    "source": "https://technosila.kg/products/holodilnik-biryusa-6141",
+    "localCategory": "holodilniki"
+  },
+  {
+    "id": 1627,
+    "name": "Телевизор Samsung UE50CU7100UXCE — 50″ Crystal UHD 4K Smart TV",
+    "slug": "televizor-samsung-ue50cu7100uxce-50-crystal-uhd-4k-smart-tv",
+    "category": {
+      "id": 3,
+      "name": "Телевизоры",
+      "slug": "televizory",
+      "image": null,
+      "order": 4,
+      "is_active": true
+    },
+    "brand": {
+      "id": 1,
+      "name": "Samsung",
+      "slug": "samsung",
+      "logo": null,
+      "country": "Южная Корея",
+      "is_active": true
+    },
+    "price": "41000.00",
+    "old_price": null,
+    "discount_percent": 0,
+    "monthly_payment": 3417,
+    "description": "Samsung UE50CU7100UXCE — телевизор Crystal UHD с экраном 50 дюймов и разрешением 4K Ultra HD для просмотра фильмов, передач и онлайн-видео. Поддержка HDR помогает отображать детали светлых и тёмных сцен. Платформа Tizen Smart TV предоставляет доступ к приложениям, а Wi-Fi позволяет подключить телевизор к домашней сети. Для внешних устройств предусмотрены HDMI и USB.",
+    "specifications": {
+      "Диагональ экрана": "50 дюймов",
+      "Технология экрана": "LED, Crystal UHD",
+      "Разрешение": "3840 × 2160 (4K Ultra HD)",
+      "Smart TV": "Tizen",
+      "Поддержка HDR": "Есть",
+      "HDMI": "3 порта",
+      "USB": "1 порт",
+      "Беспроводное подключение": "Wi-Fi",
+      "Крепление VESA": "200 × 200 мм"
+    },
+    "stock": 10,
+    "in_stock": true,
+    "is_active": true,
+    "is_featured": false,
+    "is_new": false,
+    "rating": "0.00",
+    "created_at": "2026-11-11T16:42:46.552269+06:00",
+    "images": [
+      {
+        "id": 6440,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/kz-ru-crystal-uhd-cu7000-ue50cu7100uxce-536781553.jpeg",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 6441,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/img_0_95_2902_0_1_APwAFM.webp",
+        "is_main": false,
+        "order": 0
+      }
+    ],
+    "source": "https://technosila.kg/products/televizor-samsung-ue50cu7100uxce-50-crystal-uhd-4k-smart-tv",
+    "localCategory": "televizory"
+  },
+  {
+    "id": 1607,
+    "name": "Телевизор LG 43QNED70B6C — 43″ QNED Mini LED 4K Smart TV",
+    "slug": "televizor-lg-43qned70b6c-43-qned-mini-led-4k-smart-tv",
+    "category": {
+      "id": 3,
+      "name": "Телевизоры",
+      "slug": "televizory",
+      "image": null,
+      "order": 4,
+      "is_active": true
+    },
+    "brand": {
+      "id": 2,
+      "name": "LG",
+      "slug": "lg",
+      "logo": null,
+      "country": "Южная Корея",
+      "is_active": true
+    },
+    "price": "41300.00",
+    "old_price": null,
+    "discount_percent": 0,
+    "monthly_payment": 3442,
+    "description": "LG 43QNED70B6C — телевизор с экраном 43 дюймов и разрешением 4K Ultra HD. Подсветка Mini LED и технология QNED обеспечивают выразительную цветопередачу и детализированное изображение. Процессор Alpha 7 AI 4K Gen9 обрабатывает изображение, а платформа webOS открывает доступ к приложениям и онлайн-контенту. Поддерживаются HDR10, HLG и кинорежим FILMMAKER MODE.",
+    "specifications": {
+      "Диагональ экрана": "43 дюймов",
+      "Технология экрана": "QNED Mini LED",
+      "Разрешение": "3840 × 2160 (4K Ultra HD)",
+      "Частота обновления": "60 Гц",
+      "Процессор": "Alpha 7 AI 4K Gen9",
+      "Поддержка HDR": "HDR10, HLG",
+      "Smart TV": "webOS 26",
+      "Год модели": "2026"
+    },
+    "stock": 10,
+    "in_stock": true,
+    "is_active": true,
+    "is_featured": false,
+    "is_new": false,
+    "rating": "0.00",
+    "created_at": "2026-11-11T15:08:37.699759+06:00",
+    "images": [
+      {
+        "id": 6386,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/medium01_Nb0NiMf.avif",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 6387,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/medium02_Rh7KoPM.avif",
+        "is_main": false,
+        "order": 0
+      }
+    ],
+    "source": "https://technosila.kg/products/televizor-lg-43qned70b6c-43-qned-mini-led-4k-smart-tv",
+    "localCategory": "televizory"
+  },
+  {
+    "id": 1584,
+    "name": "QLED телевизор TCL 43P7L, 43″, 4K",
+    "slug": "televizor-tcl-43p7l",
+    "category": {
+      "id": 3,
+      "name": "Телевизоры",
+      "slug": "televizory",
+      "image": null,
+      "order": 4,
+      "is_active": true
+    },
+    "brand": {
+      "id": 10,
+      "name": "TCL",
+      "slug": "tcl",
+      "logo": "https://django-backend-production-0fe5.up.railway.app/media/brands/Logo_of_the_TCL_Corporation.svg.webp",
+      "country": "КНР",
+      "is_active": true
+    },
+    "price": "31400.00",
+    "old_price": "34870.00",
+    "discount_percent": 10,
+    "monthly_payment": 2617,
+    "description": "TCL 43P7L — телевизор с 43-дюймовым экраном QLED и разрешением 4K. Поддержка Dolby Vision и HDR10+ помогает передать детали в тёмных и светлых сценах совместимых фильмов. На платформе Google TV можно выбирать приложения и смотреть потоковое видео.",
+    "specifications": {
+      "Диагональ": "43 дюйма",
+      "Технология экрана": "QLED",
+      "Разрешение": "3840 × 2160 (4K UHD)",
+      "Частота обновления": "60 Гц",
+      "Форматы HDR": "Dolby Vision, HDR10+",
+      "Smart TV": "Google TV",
+      "Процессор изображения": "AiPQ",
+      "Звук": "Поддержка Dolby Atmos"
+    },
+    "stock": 10,
+    "in_stock": true,
+    "is_active": true,
+    "is_featured": false,
+    "is_new": false,
+    "rating": "0.00",
+    "created_at": "2026-11-07T15:42:58.751877+06:00",
+    "images": [
+      {
+        "id": 6024,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/1_I2kcCsY.webp",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 6025,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/2_xAD1Jie.webp",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 6026,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/3_lBzPm25.webp",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 6027,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/5_leVWfF0.webp",
+        "is_main": false,
+        "order": 0
+      }
+    ],
+    "source": "https://technosila.kg/products/televizor-tcl-43p7l",
+    "localCategory": "televizory"
+  },
+  {
+    "id": 894,
+    "name": "QLED телевизор Hisense 32A5Q, 32″, Full HD",
+    "slug": "qled-televizor-hisense-32a5q-32-full-hd",
+    "category": {
+      "id": 3,
+      "name": "Телевизоры",
+      "slug": "televizory",
+      "image": null,
+      "order": 4,
+      "is_active": true
+    },
+    "brand": {
+      "id": 11,
+      "name": "Hisense",
+      "slug": "hisense",
+      "logo": null,
+      "country": "КНР",
+      "is_active": true
+    },
+    "price": "20800.00",
+    "old_price": null,
+    "discount_percent": 0,
+    "monthly_payment": 1733,
+    "description": "Hisense 32A5Q — компактный QLED-телевизор с диагональю 32 дюйма и разрешением Full HD. Технология QLED Colour передаёт насыщенные оттенки, а Dolby Atmos дополняет просмотр пространственным звуком. VIDAA U9 объединяет приложения и персональные рекомендации. Подставка допускает прямое положение и наклон на 8 градусов для использования в качестве монитора. HDMI с eARC, USB и Ethernet упрощают подключение устройств.",
+    "specifications": {
+      "Бренд": "Hisense",
+      "Модель": "32A5Q",
+      "Диагональ": "32 дюймов",
+      "Разрешение": "Full HD (1920 × 1080)",
+      "Технология экрана": "QLED",
+      "Подсветка": "Direct LED (DLED)",
+      "Частота обновления": "60 Гц",
+      "Соотношение сторон": "16:9",
+      "Угол обзора": "178°",
+      "Smart TV": "Есть",
+      "Операционная система": "VIDAA U9",
+      "Мощность звука": "16 Вт",
+      "Объёмный звук": "Dolby Atmos",
+      "HDMI": "2 порта",
+      "USB": "1 порт",
+      "Ethernet LAN": "Есть",
+      "Возврат звука": "eARC",
+      "Размеры без подставки Ш×В×Г": "726 × 430 × 84 мм",
+      "Размеры с подставкой Ш×В×Г": "726 × 457 × 180 мм",
+      "Потребляемая мощность": "55 Вт",
+      "Потребление в ожидании": "0,5 Вт",
+      "Яркость": "220 кд/м²",
+      "Контрастность": "1200:1",
+      "Крепление VESA": "100 × 200 мм",
+      "Масса без подставки": "3,7 кг",
+      "HDR": "HDR10, HLG",
+      "Подставка": "Два положения; наклон 8°",
+      "Тюнер": "DVB-T2, DVB-C, DVB-S2",
+      "HDMI — версия": "HDMI 1.4"
+    },
+    "stock": 10,
+    "in_stock": true,
+    "is_active": true,
+    "is_featured": false,
+    "is_new": false,
+    "rating": "0.00",
+    "created_at": "2026-10-13T12:55:21.900876+06:00",
+    "images": [
+      {
+        "id": 3869,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/11.jpg",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 3870,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/2_jSk2UR2.png",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 3871,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/3_ScXK8vs.png",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 3872,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/4_f8QQo5y.png",
+        "is_main": false,
+        "order": 0
+      }
+    ],
+    "source": "https://technosila.kg/products/qled-televizor-hisense-32a5q-32-full-hd",
+    "localCategory": "televizory"
+  },
+  {
+    "id": 1624,
+    "name": "Телевизор Samsung QE55Q80DAUXCE — 55″ QLED 4K Smart TV",
+    "slug": "televizor-samsung-qe55q80dauxce-55-qled-4k-smart-tv",
+    "category": {
+      "id": 3,
+      "name": "Телевизоры",
+      "slug": "televizory",
+      "image": null,
+      "order": 4,
+      "is_active": true
+    },
+    "brand": {
+      "id": 1,
+      "name": "Samsung",
+      "slug": "samsung",
+      "logo": null,
+      "country": "Южная Корея",
+      "is_active": true
+    },
+    "price": "86700.00",
+    "old_price": null,
+    "discount_percent": 0,
+    "monthly_payment": 7225,
+    "description": "Samsung QE55Q80DAUXCE — QLED-телевизор с диагональю 55 дюймов и разрешением 4K. Подсветка Direct Full Array помогает передавать контраст и детали тёмных сцен, а процессор NQ4 AI Gen2 выполняет интеллектуальную обработку и масштабирование изображения. Поддерживаются Quantum HDR+ и HDR10+. Платформа Tizen Smart TV предоставляет доступ к приложениям и онлайн-развлечениям.",
+    "specifications": {
+      "Диагональ экрана": "55 дюймов",
+      "Технология экрана": "QLED",
+      "Разрешение": "3840 × 2160 (4K Ultra HD)",
+      "Частота обновления": "100 Гц",
+      "Процессор": "NQ4 AI Gen2",
+      "Поддержка HDR": "Quantum HDR+, HDR10+ Adaptive / Gaming",
+      "Smart TV": "Tizen",
+      "Подсветка": "Direct Full Array",
+      "Масштабирование изображения": "4K AI Upscaling"
+    },
+    "stock": 10,
+    "in_stock": true,
+    "is_active": true,
+    "is_featured": false,
+    "is_new": false,
+    "rating": "0.00",
+    "created_at": "2026-11-11T16:42:34.090379+06:00",
+    "images": [
+      {
+        "id": 6431,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/kz-ru-qled-q80d-qe55q80dauxce-541311175.jpeg",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 6432,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/kz-ru-qled-q80d-qe55q80dauxce-541311166.jpeg",
+        "is_main": false,
+        "order": 0
+      }
+    ],
+    "source": "https://technosila.kg/products/televizor-samsung-qe55q80dauxce-55-qled-4k-smart-tv",
+    "localCategory": "televizory"
+  },
+  {
+    "id": 1608,
+    "name": "Телевизор LG 43QNED80B6B — 43″ QNED Mini LED 4K Smart TV",
+    "slug": "televizor-lg-43qned80b6b-43-qned-mini-led-4k-smart-tv",
+    "category": {
+      "id": 3,
+      "name": "Телевизоры",
+      "slug": "televizory",
+      "image": null,
+      "order": 4,
+      "is_active": true
+    },
+    "brand": {
+      "id": 2,
+      "name": "LG",
+      "slug": "lg",
+      "logo": null,
+      "country": "Южная Корея",
+      "is_active": true
+    },
+    "price": "44300.00",
+    "old_price": null,
+    "discount_percent": 0,
+    "monthly_payment": 3692,
+    "description": "LG 43QNED80B6B — телевизор с экраном 43 дюймов и разрешением 4K Ultra HD. Подсветка Mini LED и технология QNED обеспечивают выразительную цветопередачу и детализированное изображение. Процессор Alpha 7 AI 4K Gen9 обрабатывает изображение, а платформа webOS открывает доступ к приложениям и онлайн-контенту. Поддерживаются HDR10, HLG и кинорежим FILMMAKER MODE.",
+    "specifications": {
+      "Диагональ экрана": "43 дюймов",
+      "Технология экрана": "QNED Mini LED",
+      "Разрешение": "3840 × 2160 (4K Ultra HD)",
+      "Частота обновления": "60 Гц",
+      "Процессор": "Alpha 7 AI 4K Gen9",
+      "Поддержка HDR": "HDR10, HLG",
+      "Smart TV": "webOS 26",
+      "Год модели": "2026"
+    },
+    "stock": 10,
+    "in_stock": true,
+    "is_active": true,
+    "is_featured": false,
+    "is_new": false,
+    "rating": "0.00",
+    "created_at": "2026-11-11T16:39:27.414230+06:00",
+    "images": [
+      {
+        "id": 6392,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/medium01_1_TeD9TvV.avif",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 6393,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/medium02_8qSPtWK.avif",
+        "is_main": false,
+        "order": 0
+      }
+    ],
+    "source": "https://technosila.kg/products/televizor-lg-43qned80b6b-43-qned-mini-led-4k-smart-tv",
+    "localCategory": "televizory"
+  },
+  {
+    "id": 889,
+    "name": "QD-Mini LED телевизор TCL 55A400M, 55″, 4K, 144 Гц",
+    "slug": "qd-mini-led-televizor-tcl-55a400m-55-4k-144-gts",
+    "category": {
+      "id": 3,
+      "name": "Телевизоры",
+      "slug": "televizory",
+      "image": null,
+      "order": 4,
+      "is_active": true
+    },
+    "brand": {
+      "id": 10,
+      "name": "TCL",
+      "slug": "tcl",
+      "logo": "https://django-backend-production-0fe5.up.railway.app/media/brands/Logo_of_the_TCL_Corporation.svg.webp",
+      "country": "КНР",
+      "is_active": true
+    },
+    "price": "54000.00",
+    "old_price": null,
+    "discount_percent": 0,
+    "monthly_payment": 4500,
+    "description": "TCL 55A400M — QD-Mini LED телевизор с диагональю 55 дюймов и частотой 144 Гц в 4K. Локальное затемнение, панель HVA и процессор TSR AiPQ помогают передавать контрастные сцены и насыщенные цвета. VRR и AMD FreeSync Premium Pro поддерживают плавность игр; игровой ускоритель достигает 288 Гц в режиме 1080p. Google TV объединяет приложения и рекомендации. Звук настроен ONKYO, а Art Gallery превращает экран в интерьерную галерею. Тонкий плоский корпус подходит для настенного размещения.",
+    "specifications": {
+      "Бренд": "TCL",
+      "Модель": "55A400M",
+      "Диагональ": "55 дюймов",
+      "Разрешение": "4K Ultra HD",
+      "Частота обновления в 4K": "144 Гц",
+      "Технология экрана": "QD-Mini LED, QLED",
+      "Подсветка": "Mini LED",
+      "Локальное затемнение": "Precise Dimming",
+      "Панель": "HVA",
+      "Процессор": "TSR AiPQ",
+      "Smart TV": "Google TV",
+      "Цветовой охват": "До 93% DCI-P3, по данным TCL",
+      "Синхронизация изображения": "AMD FreeSync Premium Pro",
+      "Версия HDMI": "HDMI 2.1",
+      "Игровой режим": "Game Master",
+      "Игровая панель": "Game Bar",
+      "Широкоформатный игровой режим": "Superwide Gameview: 21:9 и 32:9",
+      "Оптика подсветки": "Condensed Micro Lens, Micro-OD",
+      "Переменная частота обновления": "VRR",
+      "Игровой ускоритель": "До 288 Гц при 1080p, с совместимым источником",
+      "Низкая задержка": "ALLM",
+      "Помощь в прицеливании": "Aiming Aid",
+      "Обработка изображения": "AI ClarityMaster, ContrastMaster, ColorMaster, MotionMaster",
+      "Звук": "Настройка ONKYO",
+      "Режим искусства": "Art Gallery",
+      "Дизайн": "Плоский корпус Ultra-slim unibody",
+      "Толщина корпуса": "39,9 мм",
+      "Система охлаждения": "Star Ring",
+      "Детский профиль": "Есть"
+    },
+    "stock": 10,
+    "in_stock": true,
+    "is_active": true,
+    "is_featured": false,
+    "is_new": false,
+    "rating": "0.00",
+    "created_at": "2026-10-13T11:53:57.720088+06:00",
+    "images": [
+      {
+        "id": 3844,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/1_lhMuQcL.webp",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 3845,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/55_tKsWKPm.webp",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 3846,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/3_GDqzMcN.webp",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 3847,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/4_yZdzN57.webp",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 3848,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/5_72kzD6l.webp",
+        "is_main": false,
+        "order": 0
+      }
+    ],
+    "source": "https://technosila.kg/products/qd-mini-led-televizor-tcl-55a400m-55-4k-144-gts",
+    "localCategory": "televizory"
+  },
+  {
+    "id": 896,
+    "name": "QLED телевизор Hisense 43E7S, 43″, 4K",
+    "slug": "qled-televizor-hisense-43e7s-43-4k",
+    "category": {
+      "id": 3,
+      "name": "Телевизоры",
+      "slug": "televizory",
+      "image": null,
+      "order": 4,
+      "is_active": true
+    },
+    "brand": {
+      "id": 11,
+      "name": "Hisense",
+      "slug": "hisense",
+      "logo": null,
+      "country": "КНР",
+      "is_active": true
+    },
+    "price": "26000.00",
+    "old_price": null,
+    "discount_percent": 0,
+    "monthly_payment": 2167,
+    "description": "Hisense 43E7S — 43-дюймовый QLED-телевизор с разрешением 4K и частотой 60 Гц. Квантовые точки помогают передавать насыщенные цвета, Dolby Vision раскрывает детали совместимого HDR-контента, а Dolby Atmos дополняет просмотр объёмным звучанием. AI 4K Upscaler и AI Smooth Motion улучшают детализацию и плавность. Game Mode Plus с VRR и ALLM уменьшает задержку в играх. Платформа HomeOS U9.5 предоставляет приложения и рекомендации. HDMI, USB, Wi-Fi и Bluetooth удобны для подключения внешних устройств.",
+    "specifications": {
+      "Бренд": "Hisense",
+      "Модель": "43E7S",
+      "Диагональ": "43 дюймов",
+      "Разрешение": "4K Ultra HD",
+      "Технология экрана": "QLED",
+      "Подсветка": "Direct LED (DLED)",
+      "Частота обновления": "60 Гц",
+      "Соотношение сторон": "16:9",
+      "Угол обзора": "178°",
+      "Smart TV": "Есть",
+      "Операционная система": "HomeOS U9.5",
+      "Мощность звука": "20 Вт",
+      "Объёмный звук": "Dolby Atmos",
+      "HDMI": "3 порта",
+      "USB": "2 порта",
+      "Ethernet LAN": "Есть",
+      "Возврат звука": "eARC",
+      "Размеры без подставки Ш×В×Г": "963 × 562 × 79 мм",
+      "Размеры с подставкой Ш×В×Г": "963 × 612 × 238 мм",
+      "Потребляемая мощность": "100 Вт",
+      "Потребление в ожидании": "0,5 Вт",
+      "Крепление VESA": "200 × 300 мм",
+      "Масса без подставки": "5,9 кг",
+      "HDR": "Dolby Vision, Dolby Vision IQ, HDR10, HDR10+, HDR10+ Adaptive, HLG",
+      "Wi-Fi": "Встроенный",
+      "Bluetooth": "Есть",
+      "Тюнер": "DVB-T/T2, DVB-C, DVB-S/S2",
+      "Игровой режим": "Game Mode Plus",
+      "Переменная частота обновления": "VRR 48–60 Гц",
+      "Автоматическая низкая задержка": "ALLM",
+      "HDMI — версия": "HDMI 2.1",
+      "Голосовое управление": "Есть",
+      "Масштабирование изображения": "AI 4K Upscaler",
+      "Обработка движения": "AI Smooth Motion",
+      "Режим кино": "Filmmaker Mode"
+    },
+    "stock": 10,
+    "in_stock": true,
+    "is_active": true,
+    "is_featured": false,
+    "is_new": false,
+    "rating": "0.00",
+    "created_at": "2026-10-13T12:57:12.668497+06:00",
+    "images": [
+      {
+        "id": 3877,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/1_MFw3hRD.webp",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 3878,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/2_1DHzc05.webp",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 3879,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/3_vUXt00c.webp",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 3880,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/4_xxxhv7S.webp",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 3881,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/5_Lw58g65.webp",
+        "is_main": false,
+        "order": 0
+      }
+    ],
+    "source": "https://technosila.kg/products/qled-televizor-hisense-43e7s-43-4k",
+    "localCategory": "televizory"
+  },
+  {
+    "id": 1622,
+    "name": "Телевизор Samsung QE50LS03DAUXCE — 50″ The Frame QLED 4K",
+    "slug": "televizor-samsung-qe50ls03dauxce-50-the-frame-qled-4k",
+    "category": {
+      "id": 3,
+      "name": "Телевизоры",
+      "slug": "televizory",
+      "image": null,
+      "order": 4,
+      "is_active": true
+    },
+    "brand": {
+      "id": 1,
+      "name": "Samsung",
+      "slug": "samsung",
+      "logo": null,
+      "country": "Южная Корея",
+      "is_active": true
+    },
+    "price": "87000.00",
+    "old_price": "95000.00",
+    "discount_percent": 8,
+    "monthly_payment": 7250,
+    "description": "Samsung QE50LS03DAUXCE — интерьерный телевизор The Frame с диагональю 50 дюймов и разрешением 4K. Матовый экран уменьшает отражения, а процессор Quantum 4K и поддержка Quantum HDR помогают передавать детали и оттенки изображения. Платформа Tizen Smart TV обеспечивает доступ к приложениям и онлайн-контенту. Встроенная акустика мощностью 20 Вт поддерживает Q-Symphony для совместной работы с совместимым саундбаром.",
+    "specifications": {
+      "Диагональ экрана": "50 дюймов",
+      "Технология экрана": "QLED, Dual LED",
+      "Разрешение": "3840 × 2160 (4K Ultra HD)",
+      "Частота обновления": "50 Гц",
+      "Процессор": "Quantum 4K",
+      "Поддержка HDR": "Quantum HDR, HDR10+ Adaptive",
+      "Smart TV": "Tizen",
+      "Покрытие экрана": "Матовое",
+      "Мощность звука": "20 Вт, 2 канала"
+    },
+    "stock": 10,
+    "in_stock": true,
+    "is_active": true,
+    "is_featured": false,
+    "is_new": false,
+    "rating": "0.00",
+    "created_at": "2026-11-11T16:41:57.834391+06:00",
+    "images": [
+      {
+        "id": 6427,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/kz-ru-the-frame-ls03d-qe50ls03dauxce-541257447.jpeg",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 6428,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/kz-ru-the-frame-ls03d-qe50ls03dauxce-541257424.jpeg",
+        "is_main": false,
+        "order": 0
+      }
+    ],
+    "source": "https://technosila.kg/products/televizor-samsung-qe50ls03dauxce-50-the-frame-qled-4k",
+    "localCategory": "televizory"
+  },
+  {
+    "id": 1609,
+    "name": "Телевизор LG 50QNED70B6C — 50″ QNED Mini LED 4K Smart TV",
+    "slug": "televizor-lg-50qned70b6c-50-qned-mini-led-4k-smart-tv",
+    "category": {
+      "id": 3,
+      "name": "Телевизоры",
+      "slug": "televizory",
+      "image": null,
+      "order": 4,
+      "is_active": true
+    },
+    "brand": {
+      "id": 2,
+      "name": "LG",
+      "slug": "lg",
+      "logo": null,
+      "country": "Южная Корея",
+      "is_active": true
+    },
+    "price": "46200.00",
+    "old_price": null,
+    "discount_percent": 0,
+    "monthly_payment": 3850,
+    "description": "LG 50QNED70B6C — телевизор с экраном 50 дюймов и разрешением 4K Ultra HD. Подсветка Mini LED и технология QNED обеспечивают выразительную цветопередачу и детализированное изображение. Процессор Alpha 7 AI 4K Gen9 обрабатывает изображение, а платформа webOS открывает доступ к приложениям и онлайн-контенту. Поддерживаются HDR10, HLG и кинорежим FILMMAKER MODE.",
+    "specifications": {
+      "Диагональ экрана": "50 дюймов",
+      "Технология экрана": "QNED Mini LED",
+      "Разрешение": "3840 × 2160 (4K Ultra HD)",
+      "Частота обновления": "60 Гц",
+      "Процессор": "Alpha 7 AI 4K Gen9",
+      "Поддержка HDR": "HDR10, HLG",
+      "Smart TV": "webOS 26",
+      "Год модели": "2026"
+    },
+    "stock": 10,
+    "in_stock": true,
+    "is_active": true,
+    "is_featured": false,
+    "is_new": false,
+    "rating": "0.00",
+    "created_at": "2026-11-11T16:39:31.898993+06:00",
+    "images": [
+      {
+        "id": 6394,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/medium01_iZyrxKO.jpg",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 6395,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/medium02_qhowIBm.jpg",
+        "is_main": false,
+        "order": 0
+      }
+    ],
+    "source": "https://technosila.kg/products/televizor-lg-50qned70b6c-50-qned-mini-led-4k-smart-tv",
+    "localCategory": "televizory"
+  },
+  {
+    "id": 598,
+    "name": "Стиральная машина LG F2V3PS6W 8кг",
+    "slug": "stiralnaya-mashina-lg-f2v3ps6w",
+    "category": {
+      "id": 2,
+      "name": "Стиральные машины",
+      "slug": "stiralnye-mashiny",
+      "image": null,
+      "order": 2,
+      "is_active": true
+    },
+    "brand": {
+      "id": 2,
+      "name": "LG",
+      "slug": "lg",
+      "logo": null,
+      "country": "Южная Корея",
+      "is_active": true
+    },
+    "price": "36000.00",
+    "old_price": "40600.00",
+    "discount_percent": 11,
+    "monthly_payment": 3000,
+    "description": "Стиральная машина LG F2V3PS6W — узкая белая модель с фронтальной загрузкой до 8 кг белья, инверторным мотором с прямым приводом и отжимом до 1200 об/мин. Глубина 47,5 см позволяет установить машину даже в небольшой ванной комнате или нише, не жертвуя вместимостью барабана.\r\n\r\nТехнология AI DD определяет вес и тип ткани и подбирает оптимальные движения барабана, а система 6 Motion DD обеспечивает бережную и эффективную стирку. Прямой привод снижает вибрации и шум: при стирке машина работает на уровне около 54 дБ.\r\n\r\nФункция Steam помогает удалять аллергены и освежать вещи. 14 программ подходят для хлопка, синтетики, шерсти и спортивной одежды, есть гипоаллергенная стирка с паром, тихий режим и быстрая стирка за 14 минут.\r\n\r\nДозагрузка белья, отложенный старт, регулировка температуры и скорости отжима, дополнительное полоскание, очистка барабана и защита от детей делают LG F2V3PS6W удобной для ежедневного использования.",
+    "specifications": {
+      "Модель": "F2V3PS6W",
+      "Тип": "Отдельностоящая, фронтальная загрузка, узкая, без сушки",
+      "Страна производства": "Китай",
+      "Цвет": "Белый, люк чёрный",
+      "Максимальная загрузка": "8 кг",
+      "Скорость отжима": "до 1200 об/мин",
+      "Класс энергопотребления": "А",
+      "Класс стирки": "А",
+      "Класс отжима": "B",
+      "Тип двигателя": "Инверторный, прямой привод Inverter Direct Drive",
+      "Количество программ": "14",
+      "Программы": "Хлопок, Синтетика, Шерсть, Спортивная одежда, Гипоаллергенная (с обработкой паром), Тихая стирка, Быстрая 14 мин, Очистка барабана",
+      "AI DD™ — определяет вес и тип ткани": "Да",
+      "6 движений заботы (6 Motion DD)": "Да",
+      "Обработка паром Steam™": "Да",
+      "Smart Diagnosis — мобильная диагностика": "Да",
+      "Дозагрузка белья": "Да",
+      "Отложенный старт": "Да",
+      "Защита от детей": "Да",
+      "Диаметр люка": "35 см",
+      "Уровень шума": "54 дБ (стирка) / 71 дБ (отжим)",
+      "Размеры (ШхВхГ)": "60 x 85 x 47,5 см",
+      "Вес": "56 кг"
+    },
+    "stock": 10,
+    "in_stock": true,
+    "is_active": true,
+    "is_featured": false,
+    "is_new": false,
+    "rating": "0.00",
+    "created_at": "2026-10-02T01:01:29.197005+06:00",
+    "images": [
+      {
+        "id": 2742,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/thum-1600x1062_fZVOHbt.avif",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 2743,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/thum-1600x1062_1_sglNPYb.avif",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 2744,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/thum-1600x1062_2_4H9Oqut.avif",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 2745,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/thum-1600x1062_3_BmGdcwh.avif",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 2746,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/thum-1600x1062_4_XCCB2Vw.avif",
+        "is_main": false,
+        "order": 0
+      }
+    ],
+    "source": "https://technosila.kg/products/stiralnaya-mashina-lg-f2v3ps6w",
+    "localCategory": "stiralnye-mashiny"
+  },
+  {
+    "id": 1091,
+    "name": "Стиральная машина Toshiba TW-T37BZP115MWM(WT), 10,5 кг",
+    "slug": "stiralnaya-mashina-toshiba-tw-t37bzp115mwmwt-105-kg",
+    "category": {
+      "id": 2,
+      "name": "Стиральные машины",
+      "slug": "stiralnye-mashiny",
+      "image": null,
+      "order": 2,
+      "is_active": true
+    },
+    "brand": {
+      "id": 34,
+      "name": "Toshiba",
+      "slug": "toshiba",
+      "logo": null,
+      "country": "",
+      "is_active": true
+    },
+    "price": "52000.00",
+    "old_price": "57900.00",
+    "discount_percent": 10,
+    "monthly_payment": 4333,
+    "description": "Toshiba TW-T37BZP115MWM(WT) — фронтальная стиральная машина серии T37 с загрузкой до 10,5 кг и отжимом до 1400 об/мин. Инверторный двигатель Origin Inverter BLDC работает совместно с технологией The GreatWaves 2.0. Предусмотрены пар GreatSteam, автоматическое дозирование SenseDose и Aroma+. Управлять программами можно с сенсорной панели или через TSmartLife. Среди режимов — быстрая стирка, хлопок, шерсть, белые вещи и постельное бельё.",
+    "specifications": {
+      "Тип": "Стиральная машина",
+      "Бренд": "Toshiba",
+      "Полная модель": "TW-T37BZP115MWM(WT)",
+      "Серия": "T37, JAPANDi",
+      "Тип загрузки": "Фронтальная",
+      "Максимальная загрузка": "10,5 кг",
+      "Максимальная скорость отжима": "1400 об/мин",
+      "Регулировка отжима": "0 / 400 / 600 / 800 / 1000 / 1200 / 1400 об/мин",
+      "Двигатель": "Origin Inverter, BLDC",
+      "Количество программ": "10",
+      "Программы": "Хлопок, быстрая 12/45 минут, белые вещи, удаление пятен, ColorAlive, постельное бельё, гигиена, шерсть, отжим, загружаемые программы",
+      "Технология стирки": "The GreatWaves 2.0",
+      "Обработка паром": "GreatSteam",
+      "Автоматическое дозирование": "SenseDose",
+      "Технология микропузырьков": "Ultra Fine Bubble Pro / OriginColor",
+      "Функция Aroma+": "Да",
+      "Управление": "Сенсорная панель и приложение TSmartLife",
+      "Температура стирки": "20 / 30 / 40 / 60 / 90 °C",
+      "Объём барабана": "62 л",
+      "Диаметр барабана": "535 мм",
+      "Диаметр загрузочного отверстия": "365 мм",
+      "Цвет": "Белый Fuji White",
+      "Потребляемая мощность": "1950 Вт",
+      "Напряжение": "220–240 В",
+      "Частота": "50 Гц",
+      "Максимальный ток": "10 А",
+      "Рабочее давление воды": "0,05–1 МПа",
+      "Длина заливного шланга": "1 м",
+      "Длина сливного шланга": "1,6 м",
+      "Размеры (Ш × Г × В)": "595 × 582 × 850 мм",
+      "Глубина корпуса без выступающих частей": "535 мм",
+      "Вес нетто": "68 кг"
+    },
+    "stock": 10,
+    "in_stock": true,
+    "is_active": true,
+    "is_featured": true,
+    "is_new": true,
+    "rating": "0.00",
+    "created_at": "2026-10-16T14:04:27.139464+06:00",
+    "images": [
+      {
+        "id": 4558,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/1_J2NdqPH.png",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 4559,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/2_OsLBpe9.png",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 4560,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/4_bvOtITw.png",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 4561,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/5_qLljvIW.png",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 4562,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/6.png",
+        "is_main": false,
+        "order": 0
+      }
+    ],
+    "source": "https://technosila.kg/products/stiralnaya-mashina-toshiba-tw-t37bzp115mwmwt-105-kg",
+    "localCategory": "stiralnye-mashiny"
+  },
+  {
+    "id": 506,
+    "name": "Стиральная машина Samsung WW60AG4S00CELD",
+    "slug": "stiralnaya-mashina-samsung-ww60ag4s00celd",
+    "category": {
+      "id": 2,
+      "name": "Стиральные машины",
+      "slug": "stiralnye-mashiny",
+      "image": null,
+      "order": 2,
+      "is_active": true
+    },
+    "brand": {
+      "id": 1,
+      "name": "Samsung",
+      "slug": "samsung",
+      "logo": null,
+      "country": "Южная Корея",
+      "is_active": true
+    },
+    "price": "29600.00",
+    "old_price": null,
+    "discount_percent": 0,
+    "monthly_payment": 2467,
+    "description": "Стиральная машина Samsung WW60AG4S00CELD — узкая фронтальная модель глубиной всего 45 см с загрузкой до 6 кг, которая легко поместится даже в небольшой ванной комнате. Инверторный двигатель Digital Inverter работает тихо и экономично, а максимальная скорость отжима составляет 1000 об/мин. Белый корпус с чёрной дверцей и светодиодный дисплей выглядят аккуратно и современно.\r\n\r\nФункция пара помогает глубоко очистить вещи и провести гигиеническую обработку белья паром. Среди программ — хлопок, эко-хлопок, синтетика, смешанная загрузка, шерсть и деликатные ткани, постельные принадлежности, цветные ткани, интенсивная стирка и быстрая стирка за 15 минут. Дополнительно доступны предварительная стирка, замачивание и дополнительное полоскание.\r\n\r\nВыдвижной лоток StayClean легко очищается от остатков моющего средства, а функция очистки барабана поддерживает машину в чистоте. Система Smart Check помогает быстро диагностировать неисправности через смартфон, а Volt Control защищает технику от перепадов напряжения — это особенно полезно при нестабильной электросети.\r\n\r\nКласс энергопотребления — A+++, расход воды за цикл — 36 л. Машина оснащена блокировкой от детей и отсрочкой окончания стирки. Габариты — 60×85×45 см.",
+    "specifications": {
+      "Модель": "WW60AG4S00CELD",
+      "Тип": "Фронтальная, отдельностоящая, узкая",
+      "Цвет": "Белый, дверца чёрная",
+      "Максимальная загрузка": "6 кг",
+      "Скорость отжима": "1000 об/мин",
+      "Класс энергопотребления": "A+++",
+      "Энергопотребление за цикл": "0,9 кВт·ч",
+      "Расход воды за цикл": "36 л",
+      "Двигатель": "Инверторный Digital Inverter",
+      "Функция пара": "Да",
+      "Программы": "Хлопок, Эко-хлопок, Синтетика, Смешанная загрузка, Шерсть/деликатные, Постельные принадлежности, Цветные ткани, Интенсивная, Быстрая 15 мин, Гигиена паром, Полоскание + отжим, Слив/отжим, Очистка барабана",
+      "Дополнительные функции": "Предварительная стирка, Замачивание, Дополнительное полоскание, Отсрочка окончания",
+      "StayClean — самоочищающийся лоток для моющих средств": "Да",
+      "Smart Check — диагностика через смартфон": "Да",
+      "Volt Control — защита от перепадов напряжения": "Да",
+      "Блокировка от детей": "Да",
+      "Дисплей": "LED",
+      "Уровень шума (стирка / отжим)": "56 / 75 дБ",
+      "Вес": "51 кг",
+      "Размеры (ШхВхГ)": "60 x 85 x 45 см"
+    },
+    "stock": 10,
+    "in_stock": true,
+    "is_active": true,
+    "is_featured": false,
+    "is_new": false,
+    "rating": "0.00",
+    "created_at": "2026-09-26T00:34:57.759072+06:00",
+    "images": [
+      {
+        "id": 2339,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/img_0_8_1354_0_6_wBPLas.webp",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 2340,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/img_0_8_1354_0_6_uWr8hK.webp",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 2341,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/img_0_8_1354_0_6_E6ioY8.webp",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 2342,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/13826.jpg_w630_h480_resize.jpg",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 2343,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/13824.jpg_w630_h480_resize.jpg",
+        "is_main": false,
+        "order": 0
+      }
+    ],
+    "source": "https://technosila.kg/products/stiralnaya-mashina-samsung-ww60ag4s00celd",
+    "localCategory": "stiralnye-mashiny"
+  },
+  {
+    "id": 807,
+    "name": "Стиральная машина Bosch WGB2441XME",
+    "slug": "stiralnaya-mashina-bosch-wgb2441xme",
+    "category": {
+      "id": 2,
+      "name": "Стиральные машины",
+      "slug": "stiralnye-mashiny",
+      "image": null,
+      "order": 2,
+      "is_active": true
+    },
+    "brand": {
+      "id": 3,
+      "name": "Bosch",
+      "slug": "bosch",
+      "logo": null,
+      "country": "Германия",
+      "is_active": true
+    },
+    "price": "109200.00",
+    "old_price": "136400.00",
+    "discount_percent": 20,
+    "monthly_payment": 9100,
+    "description": "Bosch WGB2441XME — полноразмерная стиральная машина Serie 8 с загрузкой до 9 кг и отжимом до 1400 об/мин. Инверторный двигатель EcoSilence Drive обеспечивает тихую и долговечную работу, а система ActiveWater Plus точно регулирует расход воды под объём белья. Функция SpeedPerfect сокращает время стирки без снижения качества, обработка паром облегчает глажение, а Home Connect позволяет контролировать технику со смартфона. Большой барабан объёмом 65 л и подсветка делают загрузку удобной.",
+    "specifications": {
+      "Тип": "Фронтальная, отдельностоящая",
+      "Максимальная загрузка": "9 кг",
+      "Максимальная скорость отжима": "1400 об/мин",
+      "Габариты (Ш×Г×В)": "59,8 × 59 × 84,5 см",
+      "Класс энергоэффективности": "A",
+      "Двигатель": "EcoSilence Drive, инверторный",
+      "Система управления водой": "ActiveWater Plus",
+      "Барабан": "VarioDrum, объём 65 л, внутренняя подсветка",
+      "Умные функции": "Home Connect: удалённый контроль и управление",
+      "Быстрые функции": "SpeedPerfect, Super Quick 15/30",
+      "Программы и уход": "Хлопок, деликатные ткани, смешанное бельё, шерсть; паровая обработка и очистка барабана"
+    },
+    "stock": 1,
+    "in_stock": true,
+    "is_active": true,
+    "is_featured": false,
+    "is_new": false,
+    "rating": "0.00",
+    "created_at": "2026-10-08T14:15:32.842702+06:00",
+    "images": [
+      {
+        "id": 3525,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/1_RuHvyMv.webp",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 3526,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/2_1mO3uWf.webp",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 3527,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/3_334XV6l.webp",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 3528,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/4_cEzIAEc.webp",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 3529,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/5_EwPehRA.webp",
+        "is_main": false,
+        "order": 0
+      }
+    ],
+    "source": "https://technosila.kg/products/stiralnaya-mashina-bosch-wgb2441xme",
+    "localCategory": "stiralnye-mashiny"
+  },
+  {
+    "id": 454,
+    "name": "Стиральная машина Midea MFN60-S1003 Slim  6кг",
+    "slug": "stiralnaya-mashina-midea-mfn60-s1003-slim",
+    "category": {
+      "id": 2,
+      "name": "Стиральные машины",
+      "slug": "stiralnye-mashiny",
+      "image": null,
+      "order": 2,
+      "is_active": true
+    },
+    "brand": {
+      "id": 7,
+      "name": "Midea",
+      "slug": "midea",
+      "logo": null,
+      "country": "КНР",
+      "is_active": true
+    },
+    "price": "22500.00",
+    "old_price": "25400.00",
+    "discount_percent": 11,
+    "monthly_payment": 1875,
+    "description": "Midea MFN60-S1003 Slim — узкая стиральная машина серии Nebula с фронтальной загрузкой до 6 кг. Компактный корпус глубиной всего 40 см позволяет установить модель даже в небольшой ванной комнате. Машина оснащена 15 программами, LED-дисплеем, автоматическим определением загрузки и функцией очистки барабана.\r\n\r\nКомпактный корпус Slim\r\n\r\nГлубина корпуса составляет всего 40 см, поэтому Midea MFN60-S1003 Slim подходит для небольших помещений. При стандартной ширине 59,5 см и высоте 85 см машина сохраняет полноценную загрузку до 6 кг.\r\n\r\nЗагрузка до 6 кг\r\n\r\nБарабан рассчитан на 6 кг белья, что подходит для регулярной стирки одежды, домашнего текстиля и повседневных вещей. Автовзвешивание помогает адаптировать параметры цикла под количество загруженного белья.\r\n\r\n15 программ стирки\r\n\r\nМодель предлагает 15 программ, включая быстрые режимы на 15 и 45 минут. Предусмотрены программы для хлопка, синтетики, смешанных тканей, шерсти и других типов белья. Есть режимы предварительной стирки и дополнительного полоскания.\r\n\r\nS-образные ребра барабана\r\n\r\nСпециальные S-образные активаторы улучшают перемешивание белья во время стирки и помогают уменьшить его спутывание. Такая конструкция способствует более равномерному воздействию воды и моющего средства на ткани.\r\n\r\nОчистка барабана\r\n\r\nФункция очистки барабана помогает удалять остатки моющего средства и загрязнения с внутренних поверхностей. Это упрощает регулярный уход за машиной.\r\n\r\nУдобное управление\r\n\r\nЭлектронное управление и LED-дисплей позволяют контролировать выбранную программу и основные параметры стирки. Доступна отсрочка запуска, а блокировка панели помогает предотвратить случайное изменение настроек.\r\n\r\nЭкономичная эксплуатация\r\n\r\nMidea MFN60-S1003 Slim имеет класс энергоэффективности A+++ в опубликованной спецификации Midea. Максимальная температура стирки достигает 90 °C.",
+    "specifications": {
+      "Модель": "MFN60-S1003 Slim (Nebula series)",
+      "Тип": "Стиральная машина с фронтальной загрузкой",
+      "Цвет": "Белый",
+      "Производство": "Китай",
+      "Максимальная загрузка": "6 кг",
+      "Скорость отжима": "до 1000 об/мин",
+      "Класс энергопотребления": "A+++",
+      "Тип мотора": "Стандартный",
+      "Количество программ": "15",
+      "Обработка паром": "Нет",
+      "Быстрая стирка": "15 и 45 минут",
+      "Размеры (Ш×Г×В)": "595 × 400 × 850 мм",
+      "Автовзвешивание": "Да",
+      "Очистка барабана": "Да",
+      "Автобалансировка": "Да",
+      "Вес": "50 кг",
+      "Максимальная температура": "90 °C"
+    },
+    "stock": 10,
+    "in_stock": true,
+    "is_active": true,
+    "is_featured": false,
+    "is_new": false,
+    "rating": "0.00",
+    "created_at": "2026-09-24T18:05:21.099402+06:00",
+    "images": [
+      {
+        "id": 2092,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/1mfn60-s1003-700x950.png",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 2093,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/2mfn60-s1003_3-700x394.png",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 2094,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/3mfn60-s1003_2-700x869.png",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 2095,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/mfn60-s1003-slim-8.webp",
+        "is_main": false,
+        "order": 0
+      }
+    ],
+    "source": "https://technosila.kg/products/stiralnaya-mashina-midea-mfn60-s1003-slim",
+    "localCategory": "stiralnye-mashiny"
+  },
+  {
+    "id": 519,
+    "name": "Стиральная машина Hansa WHE6100WL  6кг",
+    "slug": "stiralnaya-mashina-hansa-whe6100wl",
+    "category": {
+      "id": 2,
+      "name": "Стиральные машины",
+      "slug": "stiralnye-mashiny",
+      "image": null,
+      "order": 2,
+      "is_active": true
+    },
+    "brand": {
+      "id": 14,
+      "name": "Hansa",
+      "slug": "hansa",
+      "logo": null,
+      "country": "Польша",
+      "is_active": true
+    },
+    "price": "23000.00",
+    "old_price": "28700.00",
+    "discount_percent": 20,
+    "monthly_payment": 1917,
+    "description": "Стиральная машина Hansa WHE6100WL — сверхузкая фронтальная модель глубиной всего 40 см с загрузкой до 6 кг. Она идеально подходит для небольших ванных комнат и ниш, где важен каждый сантиметр. Белый корпус с белой дверцей выглядит аккуратно и легко впишется в любой интерьер. Максимальная скорость отжима — 1000 об/мин.\r\n\r\nМашина предлагает широкий выбор программ: хлопок, синтетика, шерсть, шёлковые и деликатные ткани, ручная стирка, джинсы, тёмные ткани, спортивная и детская одежда, а также программа «Анти-аллергия» и быстрая стирка. Отдельно доступны полоскание, дополнительное полоскание и отжим.\r\n\r\nОтсрочка запуска позволяет начать стирку в удобное время, например ночью. Контроль пенообразования, защита от протечек и блокировка от детей обеспечивают безопасную работу, а дисплей помогает следить за ходом стирки.\r\n\r\nКласс энергопотребления — A++, энергопотребление — 0,648 кВт·ч, расход воды — 52,5 л за цикл. Уровень шума при стирке — всего 54 дБ. Габариты — 59,5×85×40 см.",
+    "specifications": {
+      "Модель": "WHE6100WL",
+      "Тип": "Фронтальная, отдельностоящая, сверхузкая",
+      "Цвет": "Белый",
+      "Максимальная загрузка": "6 кг",
+      "Скорость отжима": "1000 об/мин",
+      "Класс энергопотребления": "A++",
+      "Класс стирки / отжима": "A / C",
+      "Энергопотребление за цикл": "0,648 кВт·ч",
+      "Расход воды за цикл": "52,5 л",
+      "Двигатель": "Стандартный",
+      "Программы": "Хлопок, Синтетика, Шерсть, Шёлковые ткани, Деликатная, Ручная стирка, Джинсы, Тёмные ткани, Спортивная одежда, Детская одежда, Анти-аллергия, Быстрая",
+      "Дополнительные режимы": "Полоскание, Дополнительное полоскание, Отжим",
+      "Отсрочка запуска": "Да",
+      "Защита от протечек": "Да",
+      "Контроль пенообразования": "Да",
+      "Блокировка от детей": "Да",
+      "Дисплей": "Да",
+      "Уровень шума (стирка / отжим)": "54 / 80 дБ",
+      "Производство": "Китай",
+      "Вес": "52 кг",
+      "Размеры (ШхВхГ)": "59,5 x 85 x 40 см"
+    },
+    "stock": 10,
+    "in_stock": true,
+    "is_active": true,
+    "is_featured": false,
+    "is_new": false,
+    "rating": "0.00",
+    "created_at": "2026-09-26T00:54:44.093312+06:00",
+    "images": [
+      {
+        "id": 2395,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/img_0_8_1447_0_6_GpkcWf.webp",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 2396,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/img_0_8_1447_0_6_TxdVNt.webp",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 2397,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/img_0_8_1447_0_6_hZT9MR.webp",
+        "is_main": false,
+        "order": 0
+      }
+    ],
+    "source": "https://technosila.kg/products/stiralnaya-mashina-hansa-whe6100wl",
+    "localCategory": "stiralnye-mashiny"
+  },
+  {
+    "id": 460,
+    "name": "Стиральная машина Gorenje WNHPI84AS/AR — 8 кг",
+    "slug": "stiralnaya-mashina-gorenje-wnhpi84asar-8-kg",
+    "category": {
+      "id": 2,
+      "name": "Стиральные машины",
+      "slug": "stiralnye-mashiny",
+      "image": null,
+      "order": 2,
+      "is_active": true
+    },
+    "brand": {
+      "id": 12,
+      "name": "Gorenje",
+      "slug": "gorenje",
+      "logo": null,
+      "country": "Словения",
+      "is_active": true
+    },
+    "price": "29300.00",
+    "old_price": "36600.00",
+    "discount_percent": 20,
+    "monthly_payment": 2442,
+    "description": "Gorenje WNHPI84AS/AR — отдельностоящая стиральная машина с фронтальной загрузкой до 8 кг, инверторным двигателем Inverter PowerDrive и максимальной скоростью отжима 1400 об/мин. Модель оснащена функцией обработки паром SteamTech, программой самоочистки барабана и быстрой стиркой за 15 минут.\r\n\r\nЗагрузка до 8 кг\r\n\r\nБарабан объемом 54 л рассчитан на загрузку до 8 кг белья. Такой объем подходит для регулярной стирки одежды, постельного белья и домашнего текстиля.\r\n\r\nИнверторный двигатель\r\n\r\nInverter PowerDrive — бесщеточный инверторный двигатель, который обеспечивает плавное вращение барабана и стабильную работу машины. Максимальная скорость отжима достигает 1400 об/мин.\r\n\r\nОбработка паром SteamTech\r\n\r\nФункция SteamTech обеспечивает дополнительную обработку белья паром в конце программы. Пар проникает в волокна ткани, смягчает их и помогает уменьшить количество складок, благодаря чему одежду проще гладить.",
+    "specifications": {
+      "Модель": "WNHPI84AS/AR",
+      "Тип": "Стиральная машина с фронтальной загрузкой",
+      "Цвет": "Графитовый",
+      "Производство": "Китай",
+      "Максимальная загрузка": "8 кг",
+      "Скорость отжима": "1400 об/мин",
+      "Класс энергопотребления": "А",
+      "Тип мотора": "Инверторный Inverter PowerDrive",
+      "Количество программ": "14",
+      "Программы": "Хлопок  Синтетика  Шерсть  Быстрая стирка  Спорт  Микс  Экстрагигиена  Эко 40–60 °C  Черное белье  Быстрая 15'  Интенсивная 59'  Пуховые вещи  Отжим  Полоскание  Самоочистка SterilTub",
+      "Обработка паром": "Да, SteamTech",
+      "Самоочистка барабана": "Да",
+      "Уровень шума при стирке / отжиме": "56 дБ 72 дБ",
+      "Размеры (В×Ш×Г)": "850 × 595 × 540 мм",
+      "Тип барабана": "RainDrop",
+      "Быстрая стирка": "15 минут"
+    },
+    "stock": 10,
+    "in_stock": true,
+    "is_active": true,
+    "is_featured": false,
+    "is_new": false,
+    "rating": "0.00",
+    "created_at": "2026-09-25T12:12:15.414298+06:00",
+    "images": [
+      {
+        "id": 2120,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/1_VZ5eOI7.png",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 2121,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/2_zSJmLMR.png",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 2122,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/3_yFkpIpy.png",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 2123,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/4_e689UZ6.png",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 2124,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/5.png",
+        "is_main": false,
+        "order": 0
+      }
+    ],
+    "source": "https://technosila.kg/products/stiralnaya-mashina-gorenje-wnhpi84asar-8-kg",
+    "localCategory": "stiralnye-mashiny"
+  },
+  {
+    "id": 455,
+    "name": "Стиральная машина Бирюса WM-ME610/08 — 6 кг",
+    "slug": "stiralnaya-mashina-biryusa-wm-me61008-6-kg",
+    "category": {
+      "id": 2,
+      "name": "Стиральные машины",
+      "slug": "stiralnye-mashiny",
+      "image": null,
+      "order": 2,
+      "is_active": true
+    },
+    "brand": {
+      "id": 20,
+      "name": "Бирюса",
+      "slug": "biryusa",
+      "logo": null,
+      "country": "Россия",
+      "is_active": true
+    },
+    "price": "22000.00",
+    "old_price": null,
+    "discount_percent": 0,
+    "monthly_payment": 1833,
+    "description": "Бирюса WM-ME610/08 — узкая стиральная машина с фронтальной загрузкой до 6 кг. Благодаря глубине корпуса всего 40 см модель подходит для установки в небольших ванных комнатах и других помещениях с ограниченным пространством. Машина оснащена 23 программами, отжимом до 1000 об/мин, LED-дисплеем и функцией самоочистки барабана.\r\n\r\nКомпактный корпус\r\n\r\nГлубина стиральной машины составляет всего 40 см, при стандартных ширине 59,5 см и высоте 85 см. Такой формат позволяет разместить прибор даже в небольшой ванной комнате.\r\n\r\nЗагрузка до 6 кг\r\n\r\nБарабан рассчитан на загрузку до 6 кг белья. Этого достаточно для регулярной стирки одежды, постельного белья и домашнего текстиля. Объем барабана составляет 39,5 л.\r\n\r\n23 программы\r\n\r\nБирюса WM-ME610/08 предлагает широкий выбор режимов для разных типов тканей и задач. Среди программ — Хлопок, Синтетика, Смешанные ткани, Деликатная стирка, Быстрая стирка, Полоскание и отжим, Отжим, Слив и Очистка барабана. Также предусмотрены специальные режимы Eco 40–60 и интенсивной стирки хлопка.\r\n\r\nДля повседневных вещей доступны быстрые циклы продолжительностью 15, 30 и 45 минут.\r\n\r\nОтжим до 1000 об/мин\r\n\r\nМаксимальная скорость вращения барабана составляет 1000 об/мин. Скорость можно регулировать в зависимости от выбранной программы и типа ткани.\r\n\r\nУдобное управление\r\n\r\nМодель оснащена электронным управлением и LED-дисплеем, на котором отображается информация о текущей программе и времени до ее окончания. Предусмотрен таймер отсрочки запуска, позволяющий заранее установить время начала стирки.\r\n\r\nАвтовзвешивание и контроль дисбаланса\r\n\r\nСистема автовзвешивания определяет количество загруженного белья и помогает корректировать параметры цикла. Контроль дисбаланса способствует равномерному распределению вещей в барабане во время отжима.",
+    "specifications": {
+      "Тип": "Стиральная машина с фронтальной загрузкой",
+      "Фирма": "Бирюса",
+      "Цвет": "Белый",
+      "Максимальная загрузка": "6 кг",
+      "Программы": "23",
+      "Тип мотора": "Коллекторный",
+      "Быстрая стирка": "15 / 30 / 45 мин",
+      "Самоочистка барабана": "Да",
+      "Класс энергоэффективности": "А+",
+      "Уровень шума при стирке / отжиме": "64 дБ / 79 дБ",
+      "Сборка": "Китай",
+      "Габариты (Ш х В х Г)": "595 × 850 × 400 мм"
+    },
+    "stock": 10,
+    "in_stock": true,
+    "is_active": true,
+    "is_featured": false,
+    "is_new": false,
+    "rating": "0.00",
+    "created_at": "2026-09-24T18:20:19.572809+06:00",
+    "images": [
+      {
+        "id": 2096,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/1-biryusa-wm-me610-08-217.jpeg",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 2097,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/2-261e548-eca1-451a-8a0f-935fab89ba8c.webp",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 2098,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/3-2b2857b5-0238-43cb-bd96-1446441c80ca.webp",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 2099,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/4-1e378d25-dac6-4f7f-a700-5f67b44a311e.webp",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 2100,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/5-f7c37229-c648-4fdb-b9e2-18b75d8cf827.webp",
+        "is_main": false,
+        "order": 0
+      }
+    ],
+    "source": "https://technosila.kg/products/stiralnaya-mashina-biryusa-wm-me61008-6-kg",
+    "localCategory": "stiralnye-mashiny"
+  },
+  {
+    "id": 600,
+    "name": "Стиральная машина LG F2V3FS4W 9кг",
+    "slug": "stiralnaya-mashina-lg-f2v3fs4w",
+    "category": {
+      "id": 2,
+      "name": "Стиральные машины",
+      "slug": "stiralnye-mashiny",
+      "image": null,
+      "order": 2,
+      "is_active": true
+    },
+    "brand": {
+      "id": 2,
+      "name": "LG",
+      "slug": "lg",
+      "logo": null,
+      "country": "Южная Корея",
+      "is_active": true
+    },
+    "price": "39000.00",
+    "old_price": "44200.00",
+    "discount_percent": 12,
+    "monthly_payment": 3250,
+    "description": "Стиральная машина LG F2V3FS4W — узкая белая модель с фронтальной загрузкой до 9 кг белья, инверторным мотором с прямым приводом и отжимом до 1400 об/мин. При глубине всего 47,5 см она вмещает бельё большой семьи: улучшенная система амортизации позволила увеличить барабан без увеличения корпуса.\r\n\r\nТехнология AI DD определяет вес и мягкость ткани и подбирает оптимальные движения барабана, а 6 Motion DD обеспечивает бережную и тщательную стирку. На инверторный мотор Direct Drive производитель даёт 10 лет гарантии.\r\n\r\nФункция Steam удаляет до 99,9% аллергенов, включая пылевых клещей. Программы рассчитаны на хлопок, смешанные и деликатные ткани, шерсть, пуховые вещи, спортивную и детскую одежду; есть режим Эко 40-60, тихая стирка и быстрая стирка за 14 минут.\r\n\r\nДозагрузка белья, предварительная стирка, дополнительное полоскание, выбор температуры до 95 °C, таймер отсрочки до 19 часов, блокировка от детей и дверца из закалённого тонированного стекла делают LG F2V3FS4W удобной для ежедневного использования.",
+    "specifications": {
+      "Модель": "F2V3FS4W",
+      "Тип": "Отдельностоящая, фронтальная загрузка, узкая, без сушки",
+      "Цвет": "Белый, дверца из чёрного тонированного закалённого стекла",
+      "Максимальная загрузка": "9 кг",
+      "Скорость отжима": "до 1400 об/мин (1400/1200/1000/800/400/без отжима)",
+      "Класс энергопотребления": "А",
+      "Тип двигателя": "Инверторный, прямой привод Inverter Direct Drive (гарантия на мотор 10 лет)",
+      "Программы": "Хлопок, Смешанная, Эко 40-60, Гипоаллергенная, Деликатная, Шерсть, Пуховые вещи, Одежда для малышей, Спортивная одежда, Бесшумная, Быстро 14, Полоскание + отжим, Очистка барабана",
+      "Температура стирки": "Холодная / 20 / 30 / 40 / 60 / 95 °C",
+      "AI DD™ — определяет вес и мягкость ткани": "Да",
+      "6 движений заботы (6 Motion DD)": "Да",
+      "Обработка паром Steam™": "Да",
+      "Дозагрузка белья": "Да",
+      "Предварительная стирка": "Да",
+      "Полоскание+": "Да",
+      "Отложенный старт": "3–19 ч",
+      "Блокировка от детей": "Да",
+      "Система обнаружения пены": "Да",
+      "Wi-Fi": "Нет",
+      "Размеры (ШхВхГ)": "60 x 85 x 47,5 см (с дверцей 53,5 см)",
+      "Вес": "56 кг"
+    },
+    "stock": 10,
+    "in_stock": true,
+    "is_active": true,
+    "is_featured": false,
+    "is_new": false,
+    "rating": "0.00",
+    "created_at": "2026-10-02T01:09:05.208592+06:00",
+    "images": [
+      {
+        "id": 2752,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/thum-1600x1062_jyXpamv.avif",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 2753,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/thum-1600x1062_1_AxrQpEH.avif",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 2754,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/thum-1600x1062_4_vZIYBB4.avif",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 2755,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/thum-1600x1062_2_4hbX7MD.avif",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 2756,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/thum-1600x1062_3_VTVz1fw.avif",
+        "is_main": false,
+        "order": 0
+      }
+    ],
+    "source": "https://technosila.kg/products/stiralnaya-mashina-lg-f2v3fs4w",
+    "localCategory": "stiralnye-mashiny"
+  },
+  {
+    "id": 507,
+    "name": "Стиральная машина Samsung WW65AG4S21CELD",
+    "slug": "stiralnaya-mashina-samsung-ww65ag4s21celd",
+    "category": {
+      "id": 2,
+      "name": "Стиральные машины",
+      "slug": "stiralnye-mashiny",
+      "image": null,
+      "order": 2,
+      "is_active": true
+    },
+    "brand": {
+      "id": 1,
+      "name": "Samsung",
+      "slug": "samsung",
+      "logo": null,
+      "country": "Южная Корея",
+      "is_active": true
+    },
+    "price": "31000.00",
+    "old_price": null,
+    "discount_percent": 0,
+    "monthly_payment": 2583,
+    "description": "Стиральная машина Samsung WW65AG4S21CELD — узкая фронтальная модель глубиной всего 45 см с загрузкой до 6,5 кг, которая легко поместится даже в небольшой ванной комнате. Инверторный двигатель Digital Inverter работает тихо и экономично, а максимальная скорость отжима составляет 1200 об/мин. Белый корпус с чёрной дверцей и светодиодный дисплей выглядят аккуратно и современно.\r\n\r\nТехнология Ecobubble превращает моющее средство в активную пену, которая быстрее проникает в ткань и эффективно отстирывает загрязнения даже при низкой температуре, а функция Bubble Soak помогает справиться со стойкими пятнами. Функция пара обеспечивает глубокую очистку и гигиеническую обработку белья.\r\n\r\nСреди программ — хлопок, эко-хлопок, синтетика, смешанная загрузка, шерсть и деликатные ткани, постельные принадлежности, интенсивная стирка, Super Eco Wash и быстрая стирка за 15 минут. Выдвижной лоток StayClean легко очищается, система Smart Check помогает диагностировать неисправности через смартфон, а Volt Control защищает технику от перепадов напряжения.\r\n\r\nКласс энергопотребления — A+++, расход воды за цикл — 39 л. Машина оснащена блокировкой от детей и отсрочкой окончания стирки. Габариты — 60×85×45 см.",
+    "specifications": {
+      "Модель": "WW65AG4S21CELD",
+      "Тип": "Фронтальная, отдельностоящая, узкая",
+      "Цвет": "Белый, дверца чёрная",
+      "Максимальная загрузка": "6,5 кг",
+      "Скорость отжима": "1200 об/мин",
+      "Класс энергопотребления": "A+++",
+      "Энергопотребление за цикл": "0,84 кВт·ч",
+      "Расход воды за цикл": "39 л",
+      "Двигатель": "Инверторный Digital Inverter",
+      "Ecobubble — стирка активной пеной": "Да",
+      "Bubble Soak — замачивание в пене": "Да",
+      "Функция пара": "Да",
+      "Программы": "Хлопок, Эко-хлопок, Синтетика, Смешанная загрузка, Шерсть/деликатные, Постельные принадлежности, Интенсивная, Super Eco Wash, Быстрая 15 мин, Гигиена паром, Полоскание + отжим, Слив/отжим, Очистка барабана",
+      "Дополнительные функции": "Предварительная стирка, Дополнительное полоскание, Отсрочка окончания",
+      "StayClean — самоочищающийся лоток для моющих средств": "Да",
+      "Smart Check — диагностика через смартфон": "Да",
+      "Volt Control — защита от перепадов напряжения": "Да",
+      "Блокировка от детей": "Да",
+      "Дисплей": "LED",
+      "Уровень шума (стирка / отжим)": "56 / 75 дБ",
+      "Вес": "51 кг",
+      "Размеры (ШхВхГ)": "60 x 85 x 45 см"
+    },
+    "stock": 10,
+    "in_stock": true,
+    "is_active": true,
+    "is_featured": false,
+    "is_new": false,
+    "rating": "0.00",
+    "created_at": "2026-09-26T00:35:00.896868+06:00",
+    "images": [
+      {
+        "id": 2344,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/10418.png_w630_h480_resize.png",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 2345,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/10419.png_w630_h480_resize.png",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 2346,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/10420.png_w630_h480_resize.png",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 2347,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/ru-ww4100a-552521-ww65ag4s21celd-547305418.avif",
+        "is_main": false,
+        "order": 0
+      },
+      {
+        "id": 2348,
+        "image": "https://django-backend-production-0fe5.up.railway.app/media/products/ru-ww4100a-552521-ww65ag4s21celd-547305420.avif",
+        "is_main": false,
+        "order": 0
+      }
+    ],
+    "source": "https://technosila.kg/products/stiralnaya-mashina-samsung-ww65ag4s21celd",
+    "localCategory": "stiralnye-mashiny"
+  }
+]

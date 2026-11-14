@@ -1,0 +1,10 @@
+.git
+.gradle
+.idea
+.codex
+.agents
+.aws
+build
+frontend
+.env*
+*.log

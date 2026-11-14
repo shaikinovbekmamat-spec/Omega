@@ -1,0 +1,10 @@
+# Generated media and SQL remain available locally; the manifest records sources.
+images/
+seed.sql
+before-import.sql
+contact-sheet.png
+source.js
+source.html
+*-list.json
+*-sample.json
+*.html
