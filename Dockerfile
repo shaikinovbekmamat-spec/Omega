@@ -13,5 +13,10 @@ RUN apt-get update && apt-get install -y --no-install-recommends curl \
 WORKDIR /app
 COPY --from=build --chown=omega:omega /app/build/libs/*.jar omega.jar
 USER omega
+
+# Vercel/Railway могут переопределить PORT; локальный Docker Compose сохраняет порт 8081
+ENV PORT=8081
 EXPOSE 8081
-ENTRYPOINT ["java", "-Xmx512m", "-Xms256m", "-XX:+UseG1GC", "-jar", "/app/omega.jar"]
+
+# Ключевое изменение: передаем порт из ENV в аргументы Spring Boot
+ENTRYPOINT ["sh", "-c", "java -Xmx512m -Xms256m -XX:+UseG1GC -jar /app/omega.jar --server.port=${PORT}"]

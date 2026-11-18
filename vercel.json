@@ -16,7 +16,6 @@
     "backend": {
       "root": ".",
       "runtime": "container",
-      "framework": null,
       "entrypoint": "Dockerfile"
     }
   },
