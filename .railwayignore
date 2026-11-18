@@ -1,0 +1,8 @@
+frontend/
+data/
+*.md
+.git/
+.gitignore
+.env.example
+compose.yaml
+gradlew.bat

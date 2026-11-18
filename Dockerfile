@@ -11,7 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends curl \
     && rm -rf /var/lib/apt/lists/* \
     && useradd --system --uid 10001 --create-home omega
 WORKDIR /app
-COPY --from=build --chown=omega:omega /app/build/libs/*.jar app.jar
+COPY --from=build --chown=omega:omega /app/build/libs/*.jar omega.jar
 USER omega
 EXPOSE 8081
-ENTRYPOINT ["java", "-jar", "/app/app.jar"]
+ENTRYPOINT ["java", "-Xmx512m", "-Xms256m", "-XX:+UseG1GC", "-jar", "/app/omega.jar"]

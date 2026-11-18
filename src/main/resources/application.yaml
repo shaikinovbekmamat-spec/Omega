@@ -68,7 +68,7 @@ spring:
             required: true
 
 server:
-  port: 8081
+  port: 8080
   shutdown: graceful
   compression:
     enabled: true
