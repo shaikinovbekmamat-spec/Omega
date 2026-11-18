@@ -19,4 +19,4 @@ ENV PORT=8081
 EXPOSE 8081
 
 # Ключевое изменение: передаем порт из ENV в аргументы Spring Boot
-ENTRYPOINT ["sh", "-c", "java -Xmx512m -Xms256m -XX:+UseG1GC -jar /app/omega.jar --server.port=${PORT}"]
+ENTRYPOINT ["sh", "-c", "if [ -n \"$DATABASE_URL\" ]; then case \"$DATABASE_URL\" in jdbc:*) export SPRING_DATASOURCE_URL=\"$DATABASE_URL\" ;; postgresql://*) export SPRING_DATASOURCE_URL=\"jdbc:$DATABASE_URL\" ;; postgres://*) export SPRING_DATASOURCE_URL=\"jdbc:postgresql://${DATABASE_URL#postgres://}\" ;; esac; fi; exec java -Xmx512m -Xms256m -XX:+UseG1GC -jar /app/omega.jar --server.port=${PORT}"]

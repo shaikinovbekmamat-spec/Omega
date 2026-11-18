@@ -6,7 +6,7 @@ spring:
     name: Omega
 
   datasource:
-    url: jdbc:${DATABASE_URL:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/${DB_NAME:omega_db}}
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/${DB_NAME:omega_db}}
     username: ${DB_USERNAME:postgres}
     password: ${DB_PASSWORD:5555}
     hikari:
