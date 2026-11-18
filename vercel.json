@@ -1,7 +1,9 @@
 {
+  "name": "omega-store",
   "services": {
     "frontend": {
       "root": "frontend",
+      "framework": "nextjs",
       "bindings": [
         {
           "type": "service",
@@ -14,6 +16,7 @@
     "backend": {
       "root": ".",
       "runtime": "container",
+      "framework": null,
       "entrypoint": "Dockerfile"
     }
   },
