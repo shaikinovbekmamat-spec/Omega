@@ -13,6 +13,8 @@ import java.util.*;
 import java.math.BigDecimal;
 import java.time.OffsetDateTime;
 import java.io.*;
+import java.nio.file.*;
+import java.util.zip.*;
 import javax.imageio.ImageIO;
 import tools.jackson.databind.ObjectMapper;
 
@@ -68,7 +70,7 @@ public class AdminController {
     @GetMapping("/lookup/{resource}") public List<Map<String,Object>> lookup(@PathVariable String resource,@RequestParam(defaultValue="")String q,HttpServletRequest h) {
         actor(h,false);
         if(!List.of("products","brands","categories","attributes").contains(resource))throw new IllegalArgumentException("Неизвестный справочник");
-        return db.queryForList("SELECT id,name FROM "+resource+" WHERE lower(name) LIKE ? OR CAST(id AS text)=? ORDER BY name,id LIMIT 100", "%"+q.toLowerCase(Locale.ROOT)+"%",q);
+        return db.queryForList("SELECT id,name"+(resource.equals("attributes")?",attribute_key":"")+" FROM "+resource+" WHERE lower(name) LIKE ? OR CAST(id AS text)=? ORDER BY name,id LIMIT 100", "%"+q.toLowerCase(Locale.ROOT)+"%",q);
     }
     @GetMapping("/{resource}") public Map<String,Object> list(@PathVariable String resource,@RequestParam(defaultValue="")String q,
         @RequestParam(defaultValue="0")int page,@RequestParam(defaultValue="")String status,@RequestParam(defaultValue="")String from,@RequestParam(defaultValue="")String to,HttpServletRequest h) {
@@ -183,6 +185,11 @@ public class AdminController {
         String key=Objects.toString(body.get("field"));if(!List.of("published","stock_status").contains(key))throw new IllegalArgumentException("Недопустимое поле");
         return tx.execute(t->{for(var id:ids){long n=Long.parseLong(id.toString());var data=row(AdminSchema.get("products"),n);data.put(key,body.get("value"));save("products",n,data,user,false);}return Map.of("updated",ids.size());});
     }
+    @PostMapping("/{resource}/bulk-delete") public Map<String,Object> bulkDelete(@PathVariable String resource,@RequestBody Map<String,Object> body,HttpServletRequest h) {
+        var schema=AdminSchema.get(resource);long user=actor(h,!schema.manager());if(resource.equals("settings")||resource.equals("audit_log")||!schema.create())throw new ResponseStatusException(HttpStatus.FORBIDDEN,"Массовое удаление для этого раздела недоступно");
+        if(!(body.get("ids") instanceof List<?> ids)||ids.isEmpty()||ids.size()>100)throw new IllegalArgumentException("Выберите от 1 до 100 записей");
+        return tx.execute(t->{int deleted=0;for(Object raw:ids){long id;try{id=Long.parseLong(raw.toString());}catch(Exception ex){throw new IllegalArgumentException("Некорректный ID записи");}var before=row(schema,id);db.update("DELETE FROM "+resource+" WHERE id=?",id);audit(user,resource,id,before,Map.of("deleted",true));deleted++;}return Map.of("deleted",deleted);});
+    }
     @DeleteMapping("/{resource}/{id}") public Map<String,Object> remove(@PathVariable String resource,@PathVariable long id,@RequestParam long version,HttpServletRequest h) {
         var r=AdminSchema.get(resource);long user=actor(h,!r.manager());
         if(!r.create())throw new IllegalArgumentException("Удаление этого раздела запрещено");
@@ -192,17 +199,34 @@ public class AdminController {
         }catch(DataIntegrityViolationException ex){throw new ResponseStatusException(HttpStatus.CONFLICT,"Нельзя удалить: запись используется товарами, заказами или другими данными. Сначала удалите или измените связанные записи.");}
     }
     public record ImportBody(boolean preview,List<Map<String,Object>> rows) {}
-    @PostMapping("/products/import") public List<Map<String,Object>> importProducts(@RequestBody ImportBody body,HttpServletRequest h) {
+    @PostMapping(value="/products/import-with-photos",consumes=MediaType.MULTIPART_FORM_DATA_VALUE)
+    public List<Map<String,Object>> importProductsWithPhotos(@RequestPart("meta") ImportBody body,@RequestPart(value="photos",required=false) MultipartFile photos,HttpServletRequest h) throws IOException {
+        Map<String,Path> files=new HashMap<>();List<Path> temp=new ArrayList<>();
+        try {if(photos!=null&&!photos.isEmpty()) {if(photos.getSize()>100L*1024*1024)throw new IllegalArgumentException("ZIP должен быть не больше 100 МБ");long total=0;int count=0;try(var zip=new ZipInputStream(photos.getInputStream())){ZipEntry e;byte[] buffer=new byte[8192];while((e=zip.getNextEntry())!=null){if(++count>2000)throw new IllegalArgumentException("В ZIP не более 2000 записей");String name=e.getName();if(e.isDirectory()||name.contains("..")||name.contains("/")||name.contains("\\"))continue;Path path=Files.createTempFile("omega-import-",".img");temp.add(path);try(var out=Files.newOutputStream(path)){int n;while((n=zip.read(buffer))!=-1){total+=n;if(total>500L*1024*1024)throw new IllegalArgumentException("Распакованный ZIP превышает 500 МБ");out.write(buffer,0,n);}}if(files.putIfAbsent(name,path)!=null)throw new IllegalArgumentException("Повтор имени файла в ZIP: "+name);zip.closeEntry();}}}return importProducts(body,h,files);}finally{for(Path path:temp)Files.deleteIfExists(path);}
+    }
+    @PostMapping("/attributes/import") public List<Map<String,Object>> importAttributes(@RequestBody ImportBody body,HttpServletRequest h) {
+        long user=actor(h,!AdminSchema.get("attributes").manager());if(body.rows()==null||body.rows().size()>500)throw new IllegalArgumentException("Не более 500 строк за импорт");
+        var results=new ArrayList<Map<String,Object>>();int line=1;
+        for(var input:body.rows()){int n=++line;try{tx.execute(t->{String key=Objects.toString(input.get("attribute_key"),"").trim();if(key.isEmpty())throw new IllegalArgumentException("Заполните ключ характеристики");var found=db.queryForList("SELECT id FROM attributes WHERE attribute_key=?",Long.class,key);Long id=found.isEmpty()?null:found.getFirst();var values=id==null?new LinkedHashMap<String,Object>():row(AdminSchema.get("attributes"),id);values.putAll(input);save("attributes",id,values,user,false);if(body.preview())t.setRollbackOnly();return null;});results.add(Map.of("line",n,"ok",true,"message",body.preview()?"Проверено":"Сохранено"));}catch(Exception e){results.add(Map.of("line",n,"ok",false,"message",e instanceof DataIntegrityViolationException?"Характеристика с таким ключом уже существует":Objects.toString(e.getMessage(),"Ошибка строки")));}}
+        return results;
+    }
+    @PostMapping("/products/import") public List<Map<String,Object>> importProducts(@RequestBody ImportBody body,HttpServletRequest h) { return importProducts(body,h,Map.of()); }
+    private List<Map<String,Object>> importProducts(ImportBody body,HttpServletRequest h,Map<String,Path> photos) {
         long user=actor(h,false);if(body.rows()==null||body.rows().size()>500)throw new IllegalArgumentException("Не более 500 строк за импорт");
         var results=new ArrayList<Map<String,Object>>();int line=1;
         for(var input:body.rows()) {int n=++line;try {
             tx.execute(t->{var found=db.queryForList("SELECT id FROM products WHERE sku=?",Long.class,Objects.toString(input.get("sku"),""));Long id=found.isEmpty()?null:found.getFirst();
                 var merged=id==null?new LinkedHashMap<String,Object>():row(AdminSchema.get("products"),id);
-                merged.putIfAbsent("stock_status","CHECK_AVAILABILITY");merged.putAll(input);save("products",id,merged,user,false);if(body.preview())t.setRollbackOnly();return null;});
+                var values=new LinkedHashMap<String,Object>(input);Object imageCell=values.remove("images");var attrs=new LinkedHashMap<String,Object>();values.keySet().removeIf(k->{if(k.startsWith("attr:")){attrs.put(k.substring(5),values.get(k));return true;}return false;});
+                merged.putIfAbsent("stock_status","CHECK_AVAILABILITY");merged.putAll(values);var saved=save("products",id,merged,user,false);long productId=((Number)saved.get("id")).longValue();
+                if(imageCell!=null&&!imageCell.toString().isBlank()){String[] names=imageCell.toString().split("\\|",-1);if(names.length>10)throw new IllegalArgumentException("Не более 10 фото на товар");db.update("DELETE FROM product_images WHERE product_id=?",productId);int order=0;for(String raw:names){String name=raw.trim();if(name.isEmpty())continue;String url;if(safeUrl(name))url=name;else {if(name.contains("..")||name.contains("/")||name.contains("\\"))throw new IllegalArgumentException("Недопустимое имя файла: "+name);Path file=photos.get(name);if(file==null)throw new IllegalArgumentException("Файл не найден в ZIP: "+name);try{url=importPhoto(file,name,body.preview());}catch(IOException e){throw new IllegalArgumentException("Не удалось прочитать фото: "+name);}}save("product_images",null,new LinkedHashMap<>(Map.of("product_id",productId,"image_url",url,"alt_text",Objects.toString(merged.get("name"),"Товар"),"display_order",order,"is_primary",order==0)),user,false);order++;}}
+                for(var attr:attrs.entrySet()){String value=Objects.toString(attr.getValue(),"").trim();if(value.isEmpty())continue;var ids=db.queryForList("SELECT id FROM attributes WHERE attribute_key=?",Long.class,attr.getKey());if(ids.isEmpty())throw new IllegalArgumentException("Не найдена характеристика: "+attr.getKey());long attrId=ids.getFirst();var current=db.queryForList("SELECT id FROM product_attributes WHERE product_id=? AND attribute_id=? ORDER BY id",Long.class,productId,attrId);if(current.isEmpty())save("product_attributes",null,new LinkedHashMap<>(Map.of("product_id",productId,"attribute_id",attrId,"value",value)),user,false);else {long rowId=current.getFirst();save("product_attributes",rowId,new LinkedHashMap<>(Map.of("id",rowId,"version",db.queryForObject("SELECT version FROM product_attributes WHERE id=?",Long.class,rowId),"product_id",productId,"attribute_id",attrId,"value",value)),user,false);}}
+                if(body.preview())t.setRollbackOnly();return null;});
             results.add(Map.of("line",n,"ok",true,"message",body.preview()?"Проверено":"Сохранено"));
         }catch(Exception e){results.add(Map.of("line",n,"ok",false,"message",e instanceof DataIntegrityViolationException?"Дубликат SKU/URL или неверная ссылка на справочник":Objects.toString(e.getMessage(),"Ошибка строки")));}}
         return results;
     }
+    private String importPhoto(Path file,String name,boolean preview) throws IOException {if(Files.size(file)>5L*1024*1024)throw new IllegalArgumentException("Фото "+name+": больше 5 МБ");try(var stream=ImageIO.createImageInputStream(file.toFile())){var readers=ImageIO.getImageReaders(stream);if(!readers.hasNext())throw new IllegalArgumentException("Фото "+name+": файл не является PNG/JPEG");var reader=readers.next();try{reader.setInput(stream);String format=reader.getFormatName().toLowerCase(Locale.ROOT);if(!List.of("png","jpeg","jpg").contains(format)||(long)reader.getWidth(0)*reader.getHeight(0)>16000000)throw new IllegalArgumentException("Фото "+name+": допустимы PNG/JPEG до 16 МП");var out=new ByteArrayOutputStream();ImageIO.write(reader.read(0),"png",out);UUID id=UUID.randomUUID();if(!preview)db.update("INSERT INTO media_files(id,data) VALUES (?,?)",id,out.toByteArray());return "/api/v1/store/media/"+id;}finally{reader.dispose();}}}
     @PostMapping("/upload") public Map<String,String> upload(@RequestParam MultipartFile file,HttpServletRequest h) throws IOException {
         actor(h,false);if(file.isEmpty()||file.getSize()>5*1024*1024)throw new IllegalArgumentException("Выберите PNG или JPEG до 5 МБ");
         try(var stream=ImageIO.createImageInputStream(file.getInputStream())) {

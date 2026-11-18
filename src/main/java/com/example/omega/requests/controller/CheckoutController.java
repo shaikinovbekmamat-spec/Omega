@@ -41,6 +41,24 @@ public class CheckoutController {
     public record Checkout(@NotBlank @Size(max=100) String key, @NotEmpty @Size(max=100) List<@Valid Line> items) {}
     public record PublicLine(String name, String sku, int quantity, BigDecimal price, BigDecimal subtotal) {}
     public record PublicRequest(String number, BigDecimal total, List<PublicLine> items) {}
+    public record Purchase(String number, Instant createdAt, BigDecimal total, List<PublicLine> items) {}
+    public record PurchasePage(List<Purchase> content, long totalElements, int totalPages, int number) {}
+
+    @GetMapping("/history")
+    @Transactional(readOnly = true)
+    public PurchasePage history(@RequestParam(defaultValue = "0") int page, HttpServletRequest http) {
+        Long userId = customer.userId(http);
+        if (userId == null) throw new ResponseStatusException(HttpStatus.UNAUTHORIZED);
+        if (page < 0) throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Некорректный номер страницы");
+        var result = requests.findByUserAndStatusOrderByCreatedAtDesc(users.getReferenceById(userId),
+                Request.RequestStatus.COMPLETED, org.springframework.data.domain.PageRequest.of(page, 10,
+                        org.springframework.data.domain.Sort.by("id").descending()));
+        return new PurchasePage(result.getContent().stream().map(order -> new Purchase(
+                order.getRequestNumber(), order.getCreatedAt(), order.getTotal(),
+                order.getItems().stream().map(i -> new PublicLine(i.getProductName(), i.getProductSku(),
+                        i.getQuantity(), i.getPriceAtTime(), i.getSubtotal())).toList())).toList(),
+                result.getTotalElements(), result.getTotalPages(), result.getNumber());
+    }
 
     @PostMapping public Map<String, String> checkout(@Valid @RequestBody Checkout body, HttpServletRequest http) throws Exception {
         String number = storeSettings.whatsapp();

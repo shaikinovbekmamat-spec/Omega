@@ -36,6 +36,45 @@ class StorefrontFlowTests {
         mvc.perform(post("/api/v1/cart/items").contentType("application/json").content("{\"productId\":1,\"quantity\":1}"))
                 .andExpect(status().isForbidden());
         mvc.perform(get("/api/v1/wishlist")).andExpect(status().isUnauthorized());
+        mvc.perform(get("/api/v1/requests/history")).andExpect(status().isUnauthorized());
+    }
+
+    @Test void purchaseHistoryOnlyIncludesOwnCompletedPurchases() throws Exception {
+        var mvc = MockMvcBuilders.webAppContextSetup(context).apply(springSecurity()).build();
+        var owner = com.example.omega.identity.domain.User.builder()
+                .email(UUID.randomUUID()+"@example.test").password("test-hash").build();
+        var other = com.example.omega.identity.domain.User.builder()
+                .email(UUID.randomUUID()+"@example.test").password("test-hash").build();
+        em.persist(owner); em.persist(other);
+        Product product = product();
+        String completedNumber = null;
+        for (var state : com.example.omega.requests.domain.Request.RequestStatus.values()) {
+            var order = com.example.omega.requests.domain.Request.builder().user(owner).status(state)
+                    .requestNumber(UUID.randomUUID().toString()).subtotal(BigDecimal.TEN).total(BigDecimal.TEN)
+                    .token(UUID.randomUUID().toString()).idempotencyKey(UUID.randomUUID().toString())
+                    .tokenExpiresAt(java.time.Instant.now().minusSeconds(86400)).build();
+            order.addItem(com.example.omega.requests.domain.RequestItem.builder().product(product)
+                    .productName("Название на момент покупки").productSku("SNAPSHOT-SKU")
+                    .quantity(1).priceAtTime(BigDecimal.TEN).subtotal(BigDecimal.TEN).build());
+            em.persist(order);
+            if (state == com.example.omega.requests.domain.Request.RequestStatus.COMPLETED) completedNumber=order.getRequestNumber();
+        }
+        em.persist(com.example.omega.requests.domain.Request.builder().user(other)
+                .status(com.example.omega.requests.domain.Request.RequestStatus.COMPLETED)
+                .requestNumber(UUID.randomUUID().toString()).subtotal(BigDecimal.ONE).total(BigDecimal.ONE)
+                .token(UUID.randomUUID().toString()).idempotencyKey(UUID.randomUUID().toString()).build());
+        em.flush(); em.clear();
+        mvc.perform(get("/api/v1/requests/history").with(org.springframework.security.test.web.servlet.request.SecurityMockMvcRequestPostProcessors.user(owner.getEmail())))
+                .andExpect(status().isOk()).andExpect(jsonPath("$.totalElements").value(1))
+                .andExpect(jsonPath("$.content.length()").value(1))
+                .andExpect(jsonPath("$.content[0].number").value(completedNumber))
+                .andExpect(jsonPath("$.content[0].items[0].name").value("Название на момент покупки"))
+                .andExpect(jsonPath("$.content[0].items[0].price").value(10))
+                .andExpect(jsonPath("$.content[0].token").doesNotExist());
+        mvc.perform(get("/api/v1/requests/history").param("page","1").with(org.springframework.security.test.web.servlet.request.SecurityMockMvcRequestPostProcessors.user(owner.getEmail())))
+                .andExpect(status().isOk()).andExpect(jsonPath("$.content.length()").value(0));
+        mvc.perform(get("/api/v1/requests/history").param("page","-1").with(org.springframework.security.test.web.servlet.request.SecurityMockMvcRequestPostProcessors.user(owner.getEmail())))
+                .andExpect(status().isBadRequest());
     }
 
     @Test void customerCanRegisterAndAuthenticateWithRealSecurity() throws Exception {
