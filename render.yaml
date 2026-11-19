@@ -3,13 +3,11 @@ databases:
     databaseName: omega
     user: omega
     plan: free
-    region: singapore
 
 services:
   - type: web
     name: omega-backend
     plan: free
-    region: singapore
     runtime: docker
     dockerfilePath: ./Dockerfile
     dockerContext: .
