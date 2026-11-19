@@ -1,16 +1,42 @@
+databases:
+  - name: omega-db
+    databaseName: omega
+    user: omega
+    plan: free
+    region: singapore
+
 services:
   - type: web
     name: omega-backend
     plan: free
+    region: singapore
     runtime: docker
     dockerfilePath: ./Dockerfile
     dockerContext: .
     healthCheckPath: /actuator/health
     envVars:
-      - key: DATABASE_URL
-        sync: false
       - key: JWT_SECRET
         generateValue: true
+      - key: DB_HOST
+        fromDatabase:
+          name: omega-db
+          property: host
+      - key: DB_PORT
+        fromDatabase:
+          name: omega-db
+          property: port
+      - key: DB_NAME
+        fromDatabase:
+          name: omega-db
+          property: database
+      - key: DB_USERNAME
+        fromDatabase:
+          name: omega-db
+          property: user
+      - key: DB_PASSWORD
+        fromDatabase:
+          name: omega-db
+          property: password
       - key: CORS_ORIGINS
         value: https://omega-store-seven.vercel.app
       - key: STORE_URL
@@ -20,9 +46,9 @@ services:
       - key: DOCKER_COMPOSE_ENABLED
         value: "false"
       - key: SPRING_FLYWAY_ENABLED
-        value: "false"
+        value: "true"
       - key: SPRING_JPA_HIBERNATE_DDL_AUTO
-        value: none
+        value: validate
       - key: SPRING_JPA_DATABASE_PLATFORM
         value: org.hibernate.dialect.PostgreSQLDialect
       - key: SPRING_MAIN_LAZY_INITIALIZATION
