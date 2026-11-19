@@ -1,6 +1,7 @@
 services:
   - type: web
     name: omega-backend
+    plan: free
     runtime: docker
     dockerfilePath: ./Dockerfile
     dockerContext: .
