@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: omega-backend
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /actuator/health
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CORS_ORIGINS
+        value: https://omega-store-seven.vercel.app
+      - key: STORE_URL
+        value: https://omega-store-seven.vercel.app
+      - key: STORE_NAME
+        value: Omega
+      - key: DOCKER_COMPOSE_ENABLED
+        value: "false"
+      - key: SPRING_FLYWAY_ENABLED
+        value: "false"
+      - key: SPRING_JPA_HIBERNATE_DDL_AUTO
+        value: none
+      - key: SPRING_MAIN_LAZY_INITIALIZATION
+        value: "true"
