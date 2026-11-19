@@ -44,9 +44,9 @@ services:
       - key: DOCKER_COMPOSE_ENABLED
         value: "false"
       - key: SPRING_FLYWAY_ENABLED
-        value: "true"
+        value: "false"
       - key: SPRING_JPA_HIBERNATE_DDL_AUTO
-        value: validate
+        value: update
       - key: SPRING_JPA_DATABASE_PLATFORM
         value: org.hibernate.dialect.PostgreSQLDialect
       - key: SPRING_MAIN_LAZY_INITIALIZATION
