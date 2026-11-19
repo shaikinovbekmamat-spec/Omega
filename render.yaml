@@ -23,5 +23,7 @@ services:
         value: "false"
       - key: SPRING_JPA_HIBERNATE_DDL_AUTO
         value: none
+      - key: SPRING_JPA_DATABASE_PLATFORM
+        value: org.hibernate.dialect.PostgreSQLDialect
       - key: SPRING_MAIN_LAZY_INITIALIZATION
         value: "true"
