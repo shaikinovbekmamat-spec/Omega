@@ -15,8 +15,9 @@ export function AccountPage(){
  const store=useStore();const [mode,setMode]=useState<'login'|'register'>('login');const [error,setError]=useState('');const [visible,setVisible]=useState(false);
  const [pending,setPending]=useState<Fields|null>(null);const [code,setCode]=useState('');const [busy,setBusy]=useState(false);const [cooldown,setCooldown]=useState(0);
  useEffect(()=>{if(cooldown<=0)return;const timer=setTimeout(()=>setCooldown(cooldown-1),1000);return()=>clearTimeout(timer);},[cooldown]);
- const form=useForm<Fields>({resolver:zodResolver(mode==='login'?loginSchema:schema)});
- useEffect(()=>{form.reset();setError('');},[mode]);
+ const loginForm=useForm<Fields>({resolver:zodResolver(loginSchema)});
+ const registerForm=useForm<Fields>({resolver:zodResolver(schema)});
+ const form=mode==='login'?loginForm:registerForm;
  async function submit(values:Fields){setError('');try{if(mode==='register'){if(!values.fullName?.trim()){form.setError('fullName',{message:'Укажите ваше имя'});return;}await api('/auth/register',{method:'POST',body:JSON.stringify(values)});setPending(values);setCode('');setCooldown(60);return;}
  await api('/auth/login',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams({username:values.email.trim().toLowerCase(),password:values.password}).toString()});await store.refresh().catch(()=>undefined);
  }catch(e){setError((e as Error).message);}}
