@@ -27,7 +27,7 @@ function StoreProvider({children}:{children:ReactNode}) {
   }catch{if(active)setToast('Не удалось объединить избранное. Сохранённые товары остались в этом браузере.');}})();
   return()=>{active=false;};
  },[account.data?.authenticated,localFavorites,client]);
- async function mutate(path:string,method:string,body?:unknown){setBusy(true);try{await api(path,{method,body:body?JSON.stringify(body):undefined});await client.invalidateQueries({queryKey:['cart']});}catch(e){setToast((e as Error).message);throw e;}finally{setBusy(false);}}
+ async function mutate(path:string,method:string,body?:unknown){setBusy(true);try{const updated=await api<CartItem[]>(path,{method,body:body?JSON.stringify(body):undefined});client.setQueryData(['cart'],updated);}catch(e){setToast((e as Error).message);throw e;}finally{setBusy(false);}}
  async function toggleFavorite(p:Product){
   try{if(account.data?.authenticated){await api('/wishlist/'+p.id,{method:saved.data?.some(x=>x.id===p.id)?'DELETE':'POST'});await client.invalidateQueries({queryKey:['favorites']});}
   else {if(localFavorites.length>=100&&!localFavorites.some(x=>x.id===p.id)){setToast('В избранном можно сохранить до 100 товаров.');return;}const next=localFavorites.some(x=>x.id===p.id)?localFavorites.filter(x=>x.id!==p.id):[...localFavorites,p];setLocalFavorites(next);localStorage.setItem('omega-favorites',JSON.stringify(next));}}
