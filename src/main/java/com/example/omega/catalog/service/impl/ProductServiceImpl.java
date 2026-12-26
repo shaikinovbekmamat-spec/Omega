@@ -8,6 +8,7 @@ import com.example.omega.catalog.repository.CategoryRepository;
 import com.example.omega.catalog.repository.ProductRepository;
 import com.example.omega.catalog.service.ProductService;
 import com.example.omega.common.exception.ResourceNotFoundException;
+import com.example.omega.catalog.service.StoreCity;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.data.domain.Page;
@@ -29,6 +30,7 @@ import java.util.Optional;
 @Transactional(readOnly = true)
 public class ProductServiceImpl implements ProductService {
 
+    private final StoreCity storeCity;
     private final ProductRepository productRepository;
     private final CategoryRepository categoryRepository;
     private final BrandRepository brandRepository;
@@ -36,20 +38,20 @@ public class ProductServiceImpl implements ProductService {
     @Override
     public Optional<Product> findById(Long id) {
         log.debug("Finding product by id: {}", id);
-        return productRepository.findById(id)
+        return productRepository.findByIdAndCity(id, storeCity.current())
                 .filter(Product::getPublished);
     }
 
     @Override
     public Optional<Product> findBySlugWithDetails(String slug) {
         log.debug("Finding product by slug with details: {}", slug);
-        return productRepository.findBySlugWithDetails(slug);
+        return productRepository.findBySlugWithDetails(slug, storeCity.current());
     }
 
     @Override
     public Optional<Product> findBySku(String sku) {
         log.debug("Finding product by SKU: {}", sku);
-        return productRepository.findBySku(sku);
+        return productRepository.findBySku(sku).filter(p -> p.getCity() == storeCity.current());
     }
 
     @Override
@@ -62,7 +64,7 @@ public class ProductServiceImpl implements ProductService {
             return Page.empty(pageable);
         }
 
-        return productRepository.searchProducts(sanitized, pageable);
+        return productRepository.searchProducts(sanitized, storeCity.current(), pageable);
     }
 
     @Override
@@ -72,7 +74,7 @@ public class ProductServiceImpl implements ProductService {
         Category category = categoryRepository.findById(categoryId)
                 .orElseThrow(() -> new ResourceNotFoundException("Category not found with id: " + categoryId));
 
-        return productRepository.findByCategoryAndPublishedTrue(category, pageable);
+        return productRepository.findByCategoryAndCityAndPublishedTrue(category, storeCity.current(), pageable);
     }
 
     @Override
@@ -82,25 +84,25 @@ public class ProductServiceImpl implements ProductService {
         Brand brand = brandRepository.findById(brandId)
                 .orElseThrow(() -> new ResourceNotFoundException("Brand not found with id: " + brandId));
 
-        return productRepository.findByBrandAndPublishedTrue(brand, pageable);
+        return productRepository.findByBrandAndCityAndPublishedTrue(brand, storeCity.current(), pageable);
     }
 
     @Override
     public Page<Product> findNewProducts(Pageable pageable) {
         log.debug("Finding new products, page: {}", pageable.getPageNumber());
-        return productRepository.findByIsNewTrueAndPublishedTrueOrderByCreatedAtDesc(pageable);
+        return productRepository.findByCityAndIsNewTrueAndPublishedTrueOrderByCreatedAtDesc(storeCity.current(), pageable);
     }
 
     @Override
     public Page<Product> findHitProducts(Pageable pageable) {
         log.debug("Finding hit products, page: {}", pageable.getPageNumber());
-        return productRepository.findByIsHitTrueAndPublishedTrueOrderByDisplayPriorityDesc(pageable);
+        return productRepository.findByCityAndIsHitTrueAndPublishedTrueOrderByDisplayPriorityDesc(storeCity.current(), pageable);
     }
 
     @Override
     public Page<Product> findAllPublished(Pageable pageable) {
         log.debug("Finding all published products, page: {}", pageable.getPageNumber());
-        return productRepository.findByPublishedTrue(pageable);
+        return productRepository.findByCityAndPublishedTrue(storeCity.current(), pageable);
     }
 
     @Override
@@ -148,6 +150,7 @@ public class ProductServiceImpl implements ProductService {
         }
 
         // Update fields (optimistic locking handles concurrent updates)
+        existing.setCity(product.getCity());
         existing.setName(product.getName());
         existing.setSlug(product.getSlug());
         existing.setSku(product.getSku());
@@ -226,8 +229,8 @@ public class ProductServiceImpl implements ProductService {
         Category category = categoryRepository.findById(categoryId)
                 .orElseThrow(() -> new ResourceNotFoundException("Category not found with id: " + categoryId));
 
-        BigDecimal min = productRepository.findMinPriceByCategory(category);
-        BigDecimal max = productRepository.findMaxPriceByCategory(category);
+        BigDecimal min = productRepository.findMinPriceByCategory(category, storeCity.current());
+        BigDecimal max = productRepository.findMaxPriceByCategory(category, storeCity.current());
 
         // Handle null values if no products in category
         min = min != null ? min : BigDecimal.ZERO;
@@ -244,7 +247,7 @@ public class ProductServiceImpl implements ProductService {
             return List.of();
         }
 
-        return productRepository.findByIdsPublished(ids);
+        return productRepository.findByIdsPublished(ids, storeCity.current());
     }
 
     @Override
@@ -255,7 +258,7 @@ public class ProductServiceImpl implements ProductService {
             return false;
         }
 
-        Product product = productRepository.findById(productId)
+        Product product = productRepository.findByIdAndCity(productId, storeCity.current())
                 .orElse(null);
 
         if (product == null || !product.getPublished()) {

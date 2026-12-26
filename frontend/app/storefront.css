@@ -24,6 +24,24 @@ body{background:#f4efe6}
 .storefront .topbar nav{gap:24px;font-size:14px;font-weight:600}
 .storefront .topbar nav a{white-space:nowrap;padding:4px 0}
 .storefront .topbar a:hover{color:var(--forest)}
+.storefront .city-switch{
+ display:flex;flex:none;gap:2px;padding:3px;border-radius:24px;
+ background:var(--mint);color:var(--forest);
+}
+.storefront .city-switch button{
+ display:flex;align-items:center;justify-content:center;gap:5px;
+ padding:0 12px;min-height:32px;min-width:88px;border-radius:20px;
+ color:inherit;font:700 13px var(--sans);transition:background-color .3s,color .3s;
+}
+.storefront .city-switch button:hover{background:#8b9d8338}
+.storefront .city-switch button[aria-pressed=true]{color:var(--paper);background:var(--forest)}
+.storefront .city-switch button:disabled{cursor:wait}
+@media(max-width:760px){
+ .storefront .topbar .container{flex-direction:column;gap:4px;padding:6px 0}
+ .storefront .city-switch{align-self:stretch}
+ .storefront .city-switch button{flex:1;min-height:36px}
+ .storefront .topbar nav{gap:12px;font-size:12px;flex-wrap:wrap;justify-content:center}
+}
 .storefront .header{top:0;background:var(--bg);border:0;backdrop-filter:none;padding:0 24px 10px}
 .storefront .header-row{max-width:1180px;height:82px;padding:12px 20px;gap:20px;background:rgba(251,248,242,.96);border:1px solid var(--border);border-radius:999px;backdrop-filter:blur(16px);box-shadow:0 5px 20px #14201b05}
 .storefront .logo{min-width:142px;max-width:154px}

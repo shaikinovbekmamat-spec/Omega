@@ -1,7 +1,12 @@
+export const cities = {BISHKEK:'Бишкек', KARAKOL:'Каракол'} as const;
+export type City = keyof typeof cities;
+export function isCity(value:string|null):value is City {
+ return value!==null && Object.hasOwn(cities,value);
+}
 export type Category = { id:number; name:string; slug:string; imageUrl?:string; parentId?:number };
 export type Brand = { id:number; name:string; slug:string; logoUrl?:string };
 export type Product = {
- id:number; slug:string; sku:string; name:string; modelName?:string; description?:string;
+ id:number; city:City; slug:string; sku:string; name:string; modelName?:string; description?:string;
  brand:Brand; category:Category; currentPrice:number|null; oldPrice:number|null; currency:string;
  stockStatus:string; stockQuantity:number|null; warrantyMonths?:number; isNew:boolean; isHit:boolean;
  published:boolean; discountPercentage:number|null; images:{imageUrl:string;altText:string}[];
@@ -13,7 +18,13 @@ export type Account = { authenticated:boolean; profile?:{id:number;email:string;
 export type Settings = { name:string; whatsapp:string;logo?:string;phone?:string;address?:string;working_hours?:string;instagram?:string;map_url?:string };
 export type CheckoutResult = {url:string;message:string;number:string;phone:string};
 export class ApiError extends Error { constructor(public status:number, message:string, public code?:string){super(message);} }
-export async function api<T>(path:string, init:RequestInit = {}):Promise<T> {
+export async function api<T>(path:string, {city,...init}:RequestInit & {city?:City} = {}):Promise<T> {
+ if(city){
+   const [route,query] = path.split('?');
+   const params = new URLSearchParams(query);
+   params.set('city',city);
+   path = route+'?'+params;
+ }
  const headers = new Headers(init.headers);
  if(init.method && !['GET','HEAD'].includes(init.method)) {
    const response = await fetch('/api/v1/auth/csrf', {credentials:'same-origin', cache:'no-store'});

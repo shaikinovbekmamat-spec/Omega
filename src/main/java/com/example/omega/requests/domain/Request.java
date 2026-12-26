@@ -1,5 +1,6 @@
 package com.example.omega.requests.domain;
 
+import com.example.omega.catalog.domain.City;
 import com.example.omega.common.domain.BaseEntity;
 import com.example.omega.identity.domain.User;
 import jakarta.persistence.*;
@@ -31,6 +32,9 @@ import java.util.List;
 @AllArgsConstructor
 @Builder
 public class Request extends BaseEntity {
+    @Enumerated(EnumType.STRING)
+    @Column(length = 32)
+    private City city;
 
     @NotBlank
     @Size(max = 50)

@@ -4,6 +4,7 @@ import com.example.omega.catalog.domain.Product;
 import com.example.omega.catalog.dto.ProductResponse;
 import com.example.omega.catalog.repository.*;
 import jakarta.persistence.criteria.Predicate;
+import com.example.omega.catalog.service.StoreCity;
 import lombok.RequiredArgsConstructor;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.data.domain.*;
@@ -20,6 +21,7 @@ import java.util.*;
 public class StorefrontController {
     private final CategoryRepository categories;
     private final BrandRepository brands;
+    private final StoreCity storeCity;
     private final ProductRepository products;
     private final com.example.omega.admin.StoreSettings storeSettings;
     @Value("${app.store.name:Название магазина}") private String storeName;
@@ -31,7 +33,7 @@ public class StorefrontController {
     @GetMapping("/selection")
     public List<ProductResponse> selection(@RequestParam List<Long> ids) {
         if (ids.size() > 100) throw new IllegalArgumentException("Не более 100 товаров за один запрос");
-        return ids.isEmpty() ? List.of() : products.findByIdsPublished(ids).stream().map(ProductResponse::from).toList();
+        return ids.isEmpty() ? List.of() : products.findByIdsPublished(ids, storeCity.current()).stream().map(ProductResponse::from).toList();
     }
 
     @GetMapping("/categories")
@@ -60,9 +62,11 @@ public class StorefrontController {
             @RequestParam(defaultValue = "false") boolean hit, @RequestParam(defaultValue = "false") boolean sale,
             @RequestParam(defaultValue = "popular") String sort, @RequestParam(defaultValue = "0") int page) {
         String term = q.trim().replaceAll("\\s+", " ").toLowerCase(Locale.ROOT);
+        var city = storeCity.current();
         Specification<Product> spec = (root, query, cb) -> {
             List<Predicate> filters = new ArrayList<>();
             filters.add(cb.isTrue(root.get("published")));
+            filters.add(cb.equal(root.get("city"), city));
             if (!term.isEmpty()) {
                 String escaped = term.replace("\\", "\\\\").replace("%", "\\%").replace("_", "\\_");
                 String like = "%" + escaped + "%";

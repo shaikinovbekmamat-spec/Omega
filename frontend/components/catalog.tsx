@@ -4,18 +4,20 @@ import {useRouter,useSearchParams} from 'next/navigation';
 import {useQuery} from '@tanstack/react-query';
 import {useState} from 'react';
 import {SlidersHorizontal,Grid2X2,List,ChevronRight,X,ArrowLeft,ArrowRight} from 'lucide-react';
-import {api,Brand,Category,Page,Product} from '@/lib/api';
+import {useStore} from './providers';
+import {api,Brand,Category,Page,Product,cities} from '@/lib/api';
 import {Empty,Failure,ProductCard,Skeleton} from './ui';
 
 export function Catalog(){
+ const {city}=useStore();
  const params=useSearchParams();const router=useRouter();const [filtersOpen,setFiltersOpen]=useState(false);const [view,setView]=useState('grid');const [brandSearch,setBrandSearch]=useState('');
  const categories=useQuery({queryKey:['categories'],queryFn:()=>api<Category[]>('/store/categories')});
  const brands=useQuery({queryKey:['brands'],queryFn:()=>api<Brand[]>('/store/brands')});
- const query=params.toString();const products=useQuery({queryKey:['catalog',query],queryFn:({signal})=>api<Page<Product>>('/store/products?'+query,{signal})});
+ const query=params.toString();const products=useQuery({queryKey:['catalog',city,query],queryFn:({signal})=>api<Page<Product>>('/store/products?'+query,{signal,city})});
  const category=categories.data?.find(c=>c.slug===params.get('category'));
  const title=params.get('q')?'Поиск: «'+params.get('q')+'»':category?.name||(params.has('sale')?'Товары со скидкой':params.has('fresh')?'Новинки':params.has('hit')?'Хиты продаж':'Каталог товаров');
  function update(key:string,value:string){const next=new URLSearchParams(params);if(value)next.set(key,value);else next.delete(key);if(key!=='page')next.delete('page');router.push('/catalog?'+next.toString(),{scroll:false});}
- const applied=[...params.entries()].filter(([k])=>!['page','sort','q'].includes(k));
+ const applied=[...params.entries()].filter(([k])=>!['page','sort','q','city'].includes(k));
  return <div className="container catalog-page"><div className="breadcrumbs"><Link href="/">Главная</Link><ChevronRight size={14}/><span>{category?'Каталог / '+category.name:'Каталог'}</span></div><div className="page-heading"><h1>{title}</h1>{products.data&&<span>{products.data.totalElements} товаров</span>}</div>
  <p className="catalog-lead">Выберите технику для дома — по категории, бренду и цене.</p>
  <div className="catalog-layout"><aside className={'filters '+(filtersOpen?'filters-open':'')}><div className="filters-title"><h2>Фильтры</h2><button className="icon-button" aria-label="Закрыть фильтры" onClick={()=>setFiltersOpen(false)}><X size={20}/></button></div>
@@ -26,6 +28,6 @@ export function Catalog(){
  {filtersOpen&&<button className="filter-overlay" aria-label="Закрыть фильтры" onClick={()=>setFiltersOpen(false)}/>}
  <div className="catalog-results"><div className="catalog-toolbar"><button className="button secondary filter-toggle" onClick={()=>setFiltersOpen(true)}><SlidersHorizontal size={18}/>Фильтры</button><label className="sort">Сортировать:<select value={params.get('sort')||'popular'} onChange={e=>update('sort',e.target.value)}><option value="popular">По популярности</option><option value="price-asc">Сначала дешевле</option><option value="price-desc">Сначала дороже</option><option value="new">Сначала новые</option></select></label><div className="view-controls"><button aria-label="Сетка" aria-pressed={view==='grid'} className={view==='grid'?'selected':''} onClick={()=>setView('grid')}><Grid2X2 size={20}/></button><button aria-label="Список" aria-pressed={view==='list'} className={view==='list'?'selected':''} onClick={()=>setView('list')}><List size={20}/></button></div></div>
  {!!applied.length&&<div className="filter-chips">{applied.map(([key,value])=><button key={key} onClick={()=>update(key,'')}>{({category:category?.name||value,brand:'Выбранные бренды',min:'От '+value,max:'До '+value,available:'В наличии',fresh:'Новинки',sale:'Со скидкой',hit:'Хиты'} as Record<string,string>)[key]||value}<X size={13}/></button>)}</div>}
- {products.isPending?<Skeleton/>:products.isError?<Failure error={products.error} retry={()=>products.refetch()}/>:products.data.content.length?<><div className={'product-grid '+(view==='list'?'list-view':'')}>{products.data.content.map(p=><ProductCard product={p} key={p.id}/>)}</div>{products.data.totalPages>1&&<nav className="pagination" aria-label="Страницы каталога"><button disabled={products.data.number===0} onClick={()=>update('page',String(products.data.number-1))}><ArrowLeft size={18}/></button><span>{products.data.number+1} из {products.data.totalPages}</span><button disabled={products.data.number+1>=products.data.totalPages} onClick={()=>update('page',String(products.data.number+1))}><ArrowRight size={18}/></button></nav>}</>:<Empty title="Пока ничего не нашлось" action={false}>Попробуйте другую категорию или сбросьте фильтры.<br/><Link href="/catalog" className="text-link">Показать весь каталог</Link></Empty>}
+ {products.isPending?<Skeleton/>:products.isError?<Failure error={products.error} retry={()=>products.refetch()}/>:products.data.content.length?<><div className={'product-grid '+(view==='list'?'list-view':'')}>{products.data.content.map(p=><ProductCard product={p} key={p.id}/>)}</div>{products.data.totalPages>1&&<nav className="pagination" aria-label="Страницы каталога"><button disabled={products.data.number===0} onClick={()=>update('page',String(products.data.number-1))}><ArrowLeft size={18}/></button><span>{products.data.number+1} из {products.data.totalPages}</span><button disabled={products.data.number+1>=products.data.totalPages} onClick={()=>update('page',String(products.data.number+1))}><ArrowRight size={18}/></button></nav>}</>:!applied.length&&!params.get('q')&&!params.has('page')?<Empty title={cities[city]+' — пока нет товаров'} action={false}>Выберите другой город вверху страницы.</Empty>:<Empty title="Пока ничего не нашлось" action={false}>Попробуйте другую категорию или сбросьте фильтры.<br/><Link href="/catalog" className="text-link">Показать весь каталог</Link></Empty>}
  </div></div></div>;
 }

@@ -3,9 +3,18 @@
     "frontend": {
       "root": "frontend",
       "framework": "nextjs"
+    },
+    "backend": {
+      "root": ".",
+      "runtime": "container",
+      "entrypoint": "Dockerfile.vercel"
     }
   },
   "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": { "service": "backend" }
+    },
     {
       "source": "/(.*)",
       "destination": { "service": "frontend" }

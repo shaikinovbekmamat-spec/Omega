@@ -1,6 +1,7 @@
 package com.example.omega.cart.repository;
 
 import com.example.omega.cart.domain.CartItem;
+import com.example.omega.catalog.domain.City;
 import com.example.omega.catalog.domain.Product;
 import com.example.omega.identity.domain.User;
 import org.springframework.data.jpa.repository.JpaRepository;
@@ -21,11 +22,13 @@ public interface CartItemRepository extends JpaRepository<CartItem, Long> {
     /**
      * Find all cart items for a user.
      */
+    List<CartItem> findByUserAndProductCityOrderByCreatedAtAsc(User user, City city);
     List<CartItem> findByUserOrderByCreatedAtAsc(User user);
 
     /**
      * Find all cart items for a session (guest cart).
      */
+    List<CartItem> findBySessionIdAndProductCityOrderByCreatedAtAsc(String sessionId, City city);
     List<CartItem> findBySessionIdOrderByCreatedAtAsc(String sessionId);
 
     /**

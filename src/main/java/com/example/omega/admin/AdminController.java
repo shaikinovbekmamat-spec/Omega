@@ -1,5 +1,6 @@
 package com.example.omega.admin;
 
+import com.example.omega.catalog.domain.City;
 import jakarta.servlet.http.HttpServletRequest;
 import lombok.RequiredArgsConstructor;
 import org.springframework.jdbc.core.JdbcTemplate;
@@ -73,11 +74,16 @@ public class AdminController {
         return db.queryForList("SELECT id,name"+(resource.equals("attributes")?",attribute_key":"")+" FROM "+resource+" WHERE lower(name) LIKE ? OR CAST(id AS text)=? ORDER BY name,id LIMIT 100", "%"+q.toLowerCase(Locale.ROOT)+"%",q);
     }
     @GetMapping("/{resource}") public Map<String,Object> list(@PathVariable String resource,@RequestParam(defaultValue="")String q,
+        @RequestParam(defaultValue="")String city,
         @RequestParam(defaultValue="0")int page,@RequestParam(defaultValue="")String status,@RequestParam(defaultValue="")String from,@RequestParam(defaultValue="")String to,HttpServletRequest h) {
         var r=AdminSchema.get(resource);actor(h,!r.manager());page=Math.max(0,Math.min(page,100000));
         List<Object> args=new ArrayList<>();String where=" WHERE 1=1";
         var search=columns(r).stream().filter(k->List.of("name","sku","model_name","email","request_number","title","code","setting_key","entity_type","comment").contains(k)).toList();
         if(!q.isBlank()&&!search.isEmpty()) {where+=" AND ("+String.join(" OR ",search.stream().map(k->"lower("+k+") LIKE ?").toList())+")";search.forEach(k->args.add("%"+q.trim().toLowerCase(Locale.ROOT)+"%"));}
+        if(!city.isBlank() && columns(r).contains("city")) {
+            where+=" AND city=?";
+            args.add(City.parse(city).name());
+        }
         if(!status.isBlank()&&columns(r).contains("status")){where+=" AND status=?";args.add(status);}
         if(!from.isBlank()){where+=" AND created_at>=?";args.add(OffsetDateTime.parse(from));}
         if(!to.isBlank()){where+=" AND created_at<?";args.add(OffsetDateTime.parse(to));}
@@ -136,7 +142,13 @@ public class AdminController {
         var r=AdminSchema.get(resource);
         if(resource.equals("audit_log")||id==null&&!r.create())throw new IllegalArgumentException("Создание или изменение запрещено");
         if(id!=null) db.queryForList("SELECT id FROM "+resource+" WHERE id=? FOR UPDATE",id);
-        var before=id==null?null:row(r,id);var values=validate(r,body);
+        var before=id==null?null:row(r,id);
+        if(resource.equals("products")) {
+            body=new LinkedHashMap<>(body);
+            String city=Objects.toString(body.get("city"),"");
+            body.put("city",city.isBlank() ? (before==null ? City.BISHKEK.name() : before.get("city")) : City.parse(city).name());
+        }
+        var values=validate(r,body);
         if(before!=null&&!Objects.equals(String.valueOf(before.get("version")),String.valueOf(body.get("version"))))throw new ResponseStatusException(HttpStatus.CONFLICT,"Запись уже изменена. Закройте форму и откройте заново.");
         if(resource.equals("categories")&&values.get("parent_id")!=null) {
             var parents=db.queryForList("WITH RECURSIVE ancestors AS (SELECT id,parent_id FROM categories WHERE id=? UNION SELECT c.id,c.parent_id FROM categories c JOIN ancestors a ON c.id=a.parent_id) SELECT id FROM ancestors",Long.class,values.get("parent_id"));
@@ -182,7 +194,7 @@ public class AdminController {
     }
     @PostMapping("/products/bulk") public Map<String,Object> bulk(@RequestBody Map<String,Object> body,HttpServletRequest h) {
         long user=actor(h,false);if(!(body.get("ids") instanceof List<?> ids)||ids.isEmpty()||ids.size()>100)throw new IllegalArgumentException("Выберите от 1 до 100 товаров");
-        String key=Objects.toString(body.get("field"));if(!List.of("published","stock_status").contains(key))throw new IllegalArgumentException("Недопустимое поле");
+        String key=Objects.toString(body.get("field"));if(!List.of("published","stock_status","city").contains(key))throw new IllegalArgumentException("Недопустимое поле");
         return tx.execute(t->{for(var id:ids){long n=Long.parseLong(id.toString());var data=row(AdminSchema.get("products"),n);data.put(key,body.get("value"));save("products",n,data,user,false);}return Map.of("updated",ids.size());});
     }
     @PostMapping("/{resource}/bulk-delete") public Map<String,Object> bulkDelete(@PathVariable String resource,@RequestBody Map<String,Object> body,HttpServletRequest h) {

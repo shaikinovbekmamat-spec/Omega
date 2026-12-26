@@ -4,7 +4,7 @@ import {usePathname,useRouter} from 'next/navigation';
 import {useEffect,useState,ReactNode} from 'react';
 import {useQuery} from '@tanstack/react-query';
 import {Search,Menu,X,ChevronDown,ChevronRight,Heart,ShoppingBag,UserRound,ArrowUp,MapPin,ArrowUpRight,Refrigerator,WashingMachine,Tv,Wind,Microwave,CookingPot,Volume2,Shirt,Flame,Package,MessageCircle,Instagram,MapPinned,Phone} from 'lucide-react';
-import {api,Category,Page,Product} from '@/lib/api';
+import {api,Category,Page,Product,cities,City} from '@/lib/api';
 import {useStore} from './providers';
 export function CategoryIcon({slug,size=26}:{slug:string;size?:number}){const Icon=slug.includes('holod')||slug.includes('moroz')?Refrigerator:slug.includes('stiral')||slug.includes('sushil')?WashingMachine:slug.includes('telev')?Tv:slug.includes('kond')?Wind:slug.includes('kuhon')?Microwave:slug.includes('audio')?Volume2:slug.includes('odezh')?Shirt:slug.includes('plit')?Flame:slug.includes('melk')?CookingPot:Package;return <Icon size={size} strokeWidth={1.3}/>;}
 function FloatingContacts({settings}:{settings:{phone?:string;whatsapp?:string;instagram?:string}}){
@@ -25,16 +25,35 @@ function FloatingContacts({settings}:{settings:{phone?:string;whatsapp?:string;i
  </div>;
 }
 export function Shell({children}:{children:ReactNode}) {
- const {settings,cart,favorites,account}=useStore();const router=useRouter();const path=usePathname();
+ const {settings,cart,favorites,account,city,changeCity,busy}=useStore();const router=useRouter();const path=usePathname();
  const [menu,setMenu]=useState(false);const [search,setSearch]=useState('');const [term,setTerm]=useState('');const [focused,setFocused]=useState(false);
  const categories=useQuery({queryKey:['categories'],queryFn:()=>api<Category[]>('/store/categories')});
  useEffect(()=>{setMenu(false);setFocused(false);},[path]);
  useEffect(()=>{const timer=setTimeout(()=>setTerm(search.trim()),300);return()=>clearTimeout(timer);},[search]);
  useEffect(()=>{function key(e:KeyboardEvent){if(e.key==='Escape'){setMenu(false);setFocused(false);}}document.addEventListener('keydown',key);return()=>document.removeEventListener('keydown',key);},[]);
- const suggestions=useQuery({queryKey:['suggestions',term],queryFn:({signal})=>api<Page<Product>>('/store/products?q='+encodeURIComponent(term),{signal}),enabled:term.length>=2&&focused});
+ const suggestions=useQuery({queryKey:['suggestions',city,term],queryFn:({signal})=>api<Page<Product>>('/store/products?q='+encodeURIComponent(term),{signal,city}),enabled:term.length>=2&&focused});
  if(path==='/admin'||path.startsWith('/admin/'))return <>{children}</>;
+ function selectCity(next:City){
+  if(next===city) return;
+  changeCity(next);
+  setMenu(false);
+  setFocused(false);
+  if(path.startsWith('/products/')) {
+   router.replace('/catalog');
+   return;
+  }
+  const url=new URL(window.location.href);
+  url.searchParams.delete('city');
+  if(path==='/catalog') url.searchParams.delete('page');
+  if(url.search!==window.location.search) router.replace(path+url.search,{scroll:false});
+ }
  const count=cart.reduce((s,i)=>s+i.quantity,0);
- return <div className="storefront"><a className="skip-link" href="#main">Перейти к содержимому</a><header className="header"><div className="topbar"><div className="container"><span><MapPin size={13}/>Кыргызстан</span><nav><Link href="/info/delivery">Доставка и самовывоз</Link><Link href="/info/warranty">Гарантия и возврат</Link><Link href="/info/contacts">Контакты</Link></nav><span>Выбирайте на сайте · оформляйте в WhatsApp</span></div></div>
+ return <div className="storefront"><a className="skip-link" href="#main">Перейти к содержимому</a><header className="header"><div className="topbar"><div className="container"><div className="city-switch" role="group" aria-label="Выберите город">
+  {(Object.keys(cities) as City[]).map(key=><button key={key} type="button" disabled={busy}
+   aria-pressed={city===key} onClick={()=>selectCity(key)}>
+   {city===key&&<MapPin aria-hidden="true" size={15}/>}{cities[key]}
+  </button>)}
+ </div><nav><Link href="/info/delivery">Доставка и самовывоз</Link><Link href="/info/warranty">Гарантия и возврат</Link><Link href="/info/contacts">Контакты</Link></nav><span>Выбирайте на сайте · оформляйте в WhatsApp</span></div></div>
  <div className="container header-row"><Link className="logo" href="/" aria-label="На главную"><img className="omega-logo" src={settings.logo||"/omega-logo.svg"} alt="OMEGA — техника для дома" width="200" height="54"/></Link><button className={'catalog-button '+(menu?'active':'')} onClick={()=>setMenu(!menu)} aria-expanded={menu} aria-controls="catalog-menu">{menu?<X size={21}/>:<Menu size={21}/>}<span>Каталог</span><ChevronDown size={17}/></button>
  <form className="search" role="search" onSubmit={e=>{e.preventDefault();setFocused(false);setMenu(false);router.push('/catalog?q='+encodeURIComponent(search.trim()));}}><Search size={20}/><input aria-label="Поиск товаров" placeholder="Я хочу найти…" value={search} onFocus={()=>setFocused(true)} onBlur={()=>setTimeout(()=>setFocused(false),180)} onChange={e=>setSearch(e.target.value)}/>{search&&<button type="button" aria-label="Очистить поиск" onClick={()=>{setSearch('');setTerm('');}}><X size={17}/></button>}<button className="search-submit" aria-label="Найти"><ArrowUpRight size={20}/></button>
  {focused&&term.length>=2&&<div className="suggestions">{suggestions.isPending?<p>Ищем товары…</p>:suggestions.isError?<p>Поиск временно недоступен</p>:suggestions.data?.content.length?suggestions.data.content.slice(0,5).map(p=><Link key={p.id} href={'/products/'+p.slug} onClick={()=>setFocused(false)}>{p.name}<ChevronRight size={16}/></Link>):<p>По запросу ничего не найдено</p>}<button type="submit">Все результаты <ArrowUpRight size={16}/></button></div>}</form>

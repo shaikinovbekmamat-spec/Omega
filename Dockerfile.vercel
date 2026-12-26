@@ -15,4 +15,26 @@ COPY --from=build --chown=omega:omega /app/build/libs/*.jar omega.jar
 USER omega
 ENV PORT=80
 EXPOSE 80
-ENTRYPOINT ["sh", "-c", "if [ -n \"$DATABASE_URL\" ]; then raw=\"$DATABASE_URL\"; raw=\"${raw#jdbc:}\"; raw=\"${raw#postgresql://}\"; raw=\"${raw#postgres://}\"; authority=\"${raw%%/*}\"; path=\"${raw#*/}\"; if [ \"$authority\" != \"${authority#*@}\" ]; then userinfo=\"${authority%@*}\"; authority=\"${authority#*@}\"; export DB_USERNAME=\"${userinfo%%:*}\"; export DB_PASSWORD=\"${userinfo#*:}\"; fi; case \"$path\" in *\\?*) path=\"${path}&sslmode=require\";; *) path=\"${path}?sslmode=require\";; esac; export SPRING_DATASOURCE_URL=\"jdbc:postgresql://${authority}/${path}\"; fi; exec java -Xmx512m -Xms256m -XX:+UseG1GC -jar /app/omega.jar --server.port=${PORT}"]
+ENTRYPOINT ["sh", "-c", "\
+    if [ -n \"$OMEGA_DB_PGHOST\" ]; then \
+        export SPRING_DATASOURCE_URL=\"jdbc:postgresql://${OMEGA_DB_PGHOST}:5432/${OMEGA_DB_PGDATABASE}?sslmode=require\"; \
+        export DB_USERNAME=\"$OMEGA_DB_PGUSER\" DB_PASSWORD=\"$OMEGA_DB_PGPASSWORD\"; \
+    elif [ -n \"$DATABASE_URL\" ]; then \
+        raw=\"$DATABASE_URL\"; \
+        raw=\"${raw#jdbc:}\"; \
+        raw=\"${raw#postgresql://}\"; \
+        raw=\"${raw#postgres://}\"; \
+        authority=\"${raw%%/*}\"; \
+        path=\"${raw#*/}\"; \
+        if [ \"$authority\" != \"${authority#*@}\" ]; then \
+            userinfo=\"${authority%@*}\"; \
+            authority=\"${authority#*@}\"; \
+            export DB_USERNAME=\"${userinfo%%:*}\" DB_PASSWORD=\"${userinfo#*:}\"; \
+        fi; \
+        case \"$path\" in \
+            *\\?*) path=\"${path}&sslmode=require\";; \
+            *) path=\"${path}?sslmode=require\";; \
+        esac; \
+        export SPRING_DATASOURCE_URL=\"jdbc:postgresql://${authority}/${path}\"; \
+    fi; \
+    exec java -Xmx512m -Xms256m -XX:+UseG1GC -XX:TieredStopAtLevel=1 -jar /app/omega.jar --server.port=${PORT}"]

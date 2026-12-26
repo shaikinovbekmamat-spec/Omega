@@ -30,6 +30,11 @@ import java.util.List;
 @AllArgsConstructor
 @Builder
 public class Product extends BaseEntity {
+    @NotNull
+    @Enumerated(EnumType.STRING)
+    @Column(nullable = false, length = 32)
+    @Builder.Default
+    private City city = City.BISHKEK;
 
     @NotBlank
     @Size(max = 255)

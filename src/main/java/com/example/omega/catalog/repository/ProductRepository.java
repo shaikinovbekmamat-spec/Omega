@@ -1,6 +1,7 @@
 package com.example.omega.catalog.repository;
 
 import com.example.omega.catalog.domain.Brand;
+import com.example.omega.catalog.domain.City;
 import com.example.omega.catalog.domain.Category;
 import com.example.omega.catalog.domain.Product;
 import org.springframework.data.domain.Page;
@@ -22,7 +23,9 @@ import java.util.Optional;
 @Repository
 public interface ProductRepository extends JpaRepository<Product, Long>, JpaSpecificationExecutor<Product> {
 
-    Page<Product> findByPublishedTrue(Pageable pageable);
+    Optional<Product> findByIdAndCity(Long id, City city);
+
+    Page<Product> findByCityAndPublishedTrue(City city, Pageable pageable);
 
     /**
      * Find product by slug with eager loading of images and brand.
@@ -31,8 +34,8 @@ public interface ProductRepository extends JpaRepository<Product, Long>, JpaSpec
            "LEFT JOIN FETCH p.images " +
            "LEFT JOIN FETCH p.brand " +
            "LEFT JOIN FETCH p.category " +
-           "WHERE p.slug = :slug AND p.published = true")
-    Optional<Product> findBySlugWithDetails(@Param("slug") String slug);
+           "WHERE p.slug = :slug AND p.city = :city AND p.published = true")
+    Optional<Product> findBySlugWithDetails(@Param("slug") String slug, @Param("city") City city);
 
     /**
      * Find product by SKU.
@@ -44,32 +47,32 @@ public interface ProductRepository extends JpaRepository<Product, Long>, JpaSpec
      */
     @Query("SELECT DISTINCT p FROM Product p " +
            "LEFT JOIN p.brand b " +
-           "WHERE p.published = true " +
+           "WHERE p.published = true AND p.city = :city " +
            "AND (LOWER(p.name) LIKE LOWER(CONCAT('%', :query, '%')) " +
            "OR LOWER(p.modelName) LIKE LOWER(CONCAT('%', :query, '%')) " +
            "OR LOWER(p.sku) LIKE LOWER(CONCAT('%', :query, '%')) " +
            "OR LOWER(b.name) LIKE LOWER(CONCAT('%', :query, '%')))")
-    Page<Product> searchProducts(@Param("query") String query, Pageable pageable);
+    Page<Product> searchProducts(@Param("query") String query, @Param("city") City city, Pageable pageable);
 
     /**
      * Find products by category with pagination.
      */
-    Page<Product> findByCategoryAndPublishedTrue(Category category, Pageable pageable);
+    Page<Product> findByCategoryAndCityAndPublishedTrue(Category category, City city, Pageable pageable);
 
     /**
      * Find products by brand with pagination.
      */
-    Page<Product> findByBrandAndPublishedTrue(Brand brand, Pageable pageable);
+    Page<Product> findByBrandAndCityAndPublishedTrue(Brand brand, City city, Pageable pageable);
 
     /**
      * Find new products.
      */
-    Page<Product> findByIsNewTrueAndPublishedTrueOrderByCreatedAtDesc(Pageable pageable);
+    Page<Product> findByCityAndIsNewTrueAndPublishedTrueOrderByCreatedAtDesc(City city, Pageable pageable);
 
     /**
      * Find hit products (bestsellers).
      */
-    Page<Product> findByIsHitTrueAndPublishedTrueOrderByDisplayPriorityDesc(Pageable pageable);
+    Page<Product> findByCityAndIsHitTrueAndPublishedTrueOrderByDisplayPriorityDesc(City city, Pageable pageable);
 
     /**
      * Find products by category and price range.
@@ -92,11 +95,11 @@ public interface ProductRepository extends JpaRepository<Product, Long>, JpaSpec
     /**
      * Get price range for a category.
      */
-    @Query("SELECT MIN(p.currentPrice) FROM Product p WHERE p.category = :category AND p.published = true")
-    BigDecimal findMinPriceByCategory(@Param("category") Category category);
+    @Query("SELECT MIN(p.currentPrice) FROM Product p WHERE p.category = :category AND p.city = :city AND p.published = true")
+    BigDecimal findMinPriceByCategory(@Param("category") Category category, @Param("city") City city);
 
-    @Query("SELECT MAX(p.currentPrice) FROM Product p WHERE p.category = :category AND p.published = true")
-    BigDecimal findMaxPriceByCategory(@Param("category") Category category);
+    @Query("SELECT MAX(p.currentPrice) FROM Product p WHERE p.category = :category AND p.city = :city AND p.published = true")
+    BigDecimal findMaxPriceByCategory(@Param("category") Category category, @Param("city") City city);
 
     /**
      * Count products by category.
@@ -126,6 +129,6 @@ public interface ProductRepository extends JpaRepository<Product, Long>, JpaSpec
     /**
      * Find products by IDs (for cart/wishlist operations).
      */
-    @Query("SELECT p FROM Product p WHERE p.id IN :ids AND p.published = true")
-    List<Product> findByIdsPublished(@Param("ids") List<Long> ids);
+    @Query("SELECT p FROM Product p WHERE p.id IN :ids AND p.city = :city AND p.published = true")
+    List<Product> findByIdsPublished(@Param("ids") List<Long> ids, @Param("city") City city);
 }

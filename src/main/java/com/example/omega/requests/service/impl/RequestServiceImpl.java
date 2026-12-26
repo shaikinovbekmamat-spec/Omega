@@ -98,6 +98,7 @@ public class RequestServiceImpl implements RequestService {
 
         // Create request
         Request.RequestBuilder requestBuilder = Request.builder()
+                .city(cartItems.getFirst().getProduct().getCity())
                 .requestNumber(requestNumber)
                 .sessionId(sessionId)
                 .status(Request.RequestStatus.DRAFT)
@@ -326,6 +327,7 @@ public class RequestServiceImpl implements RequestService {
         StringBuilder sb = new StringBuilder();
 
         sb.append("Здравствуйте! Хочу оформить заказ № ").append(request.getRequestNumber()).append(".\n\n");
+        if (request.getCity() != null) sb.append("Город: ").append(request.getCity().label).append("\n");
 
         int itemNumber = 1;
         for (RequestItem item : request.getItems()) {
@@ -372,6 +374,7 @@ public class RequestServiceImpl implements RequestService {
         StringBuilder sb = new StringBuilder();
 
         sb.append("Здравствуйте! Хочу оформить заказ № ").append(request.getRequestNumber()).append(".\n\n");
+        if (request.getCity() != null) sb.append("Город: ").append(request.getCity().label).append("\n");
         sb.append("Количество позиций: ").append(request.getItems().size()).append("\n");
         sb.append("Итого: ").append(request.getTotal()).append(" сом\n\n");
         sb.append("Полный состав заказа:\n").append(detailsUrl).append("\n\n");

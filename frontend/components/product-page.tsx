@@ -3,14 +3,16 @@ import Link from 'next/link';
 import {useQuery} from '@tanstack/react-query';
 import {useState} from 'react';
 import {Heart,ShoppingBag,MessageCircle,ChevronRight,Minus,Plus,Truck,ShieldCheck,X} from 'lucide-react';
-import {api,Product,canBuy,money,statusLabel} from '@/lib/api';
+import {api,ApiError,Product,canBuy,money,statusLabel} from '@/lib/api';
 import {Failure,Empty,Skeleton,ProductImage} from './ui';
 import {useStore} from './providers';
 import {Checkout} from './checkout';
 export function ProductPage({slug}:{slug:string}) {
- const data=useQuery({queryKey:['product',slug],queryFn:()=>api<Product>('/products/'+encodeURIComponent(slug))});
- const store=useStore();const [quantity,setQuantity]=useState(1);const [image,setImage]=useState(0);const [tab,setTab]=useState('description');const [checkout,setCheckout]=useState(false);const [zoom,setZoom]=useState(false);
+ const store=useStore();
+ const data=useQuery({queryKey:['product',store.city,slug],queryFn:()=>api<Product>('/products/'+encodeURIComponent(slug),{city:store.city}),retry:false});
+ const [quantity,setQuantity]=useState(1);const [image,setImage]=useState(0);const [tab,setTab]=useState('description');const [checkout,setCheckout]=useState(false);const [zoom,setZoom]=useState(false);
  if(data.isPending)return <div className="container section"><Skeleton/></div>;
+ if(data.error instanceof ApiError && data.error.status===404)return <div className="container section"><Empty title="Товар недоступен в этом городе">Выберите другой город вверху страницы или посмотрите каталог.</Empty></div>;
  if(data.isError)return <div className="container section"><Failure error={data.error} retry={()=>data.refetch()}/></div>;
  const p=data.data;const favorite=store.favorites.some(i=>i.id===p.id);const max=Math.min(99,p.stockQuantity??99);
  return <div className="product-page"><div className="container"><div className="breadcrumbs"><Link href="/">Главная</Link><ChevronRight size={14}/><Link href={'/catalog?category='+p.category.slug}>{p.category.name}</Link><ChevronRight size={14}/><span>{p.name}</span></div><div className="product-detail"><div className="gallery"><button className="main-photo" onClick={()=>p.images.length&&setZoom(true)} aria-label="Увеличить фотографию">{p.images[image]?<img src={p.images[image].imageUrl} alt={p.images[image].altText||p.name}/>:<ProductImage product={p}/>}</button>{p.images.length>1&&<div className="thumbnails">{p.images.map((i,n)=><button key={i.imageUrl} className={n===image?'selected':''} onClick={()=>setImage(n)} aria-label={'Фото '+(n+1)}><img src={i.imageUrl} alt={i.altText}/></button>)}</div>}</div><div className="product-info"><div className="product-meta"><span>{p.brand.name}</span><span>Артикул: {p.sku}</span></div><h1>{p.name}</h1><span className={'stock '+(!canBuy(p)?'unavailable':'')}>{statusLabel(p)}</span><div className="detail-price">{p.oldPrice&&p.currentPrice!==null&&p.oldPrice>p.currentPrice&&<del>{money(p.oldPrice)}</del>}<strong>{money(p.currentPrice)}</strong>{p.discountPercentage!==null&&<span className="badge discount">−{p.discountPercentage}%</span>}</div>

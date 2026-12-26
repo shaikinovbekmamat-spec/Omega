@@ -124,6 +124,51 @@ class StorefrontFlowTests {
                 .isInstanceOf(BusinessException.class).hasMessageContaining("доступен");
     }
 
+    @Test void catalogAndProductLinksOnlyShowTheSelectedCity() throws Exception {
+        var mvc = MockMvcBuilders.webAppContextSetup(context).apply(springSecurity()).build();
+        Product bishkek = product(), karakol = product();
+        karakol.setCity(City.KARAKOL);
+        karakol.setIsHit(true);
+        em.flush();
+        mvc.perform(get("/api/v1/store/products").param("q", karakol.getSku()))
+                .andExpect(status().isOk()).andExpect(jsonPath("$.totalElements").value(0));
+        mvc.perform(get("/api/v1/store/products").param("city","karakol").param("hit","true").param("q", karakol.getSku()))
+                .andExpect(status().isOk()).andExpect(jsonPath("$.content[0].city").value("KARAKOL"));
+        mvc.perform(get("/api/v1/store/selection").param("city","KARAKOL").param("ids", bishkek.getId()+","+karakol.getId()))
+                .andExpect(status().isOk()).andExpect(jsonPath("$.length()").value(1))
+                .andExpect(jsonPath("$[0].id").value(karakol.getId()));
+        mvc.perform(get("/api/v1/products/"+karakol.getSlug())).andExpect(status().isNotFound());
+        mvc.perform(get("/api/v1/products/"+karakol.getSlug()).param("city","KARAKOL")).andExpect(status().isOk());
+        mvc.perform(get("/api/v1/products/"+karakol.getId()+"/availability")).andExpect(jsonPath("$.available").value(false));
+        mvc.perform(get("/api/v1/store/products").param("city","unknown")).andExpect(status().isBadRequest());
+    }
+
+    @Test void clearingCartKeepsTheOtherCityAndCheckoutRejectsMixedItems() throws Exception {
+        var mvc = MockMvcBuilders.webAppContextSetup(context).apply(springSecurity()).build();
+        var session = new org.springframework.mock.web.MockHttpSession();
+        Product bishkek = product(), karakol = product();
+        karakol.setCity(City.KARAKOL);
+        em.flush();
+        for (Product p : List.of(bishkek,karakol)) {
+            mvc.perform(post("/api/v1/cart/items").session(session).with(csrf()).param("city",p.getCity().name())
+                    .contentType("application/json").content("{\"productId\":"+p.getId()+",\"quantity\":1}"))
+                    .andExpect(status().isOk()).andExpect(jsonPath("$.length()").value(1))
+                    .andExpect(jsonPath("$[0].product.city").value(p.getCity().name()));
+        }
+        mvc.perform(delete("/api/v1/cart").session(session).with(csrf())).andExpect(status().isOk());
+        mvc.perform(get("/api/v1/cart").session(session)).andExpect(jsonPath("$.length()").value(0));
+        mvc.perform(get("/api/v1/cart").session(session).param("city","KARAKOL"))
+                .andExpect(jsonPath("$[0].product.id").value(karakol.getId()));
+        var request = new MockHttpServletRequest();
+        request.setParameter("city","KARAKOL");
+        var local = new CheckoutController.Line(karakol.getId(),1,karakol.getCurrentPrice());
+        var other = new CheckoutController.Line(bishkek.getId(),1,bishkek.getCurrentPrice());
+        var result = checkout.checkout(new CheckoutController.Checkout("local",List.of(local)),request);
+        assertThat(result.get("message")).contains("Каракол","?city=KARAKOL");
+        assertThatThrownBy(() -> checkout.checkout(new CheckoutController.Checkout("mixed",List.of(local,other)),request))
+                .isInstanceOf(BusinessException.class).hasMessageContaining("городе");
+    }
+
     private Product product() {
         String id = UUID.randomUUID().toString();
         Brand brand = Brand.builder().name(id).slug(id).build();

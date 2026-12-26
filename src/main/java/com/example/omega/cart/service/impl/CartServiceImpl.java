@@ -9,6 +9,7 @@ import com.example.omega.common.exception.BusinessException;
 import com.example.omega.common.exception.ResourceNotFoundException;
 import com.example.omega.identity.domain.User;
 import com.example.omega.identity.repository.UserRepository;
+import com.example.omega.catalog.service.StoreCity;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Service;
@@ -29,6 +30,7 @@ import java.util.Optional;
 @Transactional(readOnly = true)
 public class CartServiceImpl implements CartService {
 
+    private final StoreCity storeCity;
     private final CartItemRepository cartItemRepository;
     private final ProductRepository productRepository;
     private final UserRepository userRepository;
@@ -42,9 +44,9 @@ public class CartServiceImpl implements CartService {
         if (userId != null) {
             User user = userRepository.findById(userId)
                     .orElseThrow(() -> new ResourceNotFoundException("User not found"));
-            return cartItemRepository.findByUserOrderByCreatedAtAsc(user);
+            return cartItemRepository.findByUserAndProductCityOrderByCreatedAtAsc(user, storeCity.current());
         } else if (sessionId != null) {
-            return cartItemRepository.findBySessionIdOrderByCreatedAtAsc(sessionId);
+            return cartItemRepository.findBySessionIdAndProductCityOrderByCreatedAtAsc(sessionId, storeCity.current());
         } else {
             throw new IllegalArgumentException("Either userId or sessionId must be provided");
         }
@@ -62,8 +64,8 @@ public class CartServiceImpl implements CartService {
         }
 
         // Find product
-        Product product = productRepository.findById(productId)
-                .orElseThrow(() -> new ResourceNotFoundException("Product not found with id: " + productId));
+        Product product = productRepository.findByIdAndCity(productId, storeCity.current())
+                .orElseThrow(() -> new ResourceNotFoundException("Товар недоступен в выбранном городе"));
 
         // Check if product is available
         if (!product.getPublished()) {
@@ -157,8 +159,8 @@ public class CartServiceImpl implements CartService {
         }
 
         // Find product
-        Product product = productRepository.findById(productId)
-                .orElseThrow(() -> new ResourceNotFoundException("Product not found with id: " + productId));
+        Product product = productRepository.findByIdAndCity(productId, storeCity.current())
+                .orElseThrow(() -> new ResourceNotFoundException("Товар недоступен в выбранном городе"));
 
         // Check stock quantity
         if (product.getStockQuantity() != null && quantity > product.getStockQuantity()) {
@@ -193,8 +195,8 @@ public class CartServiceImpl implements CartService {
         log.info("Removing item from cart - userId: {}, sessionId: {}, productId: {}",
                 userId, sessionId, productId);
 
-        Product product = productRepository.findById(productId)
-                .orElseThrow(() -> new ResourceNotFoundException("Product not found with id: " + productId));
+        Product product = productRepository.findByIdAndCity(productId, storeCity.current())
+                .orElseThrow(() -> new ResourceNotFoundException("Товар недоступен в выбранном городе"));
 
         if (userId != null) {
             User user = userRepository.findById(userId)
@@ -214,15 +216,7 @@ public class CartServiceImpl implements CartService {
     public void clearCart(Long userId, String sessionId) {
         log.info("Clearing cart - userId: {}, sessionId: {}", userId, sessionId);
 
-        if (userId != null) {
-            User user = userRepository.findById(userId)
-                    .orElseThrow(() -> new ResourceNotFoundException("User not found"));
-            cartItemRepository.deleteByUser(user);
-        } else if (sessionId != null) {
-            cartItemRepository.deleteBySessionId(sessionId);
-        } else {
-            throw new IllegalArgumentException("Either userId or sessionId must be provided");
-        }
+        cartItemRepository.deleteAll(getCartItems(userId, sessionId));
 
         log.info("Cart cleared successfully");
     }
@@ -262,7 +256,7 @@ public class CartServiceImpl implements CartService {
         User user = userRepository.findById(userId)
                 .orElseThrow(() -> new ResourceNotFoundException("User not found"));
 
-        // Get guest cart items
+        // Merge every city on sign-in, including carts hidden by the active selection.
         List<CartItem> guestItems = cartItemRepository.findBySessionIdOrderByCreatedAtAsc(sessionId);
 
         if (guestItems.isEmpty()) {
@@ -378,14 +372,6 @@ public class CartServiceImpl implements CartService {
     public long countItems(Long userId, String sessionId) {
         log.debug("Counting cart items for userId: {}, sessionId: {}", userId, sessionId);
 
-        if (userId != null) {
-            User user = userRepository.findById(userId)
-                    .orElseThrow(() -> new ResourceNotFoundException("User not found"));
-            return cartItemRepository.countByUser(user);
-        } else if (sessionId != null) {
-            return cartItemRepository.countBySessionId(sessionId);
-        } else {
-            throw new IllegalArgumentException("Either userId or sessionId must be provided");
-        }
+        return getCartItems(userId, sessionId).size();
     }
 }

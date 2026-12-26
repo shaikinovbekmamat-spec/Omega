@@ -46,6 +46,21 @@ class AdminFlowTests {
   mvc().perform(put("/api/v1/admin/users/"+id).with(user(admin).roles("ADMIN")).with(csrf()).contentType("application/json").content("{\"version\":0,\"enabled\":true,\"roles\":[\"CUSTOMER\"]}" )).andExpect(status().isBadRequest());
   mvc().perform(post("/api/v1/admin/banners").with(user(admin).roles("ADMIN")).with(csrf()).contentType("application/json").content("{\"title\":\"Unsafe\",\"image_url\":\"javascript:alert(1)\"}" )).andExpect(status().isBadRequest());
  }
+ @Test void managerCanFilterAndReassignProductsByCity() throws Exception {
+  String manager=account("MANAGER"),sku=UUID.randomUUID().toString();
+  Long brand=db.queryForObject("INSERT INTO brands(name,slug) VALUES ('Brand',?) RETURNING id",Long.class,sku);
+  Long category=db.queryForObject("INSERT INTO categories(name,slug) VALUES ('Category',?) RETURNING id",Long.class,sku);
+  Long id=db.queryForObject("INSERT INTO products(name,sku,slug,brand_id,category_id) VALUES ('Item',?,?,?,?) RETURNING id",Long.class,sku,sku,brand,category);
+  mvc().perform(get("/api/v1/admin/products").param("q",sku).param("city","BISHKEK").with(user(manager).roles("MANAGER")))
+      .andExpect(status().isOk()).andExpect(jsonPath("$.totalElements").value(1));
+  mvc().perform(post("/api/v1/admin/products/bulk").with(user(manager).roles("MANAGER")).with(csrf())
+      .contentType("application/json").content("{\"ids\":["+id+"],\"field\":\"city\",\"value\":\"KARAKOL\"}"))
+      .andExpect(status().isOk());
+  mvc().perform(get("/api/v1/admin/products").param("q",sku).param("city","BISHKEK").with(user(manager).roles("MANAGER")))
+      .andExpect(status().isOk()).andExpect(jsonPath("$.totalElements").value(0));
+  mvc().perform(get("/api/v1/admin/products").param("q",sku).param("city","KARAKOL").with(user(manager).roles("MANAGER")))
+      .andExpect(status().isOk()).andExpect(jsonPath("$.content[0].city").value("KARAKOL"));
+ }
  @Test void categoryCyclesAreRejected() throws Exception {
   String admin=account("ADMIN"),slug="category-"+UUID.randomUUID();Long id=db.queryForObject("INSERT INTO categories(name,slug) VALUES ('Category',?) RETURNING id",Long.class,slug);
   mvc().perform(put("/api/v1/admin/categories/"+id).with(user(admin).roles("ADMIN")).with(csrf()).contentType("application/json").content("{\"version\":0,\"name\":\"Category\",\"slug\":\""+slug+"\",\"parent_id\":"+id+"}" )).andExpect(status().isBadRequest());

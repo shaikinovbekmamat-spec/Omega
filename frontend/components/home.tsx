@@ -23,7 +23,7 @@ function HomeContactWidget(){
  </div>;
 }
 
-function Shelf({title,accent,query}:{title:string;accent:string;query:string}){const data=useQuery({queryKey:['shelf',query],queryFn:()=>api<Page<Product>>('/store/products?'+query)});if(!data.data?.content.length)return null;return <section className="section"><div className="section-heading"><h2>{title} <em>{accent}</em></h2><Link href={'/catalog?'+query}>Показать все <ArrowRight size={18}/></Link></div><div className="product-shelf">{data.data.content.slice(0,8).map(p=><ProductCard key={p.id} product={p}/>)}</div></section>;}
+function Shelf({title,accent,query}:{title:string;accent:string;query:string}){const {city}=useStore();const data=useQuery({queryKey:['shelf',city,query],queryFn:()=>api<Page<Product>>('/store/products?'+query,{city})});if(!data.data?.content.length)return null;return <section className="section"><div className="section-heading"><h2>{title} <em>{accent}</em></h2><Link href={'/catalog?'+query}>Показать все <ArrowRight size={18}/></Link></div><div className="product-shelf">{data.data.content.slice(0,8).map(p=><ProductCard key={p.id} product={p}/>)}</div></section>;}
 export function Home(){
  const categories=useQuery({queryKey:['categories'],queryFn:()=>api<Category[]>('/store/categories')});
  const brands=useQuery({queryKey:['brands'],queryFn:()=>api<Brand[]>('/store/brands')});
