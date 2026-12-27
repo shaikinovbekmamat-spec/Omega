@@ -12,9 +12,14 @@ public record ProductResponse(
         Product.StockStatus stockStatus, Integer stockQuantity, Integer warrantyMonths,
         Integer displayPriority, Boolean isNew, Boolean isHit, Boolean published,
         String seoTitle, String seoDescription, Integer discountPercentage,
-        boolean availableForPurchase, List<ImageResponse> images, List<AttributeResponse> attributes) {
+        boolean availableForPurchase, List<ImageResponse> images, List<AttributeResponse> attributes,
+        String colorName, String colorHex, List<ProductResponse> otherColors) {
 
     public static ProductResponse from(Product p) {
+        return from(p, List.of());
+    }
+
+    public static ProductResponse from(Product p, List<ProductResponse> otherColors) {
         Brand b = p.getBrand();
         return new ProductResponse(p.getId(), p.getCity(), p.getSku(), p.getSlug(), p.getName(),
                 p.getModelName(), p.getDescription(),
@@ -28,7 +33,8 @@ public record ProductResponse(
                         i.getAltText(), i.getDisplayOrder(), i.getIsPrimary())).toList(),
                 p.getAttributes().stream().map(a -> new AttributeResponse(a.getId(),
                         a.getAttribute().getKey(), a.getAttribute().getName(), a.getValue(),
-                        a.getAttribute().getUnitOfMeasure())).toList());
+                        a.getAttribute().getUnitOfMeasure())).toList(),
+                p.getColorName(), p.getColorHex(), otherColors);
     }
 
     public record BrandResponse(Long id, String name, String slug, String logoUrl) {}

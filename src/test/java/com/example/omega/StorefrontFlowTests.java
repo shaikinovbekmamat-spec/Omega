@@ -169,6 +169,44 @@ class StorefrontFlowTests {
                 .isInstanceOf(BusinessException.class).hasMessageContaining("городе");
     }
 
+    @Test void colorsUseOwnStockPhotosAndCheckoutWithinBranch() throws Exception {
+        var mvc = MockMvcBuilders.webAppContextSetup(context).apply(springSecurity()).build();
+        Product white=product();
+        String group=white.getSku();
+        white.setColorGroup(group); white.setColorName("Белый"); white.setColorHex("#FFFFFF");
+        white.addImage(ProductImage.builder().imageUrl("/white.jpg").altText("Белый").build());
+        Product dark=Product.builder().brand(white.getBrand()).category(white.getCategory())
+                .sku(group+"-dark").slug(group+"-dark").name("Тестовая техника").published(true)
+                .colorGroup(group).colorName("Графит").colorHex("#343434")
+                .stockQuantity(1).currentPrice(BigDecimal.TEN).build();
+        dark.addImage(ProductImage.builder().imageUrl("/dark.jpg").altText("Графит").build());
+        em.persist(dark);
+        for (City city : City.values()) {
+            em.persist(Product.builder().brand(white.getBrand()).category(white.getCategory())
+                    .sku(group+city).slug(group+city).city(city).name("Скрытый")
+                    .colorGroup(group).colorName("Синий").colorHex("#223399")
+                    .published(city==City.KARAKOL).build());
+        }
+        em.flush(); em.clear();
+        mvc.perform(get("/api/v1/products/"+white.getSlug())).andExpect(status().isOk())
+                .andExpect(jsonPath("$.images[0].imageUrl").value("/white.jpg"))
+                .andExpect(jsonPath("$.otherColors.length()").value(1))
+                .andExpect(jsonPath("$.otherColors[0].images[0].imageUrl").value("/dark.jpg"))
+                .andExpect(jsonPath("$.otherColors[0].stockQuantity").value(1))
+                .andExpect(jsonPath("$.otherColors[0].otherColors.length()").value(0));
+        mvc.perform(get("/api/v1/store/products").param("category",group).param("sort","price-asc"))
+                .andExpect(status().isOk()).andExpect(jsonPath("$.totalElements").value(1))
+                .andExpect(jsonPath("$.content[0].colorName").value("Графит"));
+        mvc.perform(get("/api/v1/store/products").param("category",group).param("min","100"))
+                .andExpect(status().isOk()).andExpect(jsonPath("$.content[0].colorName").value("Белый"));
+        mvc.perform(get("/api/v1/store/products").param("q",dark.getSku()))
+                .andExpect(status().isOk()).andExpect(jsonPath("$.content[0].id").value(dark.getId()));
+        var result=checkout.checkout(new CheckoutController.Checkout(group,List.of(
+                new CheckoutController.Line(dark.getId(),1,BigDecimal.TEN),
+                new CheckoutController.Line(white.getId(),1,white.getCurrentPrice()))),new MockHttpServletRequest());
+        assertThat(result.get("message")).contains("Графит", "Белый", dark.getSku(), white.getSku());
+    }
+
     private Product product() {
         String id = UUID.randomUUID().toString();
         Brand brand = Brand.builder().name(id).slug(id).build();

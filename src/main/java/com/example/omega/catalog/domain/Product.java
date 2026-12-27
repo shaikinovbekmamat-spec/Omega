@@ -55,6 +55,19 @@ public class Product extends BaseEntity {
     @Column(name = "model_name")
     private String modelName;
 
+    @Column(name = "color_group", length = 80)
+    private String colorGroup;
+
+    @Column(name = "color_name", length = 64)
+    private String colorName;
+
+    @Column(name = "color_hex", length = 7)
+    private String colorHex;
+
+    public String orderItemName() {
+        return colorName == null ? name : name + " · " + colorName;
+    }
+
     @Column(columnDefinition = "TEXT")
     private String description;
 
@@ -115,7 +128,7 @@ public class Product extends BaseEntity {
     private Boolean published = false;
 
     @OneToMany(mappedBy = "product", cascade = CascadeType.ALL, orphanRemoval = true)
-    @OrderBy("displayOrder ASC")
+    @OrderBy("isPrimary DESC, displayOrder ASC, id ASC")
     @Builder.Default
     private List<ProductImage> images = new ArrayList<>();
 

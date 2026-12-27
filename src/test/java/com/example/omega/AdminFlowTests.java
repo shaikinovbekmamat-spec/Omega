@@ -61,6 +61,32 @@ class AdminFlowTests {
   mvc().perform(get("/api/v1/admin/products").param("q",sku).param("city","KARAKOL").with(user(manager).roles("MANAGER")))
       .andExpect(status().isOk()).andExpect(jsonPath("$.content[0].city").value("KARAKOL"));
  }
+ @Test void managerCanImportAndUpdateIndividualColors() throws Exception {
+  String manager=account("MANAGER"),group=UUID.randomUUID().toString();
+  Long brand=db.queryForObject("INSERT INTO brands(name,slug) VALUES (?,?) RETURNING id",Long.class,group,group);
+  Long category=db.queryForObject("INSERT INTO categories(name,slug) VALUES ('Category',?) RETURNING id",Long.class,group);
+  String row="""
+   {"name":"Модель","brand_id":%d,"category_id":%d,"color_group":"%s","published":true,
+    "sku":"%s","slug":"%s","color_name":"%s","color_hex":"%s","images":"%s","current_price":%d,"stock_quantity":3}
+   """;
+  String white=row.formatted(brand,category,group,group,group,"Белый","#ffffff","/w1.jpg|/w2.jpg",100);
+  String black=row.formatted(brand,category,group,group+"b",group+"b","Чёрный","#000000","/b.jpg",120);
+  String duplicate=row.formatted(brand,category,group,group+"c",group+"c","Чёрный","#000000","/c.jpg",150);
+  String bad=row.formatted(brand,category,group,group+"x",group+"x","Зелёный","X","/x.jpg",110);
+  var client=mvc();
+  client.perform(post("/api/v1/admin/products/import").with(user(manager).roles("MANAGER")).with(csrf())
+      .contentType("application/json").content("{\"preview\":false,\"rows\":["+white+","+black+","+duplicate+","+bad+"]}"))
+      .andExpect(status().isOk()).andExpect(jsonPath("$[0].ok").value(true)).andExpect(jsonPath("$[1].ok").value(true))
+      .andExpect(jsonPath("$[2].ok").value(false)).andExpect(jsonPath("$[3].ok").value(false));
+  client.perform(post("/api/v1/admin/products/import").with(user(manager).roles("MANAGER")).with(csrf())
+      .contentType("application/json").content("{\"preview\":false,\"rows\":[{\"sku\":\""+group+"b\",\"images\":\"/dark.jpg\",\"current_price\":130}]}"))
+      .andExpect(status().isOk()).andExpect(jsonPath("$[0].ok").value(true));
+  client.perform(get("/api/v1/products/"+group)).andExpect(status().isOk())
+      .andExpect(jsonPath("$.images.length()").value(2)).andExpect(jsonPath("$.images[1].imageUrl").value("/w2.jpg"))
+      .andExpect(jsonPath("$.currentPrice").value(100)).andExpect(jsonPath("$.stockQuantity").value(3))
+      .andExpect(jsonPath("$.otherColors.length()").value(1)).andExpect(jsonPath("$.otherColors[0].images[0].imageUrl").value("/dark.jpg"))
+      .andExpect(jsonPath("$.otherColors[0].currentPrice").value(130));
+ }
  @Test void categoryCyclesAreRejected() throws Exception {
   String admin=account("ADMIN"),slug="category-"+UUID.randomUUID();Long id=db.queryForObject("INSERT INTO categories(name,slug) VALUES ('Category',?) RETURNING id",Long.class,slug);
   mvc().perform(put("/api/v1/admin/categories/"+id).with(user(admin).roles("ADMIN")).with(csrf()).contentType("application/json").content("{\"version\":0,\"name\":\"Category\",\"slug\":\""+slug+"\",\"parent_id\":"+id+"}" )).andExpect(status().isBadRequest());

@@ -6,6 +6,7 @@ export function isCity(value:string|null):value is City {
 export type Category = { id:number; name:string; slug:string; imageUrl?:string; parentId?:number };
 export type Brand = { id:number; name:string; slug:string; logoUrl?:string };
 export type Product = {
+ colorName?:string|null; colorHex?:string|null; otherColors?:Product[];
  id:number; city:City; slug:string; sku:string; name:string; modelName?:string; description?:string;
  brand:Brand; category:Category; currentPrice:number|null; oldPrice:number|null; currency:string;
  stockStatus:string; stockQuantity:number|null; warrantyMonths?:number; isNew:boolean; isHit:boolean;

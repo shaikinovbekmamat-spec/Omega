@@ -23,6 +23,12 @@ import java.util.Optional;
 @Repository
 public interface ProductRepository extends JpaRepository<Product, Long>, JpaSpecificationExecutor<Product> {
 
+    @Query("""
+        SELECT DISTINCT p FROM Product p LEFT JOIN FETCH p.images
+        WHERE p.city = :city AND p.published = true AND p.colorGroup IN :groups
+        """)
+    List<Product> findColors(@Param("city") City city, @Param("groups") List<String> groups);
+
     Optional<Product> findByIdAndCity(Long id, City city);
 
     Page<Product> findByCityAndPublishedTrue(City city, Pageable pageable);

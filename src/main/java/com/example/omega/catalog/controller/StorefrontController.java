@@ -5,6 +5,7 @@ import com.example.omega.catalog.dto.ProductResponse;
 import com.example.omega.catalog.repository.*;
 import jakarta.persistence.criteria.Predicate;
 import com.example.omega.catalog.service.StoreCity;
+import com.example.omega.catalog.service.ProductQueryService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.data.domain.*;
@@ -23,6 +24,7 @@ public class StorefrontController {
     private final BrandRepository brands;
     private final StoreCity storeCity;
     private final ProductRepository products;
+    private final ProductQueryService queries;
     private final com.example.omega.admin.StoreSettings storeSettings;
     @Value("${app.store.name:Название магазина}") private String storeName;
     @Value("${app.whatsapp.number:}") private String whatsapp;
@@ -93,7 +95,24 @@ public class StorefrontController {
             case "new" -> Sort.by("createdAt").descending();
             default -> Sort.by("displayPriority").descending();
         };
-        return products.findAll(spec, PageRequest.of(Math.max(0, page), 24, order.and(Sort.by("id"))))
-                .map(ProductResponse::from);
+        // Pick a matching SKU per family before pagination, including for searches by exact SKU.
+        Specification<Product> representative = (root, query, cb) -> {
+            var better = query.subquery(Long.class);
+            var other = better.from(Product.class);
+            var field = order.iterator().next();
+            var a = other.<Comparable>get(field.getProperty());
+            var b = root.<Comparable>get(field.getProperty());
+            Predicate earlier = field.isAscending() ? cb.lessThan(a, b) : cb.greaterThan(a, b);
+            Predicate tied = cb.or(cb.equal(a,b), cb.and(a.isNull(), b.isNull()));
+            better.select(other.get("id")).where(spec.toPredicate(other, query, cb),
+                    cb.equal(other.get("colorGroup"), root.get("colorGroup")),
+                    cb.equal(other.get("brand"), root.get("brand")),
+                    cb.equal(other.get("category"), root.get("category")),
+                    cb.or(earlier, cb.and(a.isNotNull(), b.isNull()),
+                            cb.and(tied, cb.lessThan(other.get("id"), root.get("id")))));
+            return cb.or(root.get("colorGroup").isNull(), cb.not(cb.exists(better)));
+        };
+        var pageable = PageRequest.of(Math.max(0, page), 24, order.and(Sort.by("id")));
+        return queries.catalogPage(products.findAll(spec.and(representative), pageable));
     }
 }

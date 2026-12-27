@@ -124,7 +124,7 @@ public class RequestServiceImpl implements RequestService {
             RequestItem requestItem = RequestItem.builder()
                     .request(request)
                     .product(product)
-                    .productName(product.getName())
+                    .productName(product.orderItemName())
                     .productModel(product.getModelName())
                     .productSku(product.getSku())
                     .quantity(cartItem.getQuantity())

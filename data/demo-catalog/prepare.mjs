@@ -25,6 +25,12 @@ const digest=s=>createHash('sha256').update(s).digest('hex');
 const uuid=s=>{const h=digest(s);return `${h.slice(0,8)}-${h.slice(8,12)}-4${h.slice(13,16)}-8${h.slice(17,20)}-${h.slice(20,32)}`;};
 await fs.mkdir(new URL('images/',dir),{recursive:true});
 let sql=['BEGIN;'];
+const colors = {
+ 'holodilnik-toshiba-gr-rb572wi-pmj51':['toshiba-gr-rb572wi-pmj','Матовый белый','#EDECE7'],
+ 'holodilnik-toshiba-gr-rb572wi-pmj06':['toshiba-gr-rb572wi-pmj','Мокрый асфальт','#515254'],
+ 'holodilnik-hisense-rb440n4gwd':['hisense-rb440n4g','Белое стекло','#F5F5F1'],
+ 'holodilnik-hisense-rb440n4gbd':['hisense-rb440n4g','Чёрное стекло','#242426']
+};
 const thumbnails=[];
 for(let i=0;i<products.length;i++) {
  const p=products[i];p.sku=`OMEGA-DEMO-${String(i+1).padStart(3,'0')}`;
@@ -35,6 +41,10 @@ for(let i=0;i<products.length;i++) {
  ({holodilniki:'При выборе места установки учитывайте размеры корпуса и пространство для открывания дверей. Подробные параметры камер, охлаждения и оснащения приведены в характеристиках.',televizory:'Перед установкой проверьте размеры экрана, тип крепления и доступные подключения. Характеристики помогут подобрать телевизор под вашу комнату и источники видео.', 'stiralnye-mashiny':'Подбирайте загрузку и программу в соответствии с типом ткани и указаниями на ярлыках одежды. Перед установкой проверьте габариты и место подключения воды и слива.',kondicionery:'Перед покупкой согласуйте подбор мощности и место монтажа со специалистом. Условия установки и стоимость монтажных работ уточняются отдельно.'}[p.category]);
  sql.push(`INSERT INTO brands(name,slug,published) VALUES(${q(p.brand)},${q(p.brandSlug)},true) ON CONFLICT DO NOTHING;`);
  sql.push(`INSERT INTO products(sku,slug,name,model_name,description,brand_id,category_id,current_price,old_price,currency,stock_status,stock_quantity,warranty_months,display_priority,is_new,is_hit,published,seo_title,seo_description) SELECT ${q(p.sku)},${q(p.slug)},${q(p.name)},${q(p.model)},${q(p.description)},b.id,c.id,${p.price},${p.oldPrice??'NULL'},'KGS','IN_STOCK',${3+i%8},12,${100-i},${i%4===0},${i%3===0},true,${q(p.name+' — Omega')},${q(p.name+'. '+facts.slice(0,2).map(([k,v])=>k+': '+v).join('. '))} FROM brands b,categories c WHERE b.slug=${q(p.brandSlug)} AND c.slug=${q(p.category)} ON CONFLICT(sku) DO NOTHING;`);
+ if(colors[p.slug]){
+  const [group,name,hex]=colors[p.slug];
+  sql.push(`UPDATE products SET color_group=${q(group)},color_name=${q(name)},color_hex=${q(hex)} WHERE sku=${q(p.sku)} AND slug=${q(p.slug)} AND color_group IS NULL;`);
+ }
  const productId=`(SELECT id FROM products WHERE sku=${q(p.sku)})`;
  // This seed only replaces children of its own explicitly identified demonstration products.
  sql.push(`DELETE FROM product_images WHERE product_id=${productId}; DELETE FROM product_attributes WHERE product_id=${productId};`);

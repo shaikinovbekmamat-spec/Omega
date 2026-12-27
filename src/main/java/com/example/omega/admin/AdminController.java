@@ -71,6 +71,14 @@ public class AdminController {
     @GetMapping("/lookup/{resource}") public List<Map<String,Object>> lookup(@PathVariable String resource,@RequestParam(defaultValue="")String q,HttpServletRequest h) {
         actor(h,false);
         if(!List.of("products","brands","categories","attributes").contains(resource))throw new IllegalArgumentException("Неизвестный справочник");
+        if(resource.equals("products")) {
+            String search="%"+q.toLowerCase(Locale.ROOT)+"%";
+            return db.queryForList("""
+                    SELECT id, concat_ws(' · ', name, color_name, sku, city) AS name
+                    FROM products WHERE lower(name) LIKE ? OR lower(sku) LIKE ? OR CAST(id AS text)=?
+                    ORDER BY name,id LIMIT 100
+                    """,search,search,q);
+        }
         return db.queryForList("SELECT id,name"+(resource.equals("attributes")?",attribute_key":"")+" FROM "+resource+" WHERE lower(name) LIKE ? OR CAST(id AS text)=? ORDER BY name,id LIMIT 100", "%"+q.toLowerCase(Locale.ROOT)+"%",q);
     }
     @GetMapping("/{resource}") public Map<String,Object> list(@PathVariable String resource,@RequestParam(defaultValue="")String q,
@@ -78,7 +86,7 @@ public class AdminController {
         @RequestParam(defaultValue="0")int page,@RequestParam(defaultValue="")String status,@RequestParam(defaultValue="")String from,@RequestParam(defaultValue="")String to,HttpServletRequest h) {
         var r=AdminSchema.get(resource);actor(h,!r.manager());page=Math.max(0,Math.min(page,100000));
         List<Object> args=new ArrayList<>();String where=" WHERE 1=1";
-        var search=columns(r).stream().filter(k->List.of("name","sku","model_name","email","request_number","title","code","setting_key","entity_type","comment").contains(k)).toList();
+        var search=columns(r).stream().filter(k->List.of("name","sku","model_name","color_group","color_name","email","request_number","title","code","setting_key","entity_type","comment").contains(k)).toList();
         if(!q.isBlank()&&!search.isEmpty()) {where+=" AND ("+String.join(" OR ",search.stream().map(k->"lower("+k+") LIKE ?").toList())+")";search.forEach(k->args.add("%"+q.trim().toLowerCase(Locale.ROOT)+"%"));}
         if(!city.isBlank() && columns(r).contains("city")) {
             where+=" AND city=?";
@@ -118,6 +126,7 @@ public class AdminController {
                     case "money" -> {var n=new BigDecimal(s);if(n.signum()<0||n.scale()>2||n.precision()>19)throw new IllegalArgumentException();v=n;}
                     case "date" -> v=OffsetDateTime.parse(s);
                     case "select" -> {if(!f.options().contains(s))throw new IllegalArgumentException();}
+                    case "color" -> {if(!s.matches("#[0-9a-fA-F]{6}"))throw new IllegalArgumentException();}
                     case "slug" -> {if(!s.matches("[a-zA-Z0-9_-]+"))throw new IllegalArgumentException();}
                     case "image","url" -> {if(!safeUrl(s))throw new IllegalArgumentException();}
                     default -> {}
@@ -149,6 +158,22 @@ public class AdminController {
             body.put("city",city.isBlank() ? (before==null ? City.BISHKEK.name() : before.get("city")) : City.parse(city).name());
         }
         var values=validate(r,body);
+        if(resource.equals("products")) {
+            String group=(String)values.get("color_group"), name=(String)values.get("color_name");
+            if(group!=null || name!=null || values.get("color_hex")!=null) {
+                if(group==null || name==null || values.get("color_hex")==null)
+                    throw new IllegalArgumentException("Укажите группу, название цвета и оттенок или оставьте все три поля пустыми.");
+                if(group.length()>80 || name.length()>64)
+                    throw new IllegalArgumentException("Группа цветов — до 80 символов, название цвета — до 64.");
+                values.put("color_group",group.toLowerCase(Locale.ROOT));
+                if(Boolean.TRUE.equals(db.queryForObject("""
+                        SELECT EXISTS(SELECT 1 FROM products WHERE city=? AND color_group=? AND brand_id=?
+                            AND category_id=? AND lower(color_name)=lower(?) AND id<>?)
+                        """,Boolean.class,values.get("city"),values.get("color_group"),values.get("brand_id"),
+                        values.get("category_id"),name,id==null ? -1L : id)))
+                    throw new IllegalArgumentException("Такой цвет уже есть в этой группе в выбранном городе.");
+            }
+        }
         if(before!=null&&!Objects.equals(String.valueOf(before.get("version")),String.valueOf(body.get("version"))))throw new ResponseStatusException(HttpStatus.CONFLICT,"Запись уже изменена. Закройте форму и откройте заново.");
         if(resource.equals("categories")&&values.get("parent_id")!=null) {
             var parents=db.queryForList("WITH RECURSIVE ancestors AS (SELECT id,parent_id FROM categories WHERE id=? UNION SELECT c.id,c.parent_id FROM categories c JOIN ancestors a ON c.id=a.parent_id) SELECT id FROM ancestors",Long.class,values.get("parent_id"));
@@ -226,13 +251,34 @@ public class AdminController {
     private List<Map<String,Object>> importProducts(ImportBody body,HttpServletRequest h,Map<String,Path> photos) {
         long user=actor(h,false);if(body.rows()==null||body.rows().size()>500)throw new IllegalArgumentException("Не более 500 строк за импорт");
         var results=new ArrayList<Map<String,Object>>();int line=1;
+        var skus=new HashSet<String>();
+        var slugs=new HashSet<String>();
+        var colors=new HashSet<List<String>>();
         for(var input:body.rows()) {int n=++line;try {
-            tx.execute(t->{var found=db.queryForList("SELECT id FROM products WHERE sku=?",Long.class,Objects.toString(input.get("sku"),""));Long id=found.isEmpty()?null:found.getFirst();
+            String sku=Objects.toString(input.get("sku"),"").trim();
+            if(!skus.add(sku))throw new IllegalArgumentException("Повтор артикула в CSV. Для каждого цвета нужен свой артикул.");
+            tx.execute(t->{var found=db.queryForList("SELECT id FROM products WHERE sku=?",Long.class,sku);Long id=found.isEmpty()?null:found.getFirst();
                 var merged=id==null?new LinkedHashMap<String,Object>():row(AdminSchema.get("products"),id);
                 var values=new LinkedHashMap<String,Object>(input);Object imageCell=values.remove("images");var attrs=new LinkedHashMap<String,Object>();values.keySet().removeIf(k->{if(k.startsWith("attr:")){attrs.put(k.substring(5),values.get(k));return true;}return false;});
-                merged.putIfAbsent("stock_status","CHECK_AVAILABILITY");merged.putAll(values);var saved=save("products",id,merged,user,false);long productId=((Number)saved.get("id")).longValue();
-                if(imageCell!=null&&!imageCell.toString().isBlank()){String[] names=imageCell.toString().split("\\|",-1);if(names.length>10)throw new IllegalArgumentException("Не более 10 фото на товар");db.update("DELETE FROM product_images WHERE product_id=?",productId);int order=0;for(String raw:names){String name=raw.trim();if(name.isEmpty())continue;String url;if(safeUrl(name))url=name;else {if(name.contains("..")||name.contains("/")||name.contains("\\"))throw new IllegalArgumentException("Недопустимое имя файла: "+name);Path file=photos.get(name);if(file==null)throw new IllegalArgumentException("Файл не найден в ZIP: "+name);try{url=importPhoto(file,name,body.preview());}catch(IOException e){throw new IllegalArgumentException("Не удалось прочитать фото: "+name);}}save("product_images",null,new LinkedHashMap<>(Map.of("product_id",productId,"image_url",url,"alt_text",Objects.toString(merged.get("name"),"Товар"),"display_order",order,"is_primary",order==0)),user,false);order++;}}
+                if(id!=null && merged.get("color_group")!=null) {
+                    String city=Objects.toString(values.get("city"),"").trim();
+                    if(!city.isEmpty() && !merged.get("city").equals(City.parse(city).name()))
+                        throw new IllegalArgumentException("Артикул уже используется в другом городе. Для каждого филиала нужен свой артикул.");
+                }
+                merged.putIfAbsent("stock_status","CHECK_AVAILABILITY");
+                merged.putAll(values);
+                var saved=save("products",id,merged,user,false);
+                long productId=((Number)saved.get("id")).longValue();
+                // Preview rolls each row back. Also check collisions across rows of this CSV.
+                String slug=saved.get("slug").toString();
+                if(slugs.contains(slug))throw new IllegalArgumentException("Повтор URL в CSV. Для каждого цвета нужен свой URL.");
+                var colorKey=saved.get("color_group")==null?null:List.of("city","brand_id","category_id","color_group","color_name")
+                        .stream().map(k->saved.get(k).toString().toLowerCase(Locale.ROOT)).toList();
+                if(colorKey!=null && colors.contains(colorKey))throw new IllegalArgumentException("Повтор цвета в группе в CSV.");
+                if(imageCell!=null&&!imageCell.toString().isBlank()){String[] names=imageCell.toString().split("\\|",-1);if(Arrays.stream(names).allMatch(String::isBlank))throw new IllegalArgumentException("Укажите имена фотографий");if(names.length>10)throw new IllegalArgumentException("Не более 10 фото на товар");db.update("DELETE FROM product_images WHERE product_id=?",productId);int order=0;for(String raw:names){String name=raw.trim();if(name.isEmpty())continue;String url;if(safeUrl(name))url=name;else {if(name.contains("..")||name.contains("/")||name.contains("\\"))throw new IllegalArgumentException("Недопустимое имя файла: "+name);Path file=photos.get(name);if(file==null)throw new IllegalArgumentException("Файл не найден в ZIP: "+name);try{url=importPhoto(file,name,body.preview());}catch(IOException e){throw new IllegalArgumentException("Не удалось прочитать фото: "+name);}}save("product_images",null,new LinkedHashMap<>(Map.of("product_id",productId,"image_url",url,"alt_text",Objects.toString(merged.get("name"),"Товар"),"display_order",order,"is_primary",order==0)),user,false);order++;}}
                 for(var attr:attrs.entrySet()){String value=Objects.toString(attr.getValue(),"").trim();if(value.isEmpty())continue;var ids=db.queryForList("SELECT id FROM attributes WHERE attribute_key=?",Long.class,attr.getKey());if(ids.isEmpty())throw new IllegalArgumentException("Не найдена характеристика: "+attr.getKey());long attrId=ids.getFirst();var current=db.queryForList("SELECT id FROM product_attributes WHERE product_id=? AND attribute_id=? ORDER BY id",Long.class,productId,attrId);if(current.isEmpty())save("product_attributes",null,new LinkedHashMap<>(Map.of("product_id",productId,"attribute_id",attrId,"value",value)),user,false);else {long rowId=current.getFirst();save("product_attributes",rowId,new LinkedHashMap<>(Map.of("id",rowId,"version",db.queryForObject("SELECT version FROM product_attributes WHERE id=?",Long.class,rowId),"product_id",productId,"attribute_id",attrId,"value",value)),user,false);}}
+                slugs.add(slug);
+                if(colorKey!=null)colors.add(colorKey);
                 if(body.preview())t.setRollbackOnly();return null;});
             results.add(Map.of("line",n,"ok",true,"message",body.preview()?"Проверено":"Сохранено"));
         }catch(Exception e){results.add(Map.of("line",n,"ok",false,"message",e instanceof DataIntegrityViolationException?"Дубликат SKU/URL или неверная ссылка на справочник":Objects.toString(e.getMessage(),"Ошибка строки")));}}

@@ -89,7 +89,7 @@ public class CheckoutController {
                     throw new BusinessException("PRICE_CHANGED", "Изменилась цена. Проверьте обновлённую корзину и повторите оформление.");
                 BigDecimal subtotal = price == null ? BigDecimal.ZERO : price.multiply(BigDecimal.valueOf(line.quantity()));
                 total = total.add(subtotal);
-                order.addItem(RequestItem.builder().product(product).productName(product.getName()).productSku(product.getSku())
+                order.addItem(RequestItem.builder().product(product).productName(product.orderItemName()).productSku(product.getSku())
                         .productModel(product.getModelName()).productUrl(storeUrl + "/products/" + product.getSlug() + "?city=" + city.name())
                         .quantity(line.quantity()).priceAtTime(price).subtotal(subtotal).build());
             }
